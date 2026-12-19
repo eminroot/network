@@ -1,0 +1,102 @@
+!
+version 15.1
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+service password-encryption
+security passwords min-length 6
+!
+hostname KN-WEST-EB
+!
+login block-for 120 attempts 3 within 60
+login on-failure log
+login on-success log
+!
+enable secret test123
+!
+!
+no ip cef
+no ipv6 cef
+!
+username admin secret test123
+!
+ip ssh version 2
+ip ssh time-out 60
+no ip domain-lookup
+ip domain-name kurnet.az
+!
+license udi pid CISCO2811/K9 sn FTX1628S5N7-
+!
+spanning-tree mode pvst
+!
+interface FastEthernet0/0
+ description Customer link to Ulduz Logistics UL-HQ-EB Fa0/1
+ ip address 100.3.10.1 255.255.255.252
+ ip access-group CUST-UL-IN in
+ duplex auto
+ speed auto
+ no cdp enable
+!
+interface FastEthernet0/1
+ description Unused
+ no ip address
+ duplex auto
+ speed auto
+ shutdown
+!
+interface Serial0/3/0
+ description Core link to KN-EAST-EB S0/3/1
+ ip address 100.3.0.1 255.255.255.252
+ ip ospf authentication message-digest
+ ip ospf message-digest-key 1 md5 test123
+ clock rate 2000000
+!
+interface Serial0/3/1
+ description Core link to KN-DC-EB S0/3/0
+ ip address 100.3.0.10 255.255.255.252
+ ip ospf authentication message-digest
+ ip ospf message-digest-key 1 md5 test123
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+router ospf 100
+ router-id 3.100.0.1
+ log-adjacency-changes
+ passive-interface FastEthernet0/0
+ network 100.3.0.0 0.0.0.3 area 0
+ network 100.3.0.8 0.0.0.3 area 0
+ network 100.3.10.0 0.0.0.3 area 0
+!
+ip classless
+!
+ip flow-export version 9
+!
+access-list 10 remark SSH only from the KurNet NOC VLAN
+access-list 10 permit 100.3.99.0 0.0.0.255
+ip access-list extended CUST-UL-IN
+ remark Accept only the public address of this customer
+ permit ip host 100.3.10.2 any
+ deny ip any any
+!
+banner motd #KN-WEST-EB | KurNet edge towards Ulduz Logistics | Authorized access only, all activity is logged | Owner: Emin Bakhishli (240104003) | IT24.1 Final Project#
+!
+line con 0
+ exec-timeout 5 0
+ password test123
+ logging synchronous
+ login
+!
+line aux 0
+ exec-timeout 5 0
+ login local
+!
+line vty 0 4
+ exec-timeout 5 0
+ password test123
+ login local
+ transport input ssh
+ access-class 10 in
+!
+!
+end

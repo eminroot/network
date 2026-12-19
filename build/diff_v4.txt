@@ -1,0 +1,178 @@
+======================================================================
+UL-HQ-EB: mine 179 lines, PT running 186 lines, startup 179
+  ++ in PT running config but not in mine:
+      interface Tunnel0 >> mtu 1476
+      interface FastEthernet0/0.333 >> no ip address
+      ip access-list extended sl_def_acl
+      ip access-list extended sl_def_acl >> deny tcp any any eq telnet
+      ip access-list extended sl_def_acl >> deny tcp any any eq www
+      ip access-list extended sl_def_acl >> deny tcp any any eq 22
+      ip access-list extended sl_def_acl >> permit tcp any any eq 22
+======================================================================
+UL-HQ-SW-EB: mine 201 lines, PT running 196 lines, startup 201
+  -- in my config but NOT in PT running config:
+      interface FastEthernet0/1 >> switchport port-security maximum 1
+      interface FastEthernet0/1 >> switchport port-security violation shutdown
+      interface FastEthernet0/2 >> switchport port-security maximum 1
+      interface FastEthernet0/2 >> switchport port-security violation shutdown
+      interface FastEthernet0/3 >> switchport port-security violation shutdown
+      interface FastEthernet0/4 >> switchport port-security violation shutdown
+      interface FastEthernet0/5 >> switchport port-security maximum 1
+      interface FastEthernet0/5 >> switchport port-security violation shutdown
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/1 >> switchport port-security mac-address sticky 0010.113F.3E4D
+      interface FastEthernet0/2 >> switchport port-security mac-address sticky 00D0.9719.B3F9
+      interface FastEthernet0/5 >> switchport port-security mac-address sticky 0090.21CF.4048
+======================================================================
+UL-BR1-EB: mine 103 lines, PT running 109 lines, startup 103
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/0.333 >> no ip address
+      ip access-list extended sl_def_acl
+      ip access-list extended sl_def_acl >> deny tcp any any eq telnet
+      ip access-list extended sl_def_acl >> deny tcp any any eq www
+      ip access-list extended sl_def_acl >> deny tcp any any eq 22
+      ip access-list extended sl_def_acl >> permit tcp any any eq 22
+======================================================================
+UL-BR1-SW-EB: mine 196 lines, PT running 192 lines, startup 196
+  -- in my config but NOT in PT running config:
+      interface FastEthernet0/1 >> switchport port-security maximum 1
+      interface FastEthernet0/1 >> switchport port-security violation shutdown
+      interface FastEthernet0/2 >> switchport port-security maximum 1
+      interface FastEthernet0/2 >> switchport port-security violation shutdown
+      interface FastEthernet0/3 >> switchport port-security violation shutdown
+      interface FastEthernet0/4 >> switchport port-security violation shutdown
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/1 >> switchport port-security mac-address sticky 0001.42D5.A86F
+      interface FastEthernet0/2 >> switchport port-security mac-address sticky 0090.2B64.28EC
+======================================================================
+UL-BR2-EB: mine 103 lines, PT running 109 lines, startup 103
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/0.333 >> no ip address
+      ip access-list extended sl_def_acl
+      ip access-list extended sl_def_acl >> deny tcp any any eq telnet
+      ip access-list extended sl_def_acl >> deny tcp any any eq www
+      ip access-list extended sl_def_acl >> deny tcp any any eq 22
+      ip access-list extended sl_def_acl >> permit tcp any any eq 22
+======================================================================
+UL-BR2-SW-EB: mine 196 lines, PT running 192 lines, startup 196
+  -- in my config but NOT in PT running config:
+      interface FastEthernet0/1 >> switchport port-security maximum 1
+      interface FastEthernet0/1 >> switchport port-security violation shutdown
+      interface FastEthernet0/2 >> switchport port-security maximum 1
+      interface FastEthernet0/2 >> switchport port-security violation shutdown
+      interface FastEthernet0/3 >> switchport port-security violation shutdown
+      interface FastEthernet0/4 >> switchport port-security violation shutdown
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/1 >> switchport port-security mac-address sticky 0060.2F83.26C7
+      interface FastEthernet0/2 >> switchport port-security mac-address sticky 0001.C730.C7B2
+======================================================================
+YE-HQ-EB: mine 191 lines, PT running 198 lines, startup 191
+  ++ in PT running config but not in mine:
+      interface Tunnel0 >> mtu 1476
+      interface FastEthernet0/0.333 >> no ip address
+      ip access-list extended sl_def_acl
+      ip access-list extended sl_def_acl >> deny tcp any any eq telnet
+      ip access-list extended sl_def_acl >> deny tcp any any eq www
+      ip access-list extended sl_def_acl >> deny tcp any any eq 22
+      ip access-list extended sl_def_acl >> permit tcp any any eq 22
+======================================================================
+YE-HQ-SW-EB: mine 201 lines, PT running 196 lines, startup 201
+  -- in my config but NOT in PT running config:
+      interface FastEthernet0/1 >> switchport port-security maximum 1
+      interface FastEthernet0/1 >> switchport port-security violation shutdown
+      interface FastEthernet0/2 >> switchport port-security maximum 1
+      interface FastEthernet0/2 >> switchport port-security violation shutdown
+      interface FastEthernet0/3 >> switchport port-security violation shutdown
+      interface FastEthernet0/4 >> switchport port-security violation shutdown
+      interface FastEthernet0/5 >> switchport port-security maximum 1
+      interface FastEthernet0/5 >> switchport port-security violation shutdown
+      interface GigabitEthernet0/1 >> switchport trunk allowed vlan 10,20,21,99,333
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/1 >> switchport port-security mac-address sticky 00D0.588D.2987
+      interface FastEthernet0/2 >> switchport port-security mac-address sticky 0060.3E9D.60AF
+      interface FastEthernet0/5 >> switchport port-security mac-address sticky 0001.969A.7B2B
+      interface GigabitEthernet0/1 >> switchport trunk allowed vlan 10,20-21,99,333
+======================================================================
+YE-BR1-EB: mine 121 lines, PT running 127 lines, startup 121
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/0.333 >> no ip address
+      ip access-list extended sl_def_acl
+      ip access-list extended sl_def_acl >> deny tcp any any eq telnet
+      ip access-list extended sl_def_acl >> deny tcp any any eq www
+      ip access-list extended sl_def_acl >> deny tcp any any eq 22
+      ip access-list extended sl_def_acl >> permit tcp any any eq 22
+======================================================================
+YE-BR1-SW-EB: mine 196 lines, PT running 192 lines, startup 196
+  -- in my config but NOT in PT running config:
+      interface FastEthernet0/1 >> switchport port-security maximum 1
+      interface FastEthernet0/1 >> switchport port-security violation shutdown
+      interface FastEthernet0/2 >> switchport port-security maximum 1
+      interface FastEthernet0/2 >> switchport port-security violation shutdown
+      interface FastEthernet0/3 >> switchport port-security violation shutdown
+      interface FastEthernet0/4 >> switchport port-security violation shutdown
+      interface GigabitEthernet0/1 >> switchport trunk allowed vlan 10,20,21,99,333
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/1 >> switchport port-security mac-address sticky 0060.471E.DFA9
+      interface FastEthernet0/2 >> switchport port-security mac-address sticky 0001.9636.1EB0
+      interface GigabitEthernet0/1 >> switchport trunk allowed vlan 10,20-21,99,333
+======================================================================
+YE-BR2-EB: mine 103 lines, PT running 109 lines, startup 103
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/0.333 >> no ip address
+      ip access-list extended sl_def_acl
+      ip access-list extended sl_def_acl >> deny tcp any any eq telnet
+      ip access-list extended sl_def_acl >> deny tcp any any eq www
+      ip access-list extended sl_def_acl >> deny tcp any any eq 22
+      ip access-list extended sl_def_acl >> permit tcp any any eq 22
+======================================================================
+YE-BR2-SW-EB: mine 196 lines, PT running 192 lines, startup 196
+  -- in my config but NOT in PT running config:
+      interface FastEthernet0/1 >> switchport port-security maximum 1
+      interface FastEthernet0/1 >> switchport port-security violation shutdown
+      interface FastEthernet0/2 >> switchport port-security maximum 1
+      interface FastEthernet0/2 >> switchport port-security violation shutdown
+      interface FastEthernet0/3 >> switchport port-security violation shutdown
+      interface FastEthernet0/4 >> switchport port-security violation shutdown
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/1 >> switchport port-security mac-address sticky 0002.1753.0FEC
+      interface FastEthernet0/2 >> switchport port-security mac-address sticky 00D0.D3C0.7DEC
+======================================================================
+KN-WEST-EB: mine 77 lines, PT running 82 lines, startup 77
+  ++ in PT running config but not in mine:
+      ip access-list extended sl_def_acl
+      ip access-list extended sl_def_acl >> deny tcp any any eq telnet
+      ip access-list extended sl_def_acl >> deny tcp any any eq www
+      ip access-list extended sl_def_acl >> deny tcp any any eq 22
+      ip access-list extended sl_def_acl >> permit tcp any any eq 22
+======================================================================
+KN-EAST-EB: mine 77 lines, PT running 82 lines, startup 77
+  ++ in PT running config but not in mine:
+      ip access-list extended sl_def_acl
+      ip access-list extended sl_def_acl >> deny tcp any any eq telnet
+      ip access-list extended sl_def_acl >> deny tcp any any eq www
+      ip access-list extended sl_def_acl >> deny tcp any any eq 22
+      ip access-list extended sl_def_acl >> permit tcp any any eq 22
+======================================================================
+KN-DC-EB: mine 94 lines, PT running 100 lines, startup 94
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/0.333 >> no ip address
+      ip access-list extended sl_def_acl
+      ip access-list extended sl_def_acl >> deny tcp any any eq telnet
+      ip access-list extended sl_def_acl >> deny tcp any any eq www
+      ip access-list extended sl_def_acl >> deny tcp any any eq 22
+      ip access-list extended sl_def_acl >> permit tcp any any eq 22
+======================================================================
+KN-DC-SW-EB: mine 187 lines, PT running 184 lines, startup 187
+  -- in my config but NOT in PT running config:
+      interface FastEthernet0/1 >> switchport port-security maximum 1
+      interface FastEthernet0/1 >> switchport port-security violation shutdown
+      interface FastEthernet0/2 >> switchport port-security maximum 1
+      interface FastEthernet0/2 >> switchport port-security violation shutdown
+      interface FastEthernet0/3 >> switchport port-security maximum 1
+      interface FastEthernet0/3 >> switchport port-security violation shutdown
+      interface GigabitEthernet0/1 >> switchport trunk allowed vlan 99,100,333
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/1 >> switchport port-security mac-address sticky 0040.0B32.611A
+      interface FastEthernet0/2 >> switchport port-security mac-address sticky 0001.63B9.2695
+      interface FastEthernet0/3 >> switchport port-security mac-address sticky 0090.2B4F.F78E
+      interface GigabitEthernet0/1 >> switchport trunk allowed vlan 99-100,333

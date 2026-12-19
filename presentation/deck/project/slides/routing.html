@@ -1,0 +1,14 @@
+<section id="routing" class="foot-pad">
+<h2 class="t">Routing</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:0 64px; margin-top:48px">
+<div class="tc"><p class="tc-h">Ulduz Logistics</p><p class="tc-n">OSPF <span class="x">10</span></p></div>
+<div class="tc"><p class="tc-h">KurNet ISP</p><p class="tc-n">OSPF <span class="x">100</span></p></div>
+<div class="tc"><p class="tc-h">Yanar Energy</p><p class="tc-n">OSPF <span class="x">20</span></p></div>
+</div>
+<figure class="shot" style="left:128px; top:440px; width:800px"><figcaption class="shot-bar"><span class="shot-dev">YE-HQ-EB</span><span class="shot-cmd">show ip ospf neighbor</span></figcaption><div class="shot-img fix" style="height:100px"><img src="img/shots/nbr.png" style="width:800px" alt="YE-HQ-EB has two FULL OSPF neighbors"></div><p class="shot-cap">Both ring neighbors full</p></figure>
+<figure class="shot" style="left:992px; top:440px; width:800px"><figcaption class="shot-bar"><span class="shot-dev">YE-HQ-EB</span><span class="shot-cmd">show ip route static</span></figcaption><div class="shot-img fix" style="height:100px"><img src="img/shots/static.png" style="width:800px" alt="Static default route from YE-HQ-EB to KurNet"></div><p class="shot-cap">Default route to KurNet</p></figure>
+<figure class="shot" style="left:128px; top:690px; width:800px"><figcaption class="shot-bar"><span class="shot-dev">UL-BR1-EB</span><span class="shot-cmd">show ip route</span></figcaption><div class="shot-img fix" style="height:100px"><img src="img/shots/default_o.png" style="width:800px" alt="UL-BR1-EB learns the default route as O*E2"></div><p class="shot-cap">Branch learns it from OSPF</p></figure>
+<figure class="shot" style="left:992px; top:690px; width:800px"><figcaption class="shot-bar"><span class="shot-dev">UL-BR1-EB</span><span class="shot-cmd">show ip ospf interface s0/3/1</span></figcaption><div class="shot-img fix" style="height:100px"><img src="img/shots/md5.png" style="width:800px" alt="Message digest authentication enabled on UL-BR1-EB"></div><p class="shot-cap">MD5 on every serial link</p></figure>
+<div class="foot"><p class="foot-l">Two Companies, One ISP</p><p class="foot-r"></p></div>
+<aside>Routers find their paths with OSPF: neighbors greet each other, share the networks they know, and each computes the shortest path. A ring gives two paths, so if a link fails, traffic takes the other. The companies and KurNet run separate OSPF and share no routes. Headquarters passes its default route on to the branches, and every serial link uses MD5.</aside>
+</section>

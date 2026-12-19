@@ -1,0 +1,242 @@
+!
+version 15.0
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+service password-encryption
+!
+hostname YE-HQ-SW-EB
+!
+enable secret test123
+!
+username admin secret test123
+!
+ip ssh version 2
+ip ssh time-out 60
+no ip domain-lookup
+ip domain-name yanarenergy.az
+!
+spanning-tree mode rapid-pvst
+spanning-tree extend system-id
+!
+interface FastEthernet0/1
+ description PC YE-HQ-PC1-EB data VLAN 10
+ switchport access vlan 10
+ switchport mode access
+ switchport port-security
+ switchport port-security maximum 1
+ switchport port-security mac-address sticky
+ switchport port-security violation shutdown
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface FastEthernet0/2
+ description PC YE-HQ-PC2-EB data VLAN 10
+ switchport access vlan 10
+ switchport mode access
+ switchport port-security
+ switchport port-security maximum 1
+ switchport port-security mac-address sticky
+ switchport port-security violation shutdown
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface FastEthernet0/3
+ description IP phone 21031 voice VLAN 21
+ switchport access vlan 10
+ switchport mode access
+ switchport voice vlan 21
+ switchport port-security
+ switchport port-security maximum 2
+ switchport port-security mac-address sticky
+ switchport port-security violation shutdown
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface FastEthernet0/4
+ description IP phone 21032 voice VLAN 20
+ switchport access vlan 10
+ switchport mode access
+ switchport voice vlan 20
+ switchport port-security
+ switchport port-security maximum 2
+ switchport port-security mac-address sticky
+ switchport port-security violation shutdown
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface FastEthernet0/5
+ description Admin PC YE-ADMIN-PC-EB management VLAN 99
+ switchport access vlan 99
+ switchport mode access
+ switchport port-security
+ switchport port-security maximum 1
+ switchport port-security mac-address sticky
+ switchport port-security violation shutdown
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface FastEthernet0/6
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/7
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/8
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/9
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/10
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/11
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/12
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/13
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/14
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/15
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/16
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/17
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/18
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/19
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/20
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/21
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/22
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/23
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/24
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface GigabitEthernet0/1
+ description Trunk to YE-HQ-EB Fa0/0
+ switchport trunk native vlan 333
+ switchport trunk allowed vlan 10,20,21,99,333
+ switchport mode trunk
+ switchport nonegotiate
+!
+interface GigabitEthernet0/2
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+interface Vlan99
+ description Management SVI
+ ip address 10.103.19.2 255.255.255.0
+!
+ip default-gateway 10.103.19.1
+!
+access-list 10 remark SSH only from the management VLANs
+access-list 10 permit 10.103.19.0 0.0.0.255
+access-list 10 permit 10.103.29.0 0.0.0.255
+access-list 10 permit 10.103.39.0 0.0.0.255
+!
+banner motd #YE-HQ-SW-EB | Yanar Energy HQ Baku access switch | Authorized access only, all activity is logged | Owner: Emin Bakhishli (240104003) | IT24.1 Final Project#
+!
+line con 0
+ exec-timeout 5 0
+ password test123
+ logging synchronous
+ login
+!
+line vty 0 4
+ exec-timeout 5 0
+ password test123
+ login local
+ transport input ssh
+ access-class 10 in
+line vty 5 15
+ exec-timeout 5 0
+ password test123
+ login local
+ transport input ssh
+ access-class 10 in
+!
+!
+end

@@ -1,0 +1,27 @@
+<section id="packets" class="foot-pad">
+<h2 class="t">Packets</h2>
+<p class="sub" style="margin-top:12px">One request from PC1 in Sumqayit to the web server</p>
+<svg style="position:absolute; left:0; top:0" width="1920" height="1080" viewBox="0 0 1920 1080" aria-label="The path of one packet from PC1 to the web server"><path d="M260 640 H1660" stroke="#D0D5DD" stroke-width="3" fill="none"/><circle cx="260" cy="640" r="9" fill="#FFFFFF" stroke="#1F2A44" stroke-width="3"/><circle cx="540" cy="640" r="9" fill="#FFFFFF" stroke="#1F2A44" stroke-width="3"/><circle cx="820" cy="640" r="9" fill="#FFFFFF" stroke="#1F2A44" stroke-width="3"/><circle cx="1100" cy="640" r="9" fill="#FFFFFF" stroke="#1F2A44" stroke-width="3"/><circle cx="1380" cy="640" r="9" fill="#FFFFFF" stroke="#1F2A44" stroke-width="3"/><circle cx="1660" cy="640" r="9" fill="#FFFFFF" stroke="#1F2A44" stroke-width="3"/></svg>
+<p class="tl-n" style="left:130px; top:512px; width:260px">PC1<span>10.3.30.12</span></p>
+<p class="tl-n" style="left:410px; top:512px; width:260px">Switch<span>Sumqayit</span></p>
+<p class="tl-n" style="left:690px; top:512px; width:260px">UL-BR2<span>Sumqayit</span></p>
+<p class="tl-n" style="left:970px; top:512px; width:260px">UL-HQ<span>Baku</span></p>
+<p class="tl-n" style="left:1250px; top:512px; width:260px">KurNet<span>ISP</span></p>
+<p class="tl-n" style="left:1530px; top:512px; width:260px">Web<span>100.3.200.80</span></p>
+<div class="ov keep fragment hop" data-fragment-index="1" data-delay="0" style="left:135px; top:686px; width:250px; --delay:0ms"><p class="hop-k">Gateway</p><p class="hop-d">Not on my network, so to 10.3.30.1</p></div>
+<div class="ov keep fragment seg" data-fragment-index="1" data-delay="0" style="left:260px; top:418px; width:828px; height:72px; color:#2F5BEA; --delay:0ms"><p class="seg-l">10.3.30.12 → 100.3.200.80</p><div class="seg-b"></div></div>
+<div class="pk stay fragment" data-fragment-index="1" data-delay="400" data-dur="1000" style="offset-path: path('M 260 640 L 540 640'); --delay:400ms; --dur:1000ms"></div>
+<div class="ov keep fragment hop" data-fragment-index="2" data-delay="0" style="left:415px; top:686px; width:250px; --delay:0ms"><p class="hop-k">VLAN tag</p><p class="hop-d">VLAN 10, up the trunk to the router</p></div>
+<div class="pk stay fragment" data-fragment-index="2" data-delay="400" data-dur="1000" style="offset-path: path('M 540 640 L 820 640'); --delay:400ms; --dur:1000ms"></div>
+<div class="ov keep fragment hop" data-fragment-index="3" data-delay="0" style="left:695px; top:686px; width:250px; --delay:0ms"><p class="hop-k">Default route</p><p class="hop-d">Learned by OSPF, points to HQ</p></div>
+<div class="pk stay fragment" data-fragment-index="3" data-delay="400" data-dur="1000" style="offset-path: path('M 820 640 L 1100 640'); --delay:400ms; --dur:1000ms"></div>
+<div class="ov keep fragment hop" data-fragment-index="4" data-delay="0" style="left:975px; top:686px; width:250px; --delay:0ms"><p class="hop-k">PAT</p><p class="hop-d">Private source becomes 100.3.10.2</p></div>
+<div class="ov keep fragment seg" data-fragment-index="4" data-delay="300" style="left:1112px; top:418px; width:548px; height:72px; color:#475467; --delay:300ms"><p class="seg-l">100.3.10.2 → 100.3.200.80</p><div class="seg-b"></div></div>
+<div class="pk stay fragment" data-fragment-index="4" data-delay="400" data-dur="1000" style="offset-path: path('M 1100 640 L 1380 640'); --delay:400ms; --dur:1000ms"></div>
+<div class="ov keep fragment hop" data-fragment-index="5" data-delay="0" style="left:1255px; top:686px; width:250px; --delay:0ms"><p class="hop-k">Delivery</p><p class="hop-d">KurNet's own OSPF reaches the server</p></div>
+<div class="pk stay fragment" data-fragment-index="5" data-delay="400" data-dur="1000" style="offset-path: path('M 1380 640 L 1660 640'); --delay:400ms; --dur:1000ms"></div>
+<div class="ov keep fragment hop" data-fragment-index="6" data-delay="0" style="left:1535px; top:686px; width:250px; --delay:0ms"><p class="hop-k">Reply</p><p class="hop-d">Back to 100.3.10.2, PAT finds PC1</p></div>
+<div class="pk stay fragment" data-fragment-index="6" data-delay="400" data-dur="3000" style="offset-path: path('M 1660 640 L 260 640'); --delay:400ms; --dur:3000ms"></div>
+<div class="foot"><p class="foot-l">Two Companies, One ISP</p><p class="foot-r"></p></div>
+<aside>How does one packet travel? PC1 in Sumqayit asks the web server for a page. [click] The server is not on its network, so PC1 sends the packet to its gateway, using ARP to find it. [click] The switch tags it VLAN 10 and sends it up the trunk. [click] The branch router has no route to the server, so it takes the default route OSPF learned from headquarters. [click] At headquarters, PAT swaps the private source for the public 100.3.10.2 and notes the port. [click] KurNet's own OSPF knows the server's network and delivers it. [click] The reply comes back to 100.3.10.2, PAT looks up the port, and it goes back to PC1.</aside>
+</section>

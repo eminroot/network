@@ -1,0 +1,534 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300..800&display=swap"><style>* { margin: 0 }
+body { background: #444 }
+body > section { width: 1920px !important; height: 1080px !important; overflow: hidden !important; box-sizing: border-box !important; position: relative; isolation: isolate; margin-bottom: 40px }
+aside { display: none !important }
+</style><style>/* Two Companies, One ISP: the deck's shared style.
+   Base, type, footer, tiles, chips, dots and frames are the Guarai deck's own values (Team 5, white version);
+   the network map classes at the bottom are new for this deck. */
+:root {
+  --bg: #FCFCFD;
+  --ink: #101828;
+  --body: #475467;
+  --muted: #667085;
+  --line: #E4E7EC;
+  --blue: #2F5BEA;
+  --orange: #F97316;
+  --orangeD: #C2410C;
+  --navy: #1F2A44;
+  --green: #079455;
+  --greenD: #067647;
+}
+
+body { font-family: 'Open Sans', Arial, sans-serif; font-size: 28px; line-height: 1.35; color: #101828; }
+
+section { padding: 112px 128px 128px; background: #FCFCFD; color: #101828; box-sizing: border-box; counter-increment: page; }
+section.foot-pad { padding: 104px 128px 160px; }
+section.dense { padding: 40px; }
+
+/* titles: plain names, medium weight */
+.t { font-family: 'Open Sans', Arial, sans-serif; font-size: 54px; font-weight: 500; line-height: 1.15; letter-spacing: -0.5px; color: #101828; }
+.sub { font-size: 30px; line-height: 1.35; color: #475467; }
+.blue { color: #2F5BEA; }
+.x { color: #2F5BEA; }
+
+/* footer band */
+.foot { position: absolute; left: 128px; bottom: 56px; width: 1664px; display: flex; justify-content: space-between; }
+.foot-l { font-size: 24px; color: #98A2B3; }
+.foot-r { font-size: 24px; color: #98A2B3; }
+.foot-r::after { content: counter(page); }
+
+/* ---------- cover ---------- */
+.cv-wrap { width: 1000px; display: flex; flex-direction: column; gap: 24px; }
+.cv-course { font-size: 28px; color: #2F5BEA; font-weight: 600; }
+.hero { font-family: 'Open Sans', Arial, sans-serif; font-size: 124px; font-weight: 700; line-height: 1.02; letter-spacing: -3.5px; color: #101828; }
+.hero b { color: #2F5BEA; font-weight: 700; }
+.cv-sub { font-size: 40px; font-weight: 400; line-height: 1.3; color: #344054; }
+.cv-by { font-size: 28px; line-height: 1.5; color: #475467; }
+.cv-lab { position: absolute; font-size: 24px; color: #475467; white-space: nowrap; text-align: center; }
+
+/* ---------- number tiles ---------- */
+.tc { padding: 30px 0 40px 0; border-top: 4px solid #2F5BEA; display: flex; flex-direction: column; gap: 12px; }
+.tc-h { font-size: 32px; font-weight: 600; line-height: 1.2; color: #101828; }
+.tc-n { font-size: 64px; font-weight: 600; line-height: 1.05; letter-spacing: -1px; color: #101828; white-space: nowrap; }
+.tc-p { font-size: 28px; line-height: 1.3; color: #475467; }
+.g { padding: 26px 0 30px 0; border-top: 2px solid #E4E7EC; display: flex; flex-direction: column; gap: 6px; }
+.g-n { font-size: 96px; font-weight: 600; line-height: 1.05; letter-spacing: -2px; color: #2F5BEA; }
+.g-l { font-size: 30px; line-height: 1.3; color: #344054; }
+.row-k { font-size: 26px; font-weight: 600; color: #2F5BEA; margin-bottom: 14px; }
+
+/* addressing: the site octets and the phone number */
+.oct { display: grid; grid-template-columns: 150px 170px 170px 170px; align-items: baseline; }
+.oct-h { font-size: 26px; font-weight: 600; color: #667085; padding-bottom: 10px; border-bottom: 2px solid #E4E7EC; }
+.oct-r { font-size: 28px; font-weight: 600; color: #667085; padding: 16px 0; border-bottom: 1px solid #E4E7EC; }
+.oct-v { font-size: 44px; font-weight: 500; color: #101828; padding: 8px 0; border-bottom: 1px solid #E4E7EC; }
+.ext { display: flex; gap: 40px; align-items: flex-start; }
+.ext-g { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.ext-d { font-size: 120px; font-weight: 600; line-height: 1; letter-spacing: -2px; color: #101828; }
+.ext-l { font-size: 26px; color: #667085; }
+.ext-e { font-size: 28px; line-height: 1.35; color: #475467; margin-top: 36px; }
+
+/* switching: one tile per VLAN */
+.vl { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0 40px; }
+.vl .g-n { font-size: 80px; }
+.vl .g-l { font-size: 28px; }
+.vl-off .g-n { color: #98A2B3; }
+
+/* numbered short lines (security) */
+.pts { display: flex; flex-direction: column; }
+.pt-row { display: flex; gap: 22px; align-items: baseline; border-top: 1px solid #E4E7EC; padding: 20px 0; }
+.pt-n { font-size: 26px; font-weight: 600; color: #2F5BEA; width: 40px; flex-shrink: 0; }
+.pt-tx { font-size: 32px; line-height: 1.3; color: #101828; }
+
+/* ---------- proof frames: a cut of the real Packet Tracer window ---------- */
+.shot { position: absolute; margin: 0; display: flex; flex-direction: column; }
+.shot-bar { height: 40px; display: flex; align-items: center; gap: 12px; padding: 0 16px; background: #F2F4F7; border: 1px solid #E4E7EC; border-bottom: 0; border-radius: 14px 14px 0 0; box-sizing: border-box; }
+.shot-dev { font-size: 19px; font-weight: 600; color: #344054; white-space: nowrap; }
+.shot-cmd { font-size: 18px; color: #667085; white-space: nowrap; }
+.shot-img { position: relative; border: 1px solid #E4E7EC; border-radius: 0 0 14px 14px; overflow: hidden; box-shadow: 0 18px 40px rgba(16, 24, 40, .10); background: #FFFFFF; }
+.shot-img img { display: block; width: 100%; height: auto; }
+.shot-img.fix { display: flex; align-items: flex-start; padding: 8px; }
+.shot-img.fix img { width: auto; max-width: 100%; flex: none; }
+.shot-img.mid { display: flex; align-items: center; justify-content: center; gap: 24px; }
+.shot-img.mid img { width: auto; flex: none; border-radius: 6px; }
+.shot-cap { margin-top: 16px; font-size: 26px; font-weight: 600; color: #101828; }
+.hl { position: absolute; box-sizing: border-box; border: 3px solid #2F5BEA; border-radius: 6px; background: rgba(47, 91, 234, .07); }
+.hl-o { border-color: #F97316; background: rgba(249, 115, 22, .08); }
+.topo { position: absolute; border: 1px solid #E4E7EC; border-radius: 14px; box-shadow: 0 18px 40px rgba(16, 24, 40, .10); }
+
+/* ---------- diagram slides ---------- */
+.dg-t { position: absolute; left: 40px; top: 28px; width: 1000px; font-size: 54px; line-height: 1.15; font-weight: 500; letter-spacing: -0.5px; color: #101828; }
+.dg-k { position: absolute; font-size: 24px; line-height: 1.35; color: #475467; text-align: right; }
+
+/* the test of the moment: chip at the bottom left, its result at the bottom right */
+.chip { position: absolute; box-sizing: border-box; font-size: 26px; line-height: 1.3; color: #FFFFFF; background: #2F5BEA; border-radius: 12px; padding: 10px 18px; }
+.chip.fragment { opacity: 0; transform: translateY(10px); transition: opacity 0.3s ease, transform 0.35s ease; }
+.chip.fragment.visible { opacity: 0; transform: translateY(0); }
+.chip.fragment.visible.current-fragment { opacity: 1; }
+.res { position: absolute; box-sizing: border-box; height: 56px; display: flex; align-items: center; justify-content: flex-end; font-size: 26px; font-weight: 600; white-space: nowrap; background: #FCFCFD; }
+.res.fragment { opacity: 0; transition: opacity 0.3s ease; }
+.res.fragment.visible { opacity: 0; }
+.res.fragment.visible.current-fragment { opacity: 1; transition: opacity 0.4s ease var(--delay, 3200ms); }
+
+/* a packet: a dot that runs along its offset-path */
+.pk { position: absolute; left: 0; top: 0; width: 26px; height: 26px; border-radius: 50%; background: #2F5BEA; box-shadow: 0 0 0 9px rgba(47, 91, 234, 0.2); offset-anchor: center; offset-rotate: 0deg; }
+.pk-o { background: #F97316; box-shadow: 0 0 0 9px rgba(249, 115, 22, 0.2); }
+.pk.fragment { opacity: 0; }
+.pk.fragment.visible { opacity: 0; animation: pkRun var(--dur, 3000ms) linear var(--delay, 150ms) both; }
+.pk.auto { animation: pkRun var(--dur, 3000ms) linear var(--delay, 900ms) both; }
+@keyframes pkRun { 0% { offset-distance: 0%; opacity: 0; } 4% { opacity: 1; } 95% { opacity: 1; } 100% { offset-distance: 100%; opacity: 0; } }
+
+/* something that happens on the way (PAT, GRE, a drop): shown while its test is current */
+.ov { position: absolute; box-sizing: border-box; }
+.ov.fragment { opacity: 0; }
+.ov.fragment.visible.current-fragment { opacity: 1; transition: opacity 0.35s ease var(--delay, 0ms); }
+.tag { height: 40px; display: flex; align-items: center; gap: 10px; padding: 0 16px; background: #FFFFFF; border: 2px solid #2F5BEA; border-radius: 999px; font-size: 21px; color: #101828; white-space: nowrap; box-shadow: 0 6px 16px rgba(16, 24, 40, .10); }
+.tag b { color: #2F5BEA; font-weight: 700; }
+.xm { width: 46px; height: 46px; border-radius: 50%; background: #F97316; box-shadow: 0 0 0 8px rgba(249, 115, 22, .22); }
+
+/* ---------- network map (tools/netmap.py) ---------- */
+.zone { position: absolute; box-sizing: border-box; border-radius: 24px; }
+.z-ul { background: #F2F6FF; border: 2px dashed #9DB4F5; }
+.z-ye { background: #F0FBF4; border: 2px dashed #8DDBAA; }
+.z-isp { background: #F2F4F7; }
+.z-net { background: #F2F4F7; }
+.zl { position: absolute; font-size: 26px; font-weight: 600; line-height: 1.2; white-space: nowrap; }
+.zl span { display: block; font-size: 21px; font-weight: 400; color: #475467; }
+.zl-ul { color: #2F5BEA; }
+.zl-ye { color: #067647; text-align: right; }
+.zl-isp { color: #475467; }
+.zl-net { color: #475467; font-size: 22px; }
+.rt { position: absolute; box-sizing: border-box; background: #FFFFFF; border: 2px solid #1F2A44; border-radius: 14px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 2px; text-align: center; }
+.rt-hq { background: #EAF0FF; border-color: #2F5BEA; }
+.rt-ye.rt-hq { background: #E3F8EA; border-color: #079455; }
+.rt-isp { background: #FFFFFF; border-color: #98A2B3; }
+.rt-h { font-size: 25px; font-weight: 600; line-height: 1.1; color: #101828; white-space: nowrap; }
+.rt-s { font-size: 20px; line-height: 1.15; color: #475467; white-space: nowrap; }
+.badge { position: absolute; height: 30px; padding: 0 12px; border-radius: 999px; font-size: 17px; font-weight: 700; line-height: 30px; color: #FFFFFF; background: #2F5BEA; white-space: nowrap; }
+.badge-g { background: #079455; }
+.badge-o { background: #F97316; }
+.ep { position: absolute; font-size: 21px; font-weight: 600; line-height: 1.15; color: #101828; text-align: center; white-space: nowrap; }
+.ep span { display: block; font-size: 18px; font-weight: 400; color: #667085; }
+.ml { position: absolute; font-size: 21px; font-weight: 600; color: #2F5BEA; white-space: nowrap; text-align: center; }
+
+/* ---------- close ---------- */
+.end-k { font-size: 28px; font-weight: 600; color: #2F5BEA; }
+.end-h { font-size: 170px; font-weight: 600; line-height: 1; letter-spacing: -3px; color: #101828; }
+.end-h b { color: #2F5BEA; font-weight: 600; }
+
+/* ---------- backup: the address plan ---------- */
+.plan { border-collapse: collapse; width: 100%; }
+.plan th { font-size: 22px; font-weight: 600; color: #667085; text-align: left; padding: 0 12px 10px 0; border-bottom: 2px solid #E4E7EC; }
+.plan td { font-size: 23px; color: #101828; padding: 9px 12px 9px 0; border-bottom: 1px solid #E4E7EC; white-space: nowrap; }
+.plan td.k { font-weight: 600; }
+.plan tr.gap td { border-bottom: 2px solid #D0D5DD; }
+
+/* ---------- explainers: one packet, one call (tools/explain.py) ---------- */
+/* steps that stay once shown, and a packet that waits where it arrived */
+.ov.keep.fragment.visible { opacity: 1; transition: opacity 0.35s ease var(--delay, 0ms); }
+.pk.stay.fragment.visible { animation-name: pkStay; }
+@keyframes pkStay { 0% { offset-distance: 0%; opacity: 0; } 4% { opacity: 1; } 100% { offset-distance: 100%; opacity: 1; } }
+.nd { position: absolute; font-size: 25px; font-weight: 600; line-height: 1.15; color: #101828; text-align: center; white-space: nowrap; }
+.nd span { display: block; font-size: 20px; font-weight: 400; color: #475467; }
+.hop { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
+.hop-k { font-size: 28px; font-weight: 600; line-height: 1.2; color: #2F5BEA; }
+.hop-d { font-size: 25px; line-height: 1.32; color: #475467; }
+.seg-l { position: absolute; left: 0; right: 0; top: 0; text-align: center; font-size: 26px; font-weight: 600; line-height: 1.3; white-space: nowrap; }
+.seg-b { position: absolute; left: 0; right: 0; bottom: 0; height: 16px; box-sizing: border-box; border: 3px solid currentColor; border-bottom: 0; border-radius: 6px 6px 0 0; }
+.msg svg { position: absolute; left: 0; top: 0; overflow: visible; }
+.msg-l { position: absolute; left: 50%; top: 0; transform: translateX(-50%); padding: 0 10px; background: #FCFCFD; font-size: 23px; font-weight: 600; line-height: 32px; color: #344054; white-space: nowrap; }
+.msg-v .msg-l { color: #2F5BEA; }
+.gre-h { position: absolute; font-size: 28px; font-weight: 600; line-height: 1.2; color: #067647; white-space: nowrap; }
+.gre-c { display: flex; flex-direction: column; gap: 6px; }
+.env { position: absolute; box-sizing: border-box; border-radius: 18px; padding: 16px 22px; }
+.env-o { background: #FFFFFF; border: 2px solid #98A2B3; box-shadow: 0 12px 28px rgba(16, 24, 40, .08); }
+.env-i { background: #EAF0FF; border: 2px solid #2F5BEA; border-radius: 12px; }
+.env-k { font-size: 20px; font-weight: 600; line-height: 1.35; color: #667085; }
+.env-i .env-k { color: #2F5BEA; }
+.env-v { font-size: 26px; font-weight: 600; line-height: 1.35; color: #101828; white-space: nowrap; }
+.tl-n { position: absolute; font-size: 34px; font-weight: 600; line-height: 1.15; color: #101828; text-align: center; white-space: nowrap; }
+.tl-n span { display: block; margin-top: 6px; font-size: 22px; font-weight: 400; color: #667085; }
+</style></head><body><section id="cover">
+<svg style="position:absolute; left:0; top:0" width="1920" height="1080" viewBox="0 0 1920 1080" aria-label="Two company rings joined through an ISP triangle">
+<g stroke="#D0D5DD" stroke-width="4" stroke-linecap="round" fill="none">
+<path d="M1330 560 L1250 650 L1330 650 Z M1330 560 L1450 560 L1570 560 L1690 560 M1450 560 L1510 480 L1570 560 M1510 480 L1510 410 M1690 560 L1690 650 L1770 650 Z"/>
+</g>
+<rect x="1497" y="384" width="26" height="26" rx="6" fill="#FFFFFF" stroke="#98A2B3" stroke-width="4"/>
+<g fill="#FFFFFF" stroke-width="4">
+<circle cx="1330" cy="560" r="14" stroke="#2F5BEA"/><circle cx="1250" cy="650" r="10" stroke="#2F5BEA"/><circle cx="1330" cy="650" r="10" stroke="#2F5BEA"/>
+<circle cx="1450" cy="560" r="12" stroke="#98A2B3"/><circle cx="1570" cy="560" r="12" stroke="#98A2B3"/><circle cx="1510" cy="480" r="12" stroke="#98A2B3"/>
+<circle cx="1690" cy="560" r="14" stroke="#079455"/><circle cx="1690" cy="650" r="10" stroke="#079455"/><circle cx="1770" cy="650" r="10" stroke="#079455"/>
+</g>
+</svg>
+<div class="cv-wrap" style="height:840px; justify-content:space-between">
+<div style="display:flex; flex-direction:column; gap:22px">
+<p class="cv-course">IT24.1 Introduction to Telecommunications</p>
+<h1 class="hero">Two Companies,<br>One ISP<b>.</b></h1>
+<p class="cv-sub">Final project, built and tested<br>in Cisco Packet Tracer 9</p>
+</div>
+<p class="cv-by">Emin Bakhishli, student ID 240104003<br>Baku Higher Oil School, December 2026</p>
+</div>
+<p class="cv-lab" style="left:1220px; top:676px; width:140px; color:#2F5BEA">Ulduz</p>
+<p class="cv-lab" style="left:1440px; top:590px; width:140px">KurNet</p>
+<p class="cv-lab" style="left:1660px; top:676px; width:140px; color:#067647">Yanar</p>
+<div class="pk fragment auto" data-fragment-index="0" data-delay="900" data-dur="3000" style="offset-path: path('M 1330 650 L 1330 560 L 1450 560 L 1570 560 L 1690 560 L 1690 650'); --delay:900ms; --dur:3000ms"></div>
+<aside>Hello, I am Emin Bakhishli, student 240104003. My project is Two Companies, One ISP: two companies, each with a headquarters and two branches, joined through one Internet provider. I will show the design, explain how packets and calls move, and show the tests.</aside>
+</section>
+<section id="topology" class="dense">
+<p class="dg-t">Topology</p>
+<img class="topo" src="file:///C:/Users/eminb/Desktop/Telecommunicationsfinal/presentation/img/shots/topology.png" style="left:40px; top:120px; width:1290px" alt="The Packet Tracer canvas: Ulduz Logistics on the left, KurNet ISP and the Internet zone in the middle, Yanar Energy on the right">
+<div style="position:absolute; left:1414px; top:120px; width:466px; display:flex; flex-direction:column">
+<div class="g"><p class="g-n">2</p><p class="g-l">companies, 3 sites each</p></div>
+<div class="g"><p class="g-n">3</p><p class="g-l">ISP routers in a triangle</p></div>
+<div class="g"><p class="g-n">12</p><p class="g-l">IP phones</p></div>
+<div class="g"><p class="g-n">45</p><p class="g-l">devices in total</p></div>
+</div>
+<aside>Here is the network. On the left, Ulduz Logistics: headquarters in Baku, branches in Ganja and Sumqayit. On the right, Yanar Energy in Baku, Lankaran and Shaki. In the middle, my ISP KurNet, with a DNS and a web server. Each company's routers form a ring, so every site has two paths: 45 devices in all.</aside>
+</section>
+<section id="addressing" class="foot-pad">
+<h2 class="t">Addressing</h2>
+<p class="sub" style="margin-top:14px">X = 03, the last two digits of my student ID</p>
+<div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:0 64px; margin-top:60px">
+<div class="tc"><p class="tc-h">Ulduz Logistics</p><p class="tc-n">10.<span class="x">3</span>.0.0/16</p></div>
+<div class="tc"><p class="tc-h">Yanar Energy</p><p class="tc-n">10.<span class="x">103</span>.0.0/16</p></div>
+<div class="tc"><p class="tc-h">KurNet ISP</p><p class="tc-n">100.<span class="x">3</span>.0.0/16</p></div>
+</div>
+<div style="display:grid; grid-template-columns:760px 1fr; gap:0 120px; margin-top:34px">
+<div>
+<p class="row-k">Third octet: site and VLAN</p>
+<div class="oct">
+<p class="oct-h"></p><p class="oct-h">Data</p><p class="oct-h">Voice</p><p class="oct-h">Mgmt</p>
+<p class="oct-r">HQ</p><p class="oct-v">10</p><p class="oct-v">11</p><p class="oct-v">19</p>
+<p class="oct-r">BR1</p><p class="oct-v">20</p><p class="oct-v">21</p><p class="oct-v">29</p>
+<p class="oct-r">BR2</p><p class="oct-v">30</p><p class="oct-v">31</p><p class="oct-v">39</p>
+</div>
+</div>
+<div>
+<p class="row-k">Phone numbers</p>
+<div class="ext">
+<div class="ext-g"><p class="ext-d">1</p><p class="ext-l">company</p></div>
+<div class="ext-g"><p class="ext-d">1</p><p class="ext-l">site</p></div>
+<div class="ext-g"><p class="ext-d x">03</p><p class="ext-l">X</p></div>
+<div class="ext-g"><p class="ext-d">1</p><p class="ext-l">phone</p></div>
+</div>
+<p class="ext-e">11031 rings at Ulduz headquarters,<br>23032 at the Yanar branch in Shaki</p>
+</div>
+</div>
+<div class="foot"><p class="foot-l">Two Companies, One ISP</p><p class="foot-r"></p></div>
+<aside>Everything is built on my ID: X is 03. Ulduz uses 10.3.0.0/16, Yanar 10.103.0.0/16 and KurNet 100.3.0.0/16. The third octet tells the site and the VLAN: headquarters has 10 for data, 11 for voice and 19 for management, the branches the twenties and thirties. Phone 11031 is company 1, site 1, 03, phone 1.</aside>
+</section>
+<section id="switching" class="foot-pad">
+<h2 class="t">Switching</h2>
+<div class="vl" style="margin-top:48px">
+<div class="g"><p class="g-n">10</p><p class="g-l">Data</p></div>
+<div class="g"><p class="g-n">20</p><p class="g-l">Voice</p></div>
+<div class="g"><p class="g-n">21</p><p class="g-l">Voice, one phone</p></div>
+<div class="g"><p class="g-n">99</p><p class="g-l">Management</p></div>
+<div class="g vl-off"><p class="g-n">333</p><p class="g-l">Native, empty</p></div>
+<div class="g vl-off"><p class="g-n">999</p><p class="g-l">Unused ports</p></div>
+</div>
+<figure class="shot" style="left:128px; top:456px; width:900px"><figcaption class="shot-bar"><span class="shot-dev">YE-BR1-SW-EB</span><span class="shot-cmd">show vlan brief</span></figcaption><div class="shot-img"><img src="file:///C:/Users/eminb/Desktop/Telecommunicationsfinal/presentation/img/shots/vlans.png" alt="show vlan brief on YE-BR1-SW-EB: unused ports in VLAN 999"></div></figure>
+<figure class="shot" style="left:1102px; top:456px; width:690px"><figcaption class="shot-bar"><span class="shot-dev">YE-BR1-SW-EB</span><span class="shot-cmd">show interfaces trunk</span></figcaption><div class="shot-img"><img src="file:///C:/Users/eminb/Desktop/Telecommunicationsfinal/presentation/img/shots/trunk.png" alt="show interfaces trunk on YE-BR1-SW-EB: native VLAN 333"></div></figure>
+<figure class="shot" style="left:1102px; top:644px; width:690px"><figcaption class="shot-bar"><span class="shot-dev">YE-BR1-SW-EB</span><span class="shot-cmd">show port-security</span></figcaption><div class="shot-img"><img src="file:///C:/Users/eminb/Desktop/Telecommunicationsfinal/presentation/img/shots/portsec.png" alt="show port-security on YE-BR1-SW-EB"></div></figure>
+<div class="foot"><p class="foot-l">Two Companies, One ISP</p><p class="foot-r"></p></div>
+<aside>A switch learns which device is behind each port and sends frames only there. VLANs split it into separate networks: 10 for data, 20 for voice, 99 for management, and unused ports sit shut in VLAN 999. A tagged trunk carries them all to the router, with one subinterface per VLAN as the gateway. Port security allows one device per PC port.</aside>
+</section>
+<section id="routing" class="foot-pad">
+<h2 class="t">Routing</h2>
+<div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:0 64px; margin-top:48px">
+<div class="tc"><p class="tc-h">Ulduz Logistics</p><p class="tc-n">OSPF <span class="x">10</span></p></div>
+<div class="tc"><p class="tc-h">KurNet ISP</p><p class="tc-n">OSPF <span class="x">100</span></p></div>
+<div class="tc"><p class="tc-h">Yanar Energy</p><p class="tc-n">OSPF <span class="x">20</span></p></div>
+</div>
+<figure class="shot" style="left:128px; top:440px; width:800px"><figcaption class="shot-bar"><span class="shot-dev">YE-HQ-EB</span><span class="shot-cmd">show ip ospf neighbor</span></figcaption><div class="shot-img fix" style="height:100px"><img src="file:///C:/Users/eminb/Desktop/Telecommunicationsfinal/presentation/img/shots/nbr.png" style="width:800px" alt="YE-HQ-EB has two FULL OSPF neighbors"></div><p class="shot-cap">Both ring neighbors full</p></figure>
+<figure class="shot" style="left:992px; top:440px; width:800px"><figcaption class="shot-bar"><span class="shot-dev">YE-HQ-EB</span><span class="shot-cmd">show ip route static</span></figcaption><div class="shot-img fix" style="height:100px"><img src="file:///C:/Users/eminb/Desktop/Telecommunicationsfinal/presentation/img/shots/static.png" style="width:800px" alt="Static default route from YE-HQ-EB to KurNet"></div><p class="shot-cap">Default route to KurNet</p></figure>
+<figure class="shot" style="left:128px; top:690px; width:800px"><figcaption class="shot-bar"><span class="shot-dev">UL-BR1-EB</span><span class="shot-cmd">show ip route</span></figcaption><div class="shot-img fix" style="height:100px"><img src="file:///C:/Users/eminb/Desktop/Telecommunicationsfinal/presentation/img/shots/default_o.png" style="width:800px" alt="UL-BR1-EB learns the default route as O*E2"></div><p class="shot-cap">Branch learns it from OSPF</p></figure>
+<figure class="shot" style="left:992px; top:690px; width:800px"><figcaption class="shot-bar"><span class="shot-dev">UL-BR1-EB</span><span class="shot-cmd">show ip ospf interface s0/3/1</span></figcaption><div class="shot-img fix" style="height:100px"><img src="file:///C:/Users/eminb/Desktop/Telecommunicationsfinal/presentation/img/shots/md5.png" style="width:800px" alt="Message digest authentication enabled on UL-BR1-EB"></div><p class="shot-cap">MD5 on every serial link</p></figure>
+<div class="foot"><p class="foot-l">Two Companies, One ISP</p><p class="foot-r"></p></div>
+<aside>Routers find their paths with OSPF: neighbors greet each other, share the networks they know, and each computes the shortest path. A ring gives two paths, so if a link fails, traffic takes the other. The companies and KurNet run separate OSPF and share no routes. Headquarters passes its default route on to the branches, and every serial link uses MD5.</aside>
+</section>
+<section id="packets" class="foot-pad">
+<h2 class="t">Packets</h2>
+<p class="sub" style="margin-top:12px">One request from PC1 in Sumqayit to the web server</p>
+<svg style="position:absolute; left:0; top:0" width="1920" height="1080" viewBox="0 0 1920 1080" aria-label="The path of one packet from PC1 to the web server"><path d="M260 640 H1660" stroke="#D0D5DD" stroke-width="3" fill="none"/><circle cx="260" cy="640" r="9" fill="#FFFFFF" stroke="#1F2A44" stroke-width="3"/><circle cx="540" cy="640" r="9" fill="#FFFFFF" stroke="#1F2A44" stroke-width="3"/><circle cx="820" cy="640" r="9" fill="#FFFFFF" stroke="#1F2A44" stroke-width="3"/><circle cx="1100" cy="640" r="9" fill="#FFFFFF" stroke="#1F2A44" stroke-width="3"/><circle cx="1380" cy="640" r="9" fill="#FFFFFF" stroke="#1F2A44" stroke-width="3"/><circle cx="1660" cy="640" r="9" fill="#FFFFFF" stroke="#1F2A44" stroke-width="3"/></svg>
+<p class="tl-n" style="left:130px; top:512px; width:260px">PC1<span>10.3.30.12</span></p>
+<p class="tl-n" style="left:410px; top:512px; width:260px">Switch<span>Sumqayit</span></p>
+<p class="tl-n" style="left:690px; top:512px; width:260px">UL-BR2<span>Sumqayit</span></p>
+<p class="tl-n" style="left:970px; top:512px; width:260px">UL-HQ<span>Baku</span></p>
+<p class="tl-n" style="left:1250px; top:512px; width:260px">KurNet<span>ISP</span></p>
+<p class="tl-n" style="left:1530px; top:512px; width:260px">Web<span>100.3.200.80</span></p>
+<div class="ov keep fragment hop" data-fragment-index="1" data-delay="0" style="left:135px; top:686px; width:250px; --delay:0ms"><p class="hop-k">Gateway</p><p class="hop-d">Not on my network, so to 10.3.30.1</p></div>
+<div class="ov keep fragment seg" data-fragment-index="1" data-delay="0" style="left:260px; top:418px; width:828px; height:72px; color:#2F5BEA; --delay:0ms"><p class="seg-l">10.3.30.12 → 100.3.200.80</p><div class="seg-b"></div></div>
+<div class="pk stay fragment" data-fragment-index="1" data-delay="400" data-dur="1000" style="offset-path: path('M 260 640 L 540 640'); --delay:400ms; --dur:1000ms"></div>
+<div class="ov keep fragment hop" data-fragment-index="2" data-delay="0" style="left:415px; top:686px; width:250px; --delay:0ms"><p class="hop-k">VLAN tag</p><p class="hop-d">VLAN 10, up the trunk to the router</p></div>
+<div class="pk stay fragment" data-fragment-index="2" data-delay="400" data-dur="1000" style="offset-path: path('M 540 640 L 820 640'); --delay:400ms; --dur:1000ms"></div>
+<div class="ov keep fragment hop" data-fragment-index="3" data-delay="0" style="left:695px; top:686px; width:250px; --delay:0ms"><p class="hop-k">Default route</p><p class="hop-d">Learned by OSPF, points to HQ</p></div>
+<div class="pk stay fragment" data-fragment-index="3" data-delay="400" data-dur="1000" style="offset-path: path('M 820 640 L 1100 640'); --delay:400ms; --dur:1000ms"></div>
+<div class="ov keep fragment hop" data-fragment-index="4" data-delay="0" style="left:975px; top:686px; width:250px; --delay:0ms"><p class="hop-k">PAT</p><p class="hop-d">Private source becomes 100.3.10.2</p></div>
+<div class="ov keep fragment seg" data-fragment-index="4" data-delay="300" style="left:1112px; top:418px; width:548px; height:72px; color:#475467; --delay:300ms"><p class="seg-l">100.3.10.2 → 100.3.200.80</p><div class="seg-b"></div></div>
+<div class="pk stay fragment" data-fragment-index="4" data-delay="400" data-dur="1000" style="offset-path: path('M 1100 640 L 1380 640'); --delay:400ms; --dur:1000ms"></div>
+<div class="ov keep fragment hop" data-fragment-index="5" data-delay="0" style="left:1255px; top:686px; width:250px; --delay:0ms"><p class="hop-k">Delivery</p><p class="hop-d">KurNet's own OSPF reaches the server</p></div>
+<div class="pk stay fragment" data-fragment-index="5" data-delay="400" data-dur="1000" style="offset-path: path('M 1380 640 L 1660 640'); --delay:400ms; --dur:1000ms"></div>
+<div class="ov keep fragment hop" data-fragment-index="6" data-delay="0" style="left:1535px; top:686px; width:250px; --delay:0ms"><p class="hop-k">Reply</p><p class="hop-d">Back to 100.3.10.2, PAT finds PC1</p></div>
+<div class="pk stay fragment" data-fragment-index="6" data-delay="400" data-dur="3000" style="offset-path: path('M 1660 640 L 260 640'); --delay:400ms; --dur:3000ms"></div>
+<div class="foot"><p class="foot-l">Two Companies, One ISP</p><p class="foot-r"></p></div>
+<aside>How does one packet travel? PC1 in Sumqayit asks the web server for a page. [click] The server is not on its network, so PC1 sends the packet to its gateway, found with ARP. [click] The switch tags it VLAN 10 and sends it up the trunk. [click] The branch router has no route to the server, so it takes the default route OSPF learned from headquarters. [click] At headquarters, PAT swaps the private source for the public 100.3.10.2 and notes the port. [click] KurNet's own OSPF knows the server's network and delivers it. [click] The reply comes back to 100.3.10.2, PAT looks up the port, and it goes back to PC1.</aside>
+</section>
+<section id="internet" class="dense">
+<div class="zone z-net" style="left:600px; top:96px; width:720px; height:166px"></div>
+<div class="zone z-ul" style="left:40px; top:290px; width:600px; height:625px"></div>
+<div class="zone z-isp" style="left:680px; top:290px; width:560px; height:310px"></div>
+<div class="zone z-ye" style="left:1280px; top:290px; width:600px; height:625px"></div>
+<p class="zl zl-net" style="left:620px; top:104px">Internet zone</p>
+<p class="zl zl-ul" style="left:64px; top:304px">Ulduz Logistics<span>10.3.0.0/16</span></p>
+<p class="zl zl-isp" style="left:700px; top:304px">KurNet ISP<span>100.3.0.0/16</span></p>
+<p class="zl zl-ye" style="right:64px; top:304px">Yanar Energy<span>10.103.0.0/16</span></p>
+<svg style="position:absolute; left:0; top:0" width="1920" height="1080" viewBox="0 0 1920 1080" aria-label="Internet: the lab network redrawn"><path d="M960 370 L800 185" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M960 370 L1110 185" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M960 370 L820 500" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M960 370 L1100 500" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M820 500 L1100 500" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M490 500 L820 500" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M1430 500 L1100 500" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M490 500 L190 730" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M490 500 L490 730" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M190 730 L490 730" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M1430 500 L1730 730" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M1430 500 L1430 730" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M1730 730 L1430 730" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M490 730 L490 830" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M490 830 L585 830" stroke="#98A2B3" stroke-width="2.5" fill="none"/><rect x="460" y="814" width="60" height="32" rx="7" fill="#FFFFFF" stroke="#1F2A44" stroke-width="2.5"/><path d="M475 825 H503 M498 821 L504 825 L498 829 M505 835 H477 M482 831 L476 835 L482 839" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="563" y="812" width="44" height="29" rx="4" fill="#FFFFFF" stroke="#1F2A44" stroke-width="2.5"/><rect x="569" y="818" width="32" height="17" rx="2" fill="#DCE5FD"/><path d="M585 841 V846 M575 847 H595" stroke="#1F2A44" stroke-width="2.5" stroke-linecap="round" fill="none"/></svg>
+<div class="rt " style="left:685px; top:143px; width:230px; height:84px"><p class="rt-h">DNS</p><p class="rt-s">100.3.200.53</p></div>
+<div class="rt " style="left:960px; top:143px; width:300px; height:84px"><p class="rt-h">Web</p><p class="rt-s">www.eminbakhishli.az</p></div>
+<div class="rt rt-isp" style="left:870px; top:338px; width:180px; height:64px"><p class="rt-h">KN-DC</p></div>
+<div class="rt rt-isp" style="left:730px; top:468px; width:180px; height:64px"><p class="rt-h">KN-WEST</p></div>
+<div class="rt rt-isp" style="left:1010px; top:468px; width:180px; height:64px"><p class="rt-h">KN-EAST</p></div>
+<div class="rt rt-hq" style="left:390px; top:458px; width:200px; height:84px"><p class="rt-h">UL-HQ</p><p class="rt-s">Baku</p></div>
+<div class="rt " style="left:90px; top:688px; width:200px; height:84px"><p class="rt-h">UL-BR1</p><p class="rt-s">Ganja</p></div>
+<div class="rt " style="left:390px; top:688px; width:200px; height:84px"><p class="rt-h">UL-BR2</p><p class="rt-s">Sumqayit</p></div>
+<div class="rt rt-ye rt-hq" style="left:1330px; top:458px; width:200px; height:84px"><p class="rt-h">YE-HQ</p><p class="rt-s">Baku</p></div>
+<div class="rt " style="left:1330px; top:688px; width:200px; height:84px"><p class="rt-h">YE-BR2</p><p class="rt-s">Shaki</p></div>
+<div class="rt " style="left:1630px; top:688px; width:200px; height:84px"><p class="rt-h">YE-BR1</p><p class="rt-s">Lankaran</p></div>
+<p class="ep" style="left:525px; top:854px; width:120px">PC1</p>
+
+<p class="dg-t">Internet</p>
+<p class="chip fragment" data-fragment-index="1" style="left:40px; top:948px; width:1100px">Test 1: PC1 in Sumqayit asks for an address</p>
+<div class="pk fragment" data-fragment-index="1" data-delay="150" data-dur="1400" style="offset-path: path('M 585 830 L 490 830 L 490 730 L 490 830 L 585 830'); --delay:150ms; --dur:1400ms"></div>
+<p class="res fragment" data-fragment-index="1" data-delay="1650" style="left:1180px; top:947px; width:700px; color:#2F5BEA; --delay:1650ms">10.3.30.12 from the branch router</p>
+<p class="chip fragment" data-fragment-index="2" style="left:40px; top:948px; width:1100px">Test 2: PC1 looks up www.eminbakhishli.az</p>
+<div class="pk fragment" data-fragment-index="2" data-delay="150" data-dur="3307" style="offset-path: path('M 585 830 L 490 830 L 490 730 L 490 500 L 820 500 L 960 370 L 800 185'); --delay:150ms; --dur:3307ms"></div>
+<div class="ov tag fragment" data-fragment-index="2" data-delay="1330" style="left:300px; top:396px; --delay:1330ms"><b>PAT</b> 10.3.30.12 → 100.3.10.2</div>
+<p class="res fragment" data-fragment-index="2" data-delay="3557" style="left:1180px; top:947px; width:700px; color:#2F5BEA; --delay:3557ms">DNS answers 100.3.200.80</p>
+<p class="chip fragment" data-fragment-index="3" style="left:40px; top:948px; width:1100px">Test 3: PC1 opens the page by name</p>
+<div class="pk fragment" data-fragment-index="3" data-delay="150" data-dur="3289" style="offset-path: path('M 585 830 L 490 830 L 490 730 L 490 500 L 820 500 L 960 370 L 1110 185'); --delay:150ms; --dur:3289ms"></div>
+<div class="ov tag fragment" data-fragment-index="3" data-delay="1330" style="left:300px; top:396px; --delay:1330ms"><b>PAT</b> 10.3.30.12 → 100.3.10.2</div>
+<p class="res fragment" data-fragment-index="3" data-delay="3539" style="left:1180px; top:947px; width:700px; color:#2F5BEA; --delay:3539ms">The page opens</p>
+<aside>Here is the whole visit on the map. [click] First PC1 gets its address, gateway and DNS server from its own branch router, by DHCP. [click] Then it asks the DNS server for www.eminbakhishli.az and gets 100.3.200.80. [click] Then comes the trip we just followed, and the page opens.</aside>
+</section>
+<section id="calls" class="foot-pad">
+<h2 class="t">Calls</h2>
+<p class="sub" style="margin-top:12px">The setup goes through the CME, the voice goes phone to phone</p>
+<svg style="position:absolute; left:0; top:0" width="1920" height="1080" viewBox="0 0 1920 1080" aria-label="Ladder of one phone call: 11031, the CME on UL-HQ, 12031"><path d="M300 430 V900 M1180 430 V900 M740 382 V900" stroke="#D0D5DD" stroke-width="2" stroke-dasharray="8 8" fill="none"/><g transform="translate(300 330) scale(1.5)"><rect x="-20" y="-9" width="40" height="26" rx="6" fill="#FFFFFF" stroke="#1F2A44" stroke-width="2.00"/><rect x="-23" y="-19" width="46" height="10" rx="5" fill="#1F2A44"/><circle cx="-8" cy="3" r="2" fill="#1F2A44"/><circle cx="-8" cy="10" r="2" fill="#1F2A44"/><circle cx="0" cy="3" r="2" fill="#1F2A44"/><circle cx="0" cy="10" r="2" fill="#1F2A44"/><circle cx="8" cy="3" r="2" fill="#1F2A44"/><circle cx="8" cy="10" r="2" fill="#1F2A44"/></g><g transform="translate(1180 330) scale(1.5)"><rect x="-20" y="-9" width="40" height="26" rx="6" fill="#FFFFFF" stroke="#1F2A44" stroke-width="2.00"/><rect x="-23" y="-19" width="46" height="10" rx="5" fill="#1F2A44"/><circle cx="-8" cy="3" r="2" fill="#1F2A44"/><circle cx="-8" cy="10" r="2" fill="#1F2A44"/><circle cx="0" cy="3" r="2" fill="#1F2A44"/><circle cx="0" cy="10" r="2" fill="#1F2A44"/><circle cx="8" cy="3" r="2" fill="#1F2A44"/><circle cx="8" cy="10" r="2" fill="#1F2A44"/></g><path d="M1430 392 H1732" stroke="#1F2A44" stroke-width="3" fill="none"/></svg>
+<p class="nd" style="left:190px; top:366px; width:220px">11031<span>Baku</span></p>
+<p class="nd" style="left:1070px; top:366px; width:220px">12031<span>Ganja</span></p>
+<div class="rt rt-hq" style="left:625px; top:298px; width:230px; height:84px"><p class="rt-h">UL-HQ</p><p class="rt-s">CME 10.3.11.1</p></div>
+<p class="gre-h" style="left:1370px; top:296px">To Yanar</p>
+<div class="rt rt-hq" style="left:1370px; top:364px; width:120px; height:56px"><p class="rt-h" style="font-size:22px">UL-HQ</p></div>
+<div class="rt rt-isp" style="left:1521px; top:364px; width:120px; height:56px"><p class="rt-h" style="font-size:22px">KurNet</p></div>
+<div class="rt rt-ye rt-hq" style="left:1672px; top:364px; width:120px; height:56px"><p class="rt-h" style="font-size:22px">YE-HQ</p></div>
+<div class="ov keep fragment msg" data-fragment-index="1" data-delay="0" style="left:300px; top:434px; width:440px; height:58px; --delay:0ms"><svg width="440" height="58" viewBox="0 0 440 58"><path d="M0 46 L426 46" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M440 46 L424 38 L424 54 Z" fill="#1F2A44"/></svg><p class="msg-l">Register</p></div>
+<div class="ov keep fragment msg" data-fragment-index="1" data-delay="0" style="left:740px; top:434px; width:440px; height:58px; --delay:0ms"><svg width="440" height="58" viewBox="0 0 440 58"><path d="M440 46 L14 46" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M0 46 L16 38 L16 54 Z" fill="#1F2A44"/></svg><p class="msg-l">Register</p></div>
+<div class="pk fragment" data-fragment-index="1" data-delay="300" data-dur="1200" style="offset-path: path('M 300 480 L 740 480'); --delay:300ms; --dur:1200ms"></div>
+<div class="pk fragment" data-fragment-index="1" data-delay="300" data-dur="1200" style="offset-path: path('M 1180 480 L 740 480'); --delay:300ms; --dur:1200ms"></div>
+<div class="ov keep fragment msg" data-fragment-index="2" data-delay="0" style="left:300px; top:524px; width:440px; height:58px; --delay:0ms"><svg width="440" height="58" viewBox="0 0 440 58"><path d="M0 46 L426 46" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M440 46 L424 38 L424 54 Z" fill="#1F2A44"/></svg><p class="msg-l">Dial 12031</p></div>
+<div class="pk fragment" data-fragment-index="2" data-delay="300" data-dur="1200" style="offset-path: path('M 300 570 L 740 570'); --delay:300ms; --dur:1200ms"></div>
+<div class="ov keep fragment msg" data-fragment-index="2" data-delay="1500" style="left:740px; top:584px; width:440px; height:58px; --delay:1500ms"><svg width="440" height="58" viewBox="0 0 440 58"><path d="M0 46 L426 46" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M440 46 L424 38 L424 54 Z" fill="#1F2A44"/></svg><p class="msg-l">Ring</p></div>
+<div class="pk fragment" data-fragment-index="2" data-delay="1600" data-dur="1200" style="offset-path: path('M 740 630 L 1180 630'); --delay:1600ms; --dur:1200ms"></div>
+<div class="ov keep fragment msg" data-fragment-index="3" data-delay="0" style="left:740px; top:666px; width:440px; height:58px; --delay:0ms"><svg width="440" height="58" viewBox="0 0 440 58"><path d="M440 46 L14 46" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M0 46 L16 38 L16 54 Z" fill="#1F2A44"/></svg><p class="msg-l">Answer</p></div>
+<div class="pk fragment" data-fragment-index="3" data-delay="300" data-dur="1200" style="offset-path: path('M 1180 712 L 740 712'); --delay:300ms; --dur:1200ms"></div>
+<div class="ov keep fragment msg" data-fragment-index="3" data-delay="1500" style="left:300px; top:726px; width:440px; height:58px; --delay:1500ms"><svg width="440" height="58" viewBox="0 0 440 58"><path d="M440 46 L14 46" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M0 46 L16 38 L16 54 Z" fill="#1F2A44"/></svg><p class="msg-l">Connected</p></div>
+<div class="pk fragment" data-fragment-index="3" data-delay="1600" data-dur="1200" style="offset-path: path('M 740 772 L 300 772'); --delay:1600ms; --dur:1200ms"></div>
+<div class="ov keep fragment msg msg-v" data-fragment-index="4" data-delay="0" style="left:300px; top:812px; width:880px; height:58px; --delay:0ms"><svg width="880" height="58" viewBox="0 0 880 58"><path d="M14 46 L866 46" stroke="#2F5BEA" stroke-width="5" fill="none"/><path d="M880 46 L864 38 L864 54 Z" fill="#2F5BEA"/><path d="M0 46 L16 38 L16 54 Z" fill="#2F5BEA"/></svg><p class="msg-l">Voice, phone to phone</p></div>
+<div class="pk fragment" data-fragment-index="4" data-delay="300" data-dur="1800" style="offset-path: path('M 314 858 L 1166 858'); --delay:300ms; --dur:1800ms"></div>
+<div class="pk fragment" data-fragment-index="4" data-delay="300" data-dur="1800" style="offset-path: path('M 1166 858 L 314 858'); --delay:300ms; --dur:1800ms"></div>
+<div class="pk fragment" data-fragment-index="4" data-delay="750" data-dur="1800" style="offset-path: path('M 314 858 L 1166 858'); --delay:750ms; --dur:1800ms"></div>
+<div class="pk fragment" data-fragment-index="4" data-delay="750" data-dur="1800" style="offset-path: path('M 1166 858 L 314 858'); --delay:750ms; --dur:1800ms"></div>
+<div class="pk fragment" data-fragment-index="4" data-delay="1200" data-dur="1800" style="offset-path: path('M 314 858 L 1166 858'); --delay:1200ms; --dur:1800ms"></div>
+<div class="pk fragment" data-fragment-index="4" data-delay="1200" data-dur="1800" style="offset-path: path('M 1166 858 L 314 858'); --delay:1200ms; --dur:1800ms"></div>
+<div class="pk fragment" data-fragment-index="5" data-delay="300" data-dur="1300" style="offset-path: path('M 1430 392 L 1581 392 L 1732 392'); --delay:300ms; --dur:1300ms"></div>
+<div class="ov keep fragment env env-o" data-fragment-index="5" data-delay="500" style="left:1370px; top:470px; width:422px; height:236px; --delay:500ms"><p class="env-k">Public, what KurNet sees</p><p class="env-v">100.3.10.2 → 100.3.20.2</p><div class="env env-i" style="left:22px; top:104px; width:374px; height:108px"><p class="env-k">Private, inside</p><p class="env-v">11032 → 21032</p></div></div>
+<div class="ov keep fragment gre-c" data-fragment-index="5" data-delay="500" style="left:1370px; top:728px; width:422px; --delay:500ms"><p class="hop-k" style="text-align:left">GRE tunnel</p><p class="hop-d" style="text-align:left">Numbers starting with 2 go to the Yanar CME</p></div>
+<div class="foot"><p class="foot-l">Two Companies, One ISP</p><p class="foot-r"></p></div>
+<aside>A call has two parts: the setup goes through the CME, the voice does not. [click] A phone gets its address from DHCP, and option 150 tells it where the CME is; it registers and gets its number. [click] 11031 dials 12031, and the CME makes 12031 ring. [click] 12031 answers, and the CME connects the call. [click] Now the voice goes straight from phone to phone, routed like any other packet. [click] To call Yanar, the CME sends numbers starting with 2 to the Yanar CME. KurNet drops private addresses, so headquarters wraps each packet in a public one, from 100.3.10.2 to 100.3.20.2: the GRE tunnel.</aside>
+</section>
+<section id="voice" class="dense">
+<div class="zone z-net" style="left:600px; top:96px; width:720px; height:166px"></div>
+<div class="zone z-ul" style="left:40px; top:290px; width:600px; height:625px"></div>
+<div class="zone z-isp" style="left:680px; top:290px; width:560px; height:310px"></div>
+<div class="zone z-ye" style="left:1280px; top:290px; width:600px; height:625px"></div>
+<p class="zl zl-net" style="left:620px; top:104px">Internet zone</p>
+<p class="zl zl-ul" style="left:64px; top:304px">Ulduz Logistics<span>10.3.0.0/16</span></p>
+<p class="zl zl-isp" style="left:700px; top:304px">KurNet ISP<span>100.3.0.0/16</span></p>
+<p class="zl zl-ye" style="right:64px; top:304px">Yanar Energy<span>10.103.0.0/16</span></p>
+<svg style="position:absolute; left:0; top:0" width="1920" height="1080" viewBox="0 0 1920 1080" aria-label="Voice: the lab network redrawn"><path d="M490 500 L1430 500" stroke="#2F5BEA" stroke-opacity="0.16" stroke-width="34" stroke-linecap="round" fill="none"/><path d="M960 370 L800 185" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M960 370 L1110 185" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M960 370 L820 500" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M960 370 L1100 500" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M820 500 L1100 500" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M490 500 L820 500" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M1430 500 L1100 500" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M490 500 L190 730" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M490 500 L490 730" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M190 730 L490 730" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M1430 500 L1730 730" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M1430 500 L1430 730" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M1730 730 L1430 730" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M190 730 L190 830" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M490 500 L290 500" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M1430 500 L1630 500" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M290 500 L150 430" stroke="#98A2B3" stroke-width="2.5" fill="none"/><path d="M290 500 L150 570" stroke="#98A2B3" stroke-width="2.5" fill="none"/><path d="M190 830 L285 830" stroke="#98A2B3" stroke-width="2.5" fill="none"/><path d="M1630 500 L1770 570" stroke="#98A2B3" stroke-width="2.5" fill="none"/><rect x="160" y="814" width="60" height="32" rx="7" fill="#FFFFFF" stroke="#1F2A44" stroke-width="2.5"/><path d="M175 825 H203 M198 821 L204 825 L198 829 M205 835 H177 M182 831 L176 835 L182 839" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="260" y="484" width="60" height="32" rx="7" fill="#FFFFFF" stroke="#1F2A44" stroke-width="2.5"/><path d="M275 495 H303 M298 491 L304 495 L298 499 M305 505 H277 M282 501 L276 505 L282 509" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="1600" y="484" width="60" height="32" rx="7" fill="#FFFFFF" stroke="#1F2A44" stroke-width="2.5"/><path d="M1615 495 H1643 M1638 491 L1644 495 L1638 499 M1645 505 H1617 M1622 501 L1616 505 L1622 509" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="130" y="421" width="40" height="26" rx="6" fill="#FFFFFF" stroke="#1F2A44" stroke-width="2.5"/><rect x="127" y="411" width="46" height="10" rx="5" fill="#1F2A44"/><circle cx="142" cy="433" r="2" fill="#1F2A44"/><circle cx="142" cy="440" r="2" fill="#1F2A44"/><circle cx="150" cy="433" r="2" fill="#1F2A44"/><circle cx="150" cy="440" r="2" fill="#1F2A44"/><circle cx="158" cy="433" r="2" fill="#1F2A44"/><circle cx="158" cy="440" r="2" fill="#1F2A44"/><rect x="130" y="561" width="40" height="26" rx="6" fill="#FFFFFF" stroke="#1F2A44" stroke-width="2.5"/><rect x="127" y="551" width="46" height="10" rx="5" fill="#1F2A44"/><circle cx="142" cy="573" r="2" fill="#1F2A44"/><circle cx="142" cy="580" r="2" fill="#1F2A44"/><circle cx="150" cy="573" r="2" fill="#1F2A44"/><circle cx="150" cy="580" r="2" fill="#1F2A44"/><circle cx="158" cy="573" r="2" fill="#1F2A44"/><circle cx="158" cy="580" r="2" fill="#1F2A44"/><rect x="265" y="821" width="40" height="26" rx="6" fill="#FFFFFF" stroke="#1F2A44" stroke-width="2.5"/><rect x="262" y="811" width="46" height="10" rx="5" fill="#1F2A44"/><circle cx="277" cy="833" r="2" fill="#1F2A44"/><circle cx="277" cy="840" r="2" fill="#1F2A44"/><circle cx="285" cy="833" r="2" fill="#1F2A44"/><circle cx="285" cy="840" r="2" fill="#1F2A44"/><circle cx="293" cy="833" r="2" fill="#1F2A44"/><circle cx="293" cy="840" r="2" fill="#1F2A44"/><rect x="1750" y="561" width="40" height="26" rx="6" fill="#FFFFFF" stroke="#1F2A44" stroke-width="2.5"/><rect x="1747" y="551" width="46" height="10" rx="5" fill="#1F2A44"/><circle cx="1762" cy="573" r="2" fill="#1F2A44"/><circle cx="1762" cy="580" r="2" fill="#1F2A44"/><circle cx="1770" cy="573" r="2" fill="#1F2A44"/><circle cx="1770" cy="580" r="2" fill="#1F2A44"/><circle cx="1778" cy="573" r="2" fill="#1F2A44"/><circle cx="1778" cy="580" r="2" fill="#1F2A44"/></svg>
+<div class="rt " style="left:685px; top:143px; width:230px; height:84px"><p class="rt-h">DNS</p><p class="rt-s">100.3.200.53</p></div>
+<div class="rt " style="left:960px; top:143px; width:300px; height:84px"><p class="rt-h">Web</p><p class="rt-s">www.eminbakhishli.az</p></div>
+<div class="rt rt-isp" style="left:870px; top:338px; width:180px; height:64px"><p class="rt-h">KN-DC</p></div>
+<div class="rt rt-isp" style="left:730px; top:468px; width:180px; height:64px"><p class="rt-h">KN-WEST</p></div>
+<div class="rt rt-isp" style="left:1010px; top:468px; width:180px; height:64px"><p class="rt-h">KN-EAST</p></div>
+<div class="rt rt-hq" style="left:390px; top:458px; width:200px; height:84px"><p class="rt-h">UL-HQ</p><p class="rt-s">Baku</p></div>
+<div class="rt " style="left:90px; top:688px; width:200px; height:84px"><p class="rt-h">UL-BR1</p><p class="rt-s">Ganja</p></div>
+<div class="rt " style="left:390px; top:688px; width:200px; height:84px"><p class="rt-h">UL-BR2</p><p class="rt-s">Sumqayit</p></div>
+<div class="rt rt-ye rt-hq" style="left:1330px; top:458px; width:200px; height:84px"><p class="rt-h">YE-HQ</p><p class="rt-s">Baku</p></div>
+<div class="rt " style="left:1330px; top:688px; width:200px; height:84px"><p class="rt-h">YE-BR2</p><p class="rt-s">Shaki</p></div>
+<div class="rt " style="left:1630px; top:688px; width:200px; height:84px"><p class="rt-h">YE-BR1</p><p class="rt-s">Lankaran</p></div>
+<p class="badge " style="left:546px; top:441px">CME</p>
+<p class="badge badge-g" style="left:1486px; top:441px">CME</p>
+<p class="ep" style="left:90px; top:454px; width:120px">11031</p>
+<p class="ep" style="left:90px; top:594px; width:120px">11032</p>
+<p class="ep" style="left:225px; top:854px; width:120px">12031</p>
+<p class="ep" style="left:1710px; top:594px; width:120px">21032</p>
+<p class="ml" style="left:760px; top:612px; width:400px">GRE tunnel 10.3.254.0/30</p>
+<p class="dg-t">Voice</p>
+<p class="chip fragment" data-fragment-index="1" style="left:40px; top:948px; width:1100px">Test 1: 11031 in Baku calls 12031 in Ganja</p>
+<div class="pk fragment" data-fragment-index="1" data-delay="150" data-dur="2582" style="offset-path: path('M 150 430 L 290 500 L 490 500 L 190 730 L 190 830 L 285 830'); --delay:150ms; --dur:2582ms"></div>
+<p class="res fragment" data-fragment-index="1" data-delay="2832" style="left:1180px; top:947px; width:700px; color:#2F5BEA; --delay:2832ms">Connected</p>
+<p class="chip fragment" data-fragment-index="2" style="left:40px; top:948px; width:1100px">Test 2: 11032 calls 21032 at Yanar Energy</p>
+<div class="pk fragment" data-fragment-index="2" data-delay="150" data-dur="4592" style="offset-path: path('M 150 570 L 290 500 L 490 500 L 820 500 L 1100 500 L 1430 500 L 1630 500 L 1770 570'); --delay:150ms; --dur:4592ms"></div>
+<div class="ov tag fragment" data-fragment-index="2" data-delay="1140" style="left:770px; top:546px; --delay:1140ms"><b>GRE</b> 100.3.10.2 → 100.3.20.2</div>
+<p class="res fragment" data-fragment-index="2" data-delay="4842" style="left:1180px; top:947px; width:700px; color:#2F5BEA; --delay:4842ms">Connected, through the tunnel</p>
+<aside>And the calls on the map. [click] 11031 in Baku calls 12031 in Ganja, across the serial link, and it connects. [click] For the bonus, 11032 calls 21032 at Yanar through the GRE tunnel, and that connects too.</aside>
+</section>
+<section id="acl" class="dense">
+<div class="zone z-net" style="left:600px; top:96px; width:720px; height:166px"></div>
+<div class="zone z-ul" style="left:40px; top:290px; width:600px; height:625px"></div>
+<div class="zone z-isp" style="left:680px; top:290px; width:560px; height:310px"></div>
+<div class="zone z-ye" style="left:1280px; top:290px; width:600px; height:625px"></div>
+<p class="zl zl-net" style="left:620px; top:104px">Internet zone</p>
+<p class="zl zl-ul" style="left:64px; top:304px">Ulduz Logistics<span>10.3.0.0/16</span></p>
+<p class="zl zl-isp" style="left:700px; top:304px">KurNet ISP<span>100.3.0.0/16</span></p>
+<p class="zl zl-ye" style="right:64px; top:304px">Yanar Energy<span>10.103.0.0/16</span></p>
+<svg style="position:absolute; left:0; top:0" width="1920" height="1080" viewBox="0 0 1920 1080" aria-label="ACL: the lab network redrawn"><path d="M960 370 L800 185" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M960 370 L1110 185" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M960 370 L820 500" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M960 370 L1100 500" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M820 500 L1100 500" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M490 500 L820 500" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M1430 500 L1100 500" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M490 500 L190 730" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M490 500 L490 730" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M190 730 L490 730" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M1430 500 L1730 730" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M1430 500 L1430 730" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M1730 730 L1430 730" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M1730 730 L1730 830" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M1430 500 L1630 500" stroke="#1F2A44" stroke-width="3" fill="none"/><path d="M1630 500 L1770 430" stroke="#98A2B3" stroke-width="2.5" fill="none"/><path d="M1630 500 L1770 570" stroke="#98A2B3" stroke-width="2.5" fill="none"/><path d="M1730 830 L1635 830" stroke="#98A2B3" stroke-width="2.5" fill="none"/><path d="M1730 830 L1825 830" stroke="#98A2B3" stroke-width="2.5" fill="none"/><rect x="1700" y="814" width="60" height="32" rx="7" fill="#FFFFFF" stroke="#1F2A44" stroke-width="2.5"/><path d="M1715 825 H1743 M1738 821 L1744 825 L1738 829 M1745 835 H1717 M1722 831 L1716 835 L1722 839" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="1600" y="484" width="60" height="32" rx="7" fill="#FFFFFF" stroke="#1F2A44" stroke-width="2.5"/><path d="M1615 495 H1643 M1638 491 L1644 495 L1638 499 M1645 505 H1617 M1622 501 L1616 505 L1622 509" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="1750" y="421" width="40" height="26" rx="6" fill="#FFFFFF" stroke="#1F2A44" stroke-width="2.5"/><rect x="1747" y="411" width="46" height="10" rx="5" fill="#1F2A44"/><circle cx="1762" cy="433" r="2" fill="#1F2A44"/><circle cx="1762" cy="440" r="2" fill="#1F2A44"/><circle cx="1770" cy="433" r="2" fill="#1F2A44"/><circle cx="1770" cy="440" r="2" fill="#1F2A44"/><circle cx="1778" cy="433" r="2" fill="#1F2A44"/><circle cx="1778" cy="440" r="2" fill="#1F2A44"/><rect x="1750" y="561" width="40" height="26" rx="6" fill="#FFFFFF" stroke="#1F2A44" stroke-width="2.5"/><rect x="1747" y="551" width="46" height="10" rx="5" fill="#1F2A44"/><circle cx="1762" cy="573" r="2" fill="#1F2A44"/><circle cx="1762" cy="580" r="2" fill="#1F2A44"/><circle cx="1770" cy="573" r="2" fill="#1F2A44"/><circle cx="1770" cy="580" r="2" fill="#1F2A44"/><circle cx="1778" cy="573" r="2" fill="#1F2A44"/><circle cx="1778" cy="580" r="2" fill="#1F2A44"/><rect x="1615" y="821" width="40" height="26" rx="6" fill="#FFFFFF" stroke="#1F2A44" stroke-width="2.5"/><rect x="1612" y="811" width="46" height="10" rx="5" fill="#1F2A44"/><circle cx="1627" cy="833" r="2" fill="#1F2A44"/><circle cx="1627" cy="840" r="2" fill="#1F2A44"/><circle cx="1635" cy="833" r="2" fill="#1F2A44"/><circle cx="1635" cy="840" r="2" fill="#1F2A44"/><circle cx="1643" cy="833" r="2" fill="#1F2A44"/><circle cx="1643" cy="840" r="2" fill="#1F2A44"/><rect x="1805" y="821" width="40" height="26" rx="6" fill="#FFFFFF" stroke="#1F2A44" stroke-width="2.5"/><rect x="1802" y="811" width="46" height="10" rx="5" fill="#1F2A44"/><circle cx="1817" cy="833" r="2" fill="#1F2A44"/><circle cx="1817" cy="840" r="2" fill="#1F2A44"/><circle cx="1825" cy="833" r="2" fill="#1F2A44"/><circle cx="1825" cy="840" r="2" fill="#1F2A44"/><circle cx="1833" cy="833" r="2" fill="#1F2A44"/><circle cx="1833" cy="840" r="2" fill="#1F2A44"/></svg>
+<div class="rt " style="left:685px; top:143px; width:230px; height:84px"><p class="rt-h">DNS</p><p class="rt-s">100.3.200.53</p></div>
+<div class="rt " style="left:960px; top:143px; width:300px; height:84px"><p class="rt-h">Web</p><p class="rt-s">www.eminbakhishli.az</p></div>
+<div class="rt rt-isp" style="left:870px; top:338px; width:180px; height:64px"><p class="rt-h">KN-DC</p></div>
+<div class="rt rt-isp" style="left:730px; top:468px; width:180px; height:64px"><p class="rt-h">KN-WEST</p></div>
+<div class="rt rt-isp" style="left:1010px; top:468px; width:180px; height:64px"><p class="rt-h">KN-EAST</p></div>
+<div class="rt rt-hq" style="left:390px; top:458px; width:200px; height:84px"><p class="rt-h">UL-HQ</p><p class="rt-s">Baku</p></div>
+<div class="rt " style="left:90px; top:688px; width:200px; height:84px"><p class="rt-h">UL-BR1</p><p class="rt-s">Ganja</p></div>
+<div class="rt " style="left:390px; top:688px; width:200px; height:84px"><p class="rt-h">UL-BR2</p><p class="rt-s">Sumqayit</p></div>
+<div class="rt rt-ye rt-hq" style="left:1330px; top:458px; width:200px; height:84px"><p class="rt-h">YE-HQ</p><p class="rt-s">Baku</p></div>
+<div class="rt " style="left:1330px; top:688px; width:200px; height:84px"><p class="rt-h">YE-BR2</p><p class="rt-s">Shaki</p></div>
+<div class="rt " style="left:1630px; top:688px; width:200px; height:84px"><p class="rt-h">YE-BR1</p><p class="rt-s">Lankaran</p></div>
+<p class="badge badge-g" style="left:1486px; top:441px">CME</p>
+<p class="badge badge-o" style="left:1786px; top:671px">ACL</p>
+<p class="ep" style="left:1710px; top:454px; width:120px">21031<span>CEO</span></p>
+<p class="ep" style="left:1710px; top:594px; width:120px">21032</p>
+<p class="ep" style="left:1575px; top:854px; width:120px">22031</p>
+<p class="ep" style="left:1765px; top:854px; width:120px">22032<span>lobby</span></p>
+
+<p class="dg-t">ACL</p>
+<p class="dg-k" style="left:1440px; top:30px; width:440px"><span style="color:#2F5BEA">blue: allowed</span><br><span style="color:#C2410C">orange: dropped</span></p>
+<p class="chip fragment" data-fragment-index="1" style="left:40px; top:948px; width:1100px">Test 1: the lobby phone 22032 calls the CEO on 21031</p>
+<div class="pk fragment" data-fragment-index="1" data-delay="150" data-dur="1592" style="offset-path: path('M 1825 830 L 1730 830 L 1730 730 L 1430 500'); --delay:150ms; --dur:1592ms"></div>
+<div class="pk fragment pk-o" data-fragment-index="1" data-delay="2500" data-dur="1100" style="offset-path: path('M 1825 830 L 1730 830 L 1730 776'); --delay:2500ms; --dur:1100ms"></div>
+<div class="ov xm fragment" data-fragment-index="1" data-delay="3600" style="left:1707px; top:753px; --delay:3600ms"><svg width="46" height="46" viewBox="0 0 46 46"><path d="M15 15 L31 31 M31 15 L15 31" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/></svg></div>
+<p class="res fragment" data-fragment-index="1" data-delay="3700" style="left:1180px; top:947px; width:700px; color:#C2410C; --delay:3700ms">It rings, but the voice is dropped</p>
+<p class="chip fragment" data-fragment-index="2" style="left:40px; top:948px; width:1100px">Test 2: 22031 calls the CEO</p>
+<div class="pk fragment" data-fragment-index="2" data-delay="150" data-dur="2582" style="offset-path: path('M 1635 830 L 1730 830 L 1730 730 L 1430 500 L 1630 500 L 1770 430'); --delay:150ms; --dur:2582ms"></div>
+<p class="res fragment" data-fragment-index="2" data-delay="2832" style="left:1180px; top:947px; width:700px; color:#2F5BEA; --delay:2832ms">Voice gets through</p>
+<p class="chip fragment" data-fragment-index="3" style="left:40px; top:948px; width:1100px">Test 3: the lobby phone calls 21032</p>
+<div class="pk fragment" data-fragment-index="3" data-delay="150" data-dur="2582" style="offset-path: path('M 1825 830 L 1730 830 L 1730 730 L 1430 500 L 1630 500 L 1770 570'); --delay:150ms; --dur:2582ms"></div>
+<p class="res fragment" data-fragment-index="3" data-delay="2832" style="left:1180px; top:947px; width:700px; color:#2F5BEA; --delay:2832ms">Voice gets through</p>
+<aside>Now the ACL. The lobby phone in Lankaran, 22032, must not talk to the CEO, 21031. An ACL needs fixed addresses, and Packet Tracer's DHCP has no reservations, so each phone sits alone in VLAN 21. The ACL sits on that subinterface, in and out. [click] The lobby calls the CEO: the setup goes through the CME, so the phone shows Connected, but the voice is dropped at the branch router. [click] Another phone still reaches the CEO. [click] And the lobby still reaches everyone else.</aside>
+</section>
+<section id="tests" class="foot-pad">
+<h2 class="t">Tests</h2>
+<figure class="shot" style="left:128px; top:266px; width:480px"><figcaption class="shot-bar"><span class="shot-dev">UL-BR2-PC1-EB</span><span class="shot-cmd">ipconfig /all</span></figcaption><div class="shot-img fix" style="height:148px; background:#000000"><img src="file:///C:/Users/eminb/Desktop/Telecommunicationsfinal/presentation/img/shots/dhcp.png" style="width:480px" alt="ipconfig on UL-BR2-PC1-EB: 10.3.30.12 from DHCP server 10.3.30.1, DNS server 100.3.200.53"></div><p class="shot-cap">DHCP lease</p></figure>
+<figure class="shot" style="left:660px; top:266px; width:480px"><figcaption class="shot-bar"><span class="shot-dev">UL-BR2-PC1-EB</span><span class="shot-cmd">nslookup</span></figcaption><div class="shot-img fix" style="height:148px; background:#000000"><img src="file:///C:/Users/eminb/Desktop/Telecommunicationsfinal/presentation/img/shots/dns.png" style="width:480px" alt="nslookup www.eminbakhishli.az answers 100.3.200.80"></div><p class="shot-cap">DNS answer</p></figure>
+<figure class="shot" style="left:1192px; top:266px; width:600px"><figcaption class="shot-bar"><span class="shot-dev">UL-BR1-PC1-EB</span><span class="shot-cmd">web browser</span></figcaption><div class="shot-img fix" style="height:148px"><img src="file:///C:/Users/eminb/Desktop/Telecommunicationsfinal/presentation/img/shots/web.png" style="width:600px" alt="The browser opens www.eminbakhishli.az by name"></div><p class="shot-cap">Page opens by name</p></figure>
+<figure class="shot" style="left:128px; top:602px; width:480px"><figcaption class="shot-bar"><span class="shot-dev">UL-HQ-EB</span><span class="shot-cmd">show ip nat translations</span></figcaption><div class="shot-img fix" style="height:152px"><img src="file:///C:/Users/eminb/Desktop/Telecommunicationsfinal/presentation/img/shots/pat.png" style="width:480px" alt="PAT translations on UL-HQ-EB: private addresses behind 100.3.10.2"></div><p class="shot-cap">PAT at headquarters</p></figure>
+<figure class="shot" style="left:660px; top:602px; width:480px"><figcaption class="shot-bar"><span class="shot-dev">IP phones</span><span class="shot-cmd">12031 and 21032</span></figcaption><div class="shot-img mid" style="height:168px; background:#F2F4F7"><img src="file:///C:/Users/eminb/Desktop/Telecommunicationsfinal/presentation/img/shots/call_in.png" style="width:206px" alt="Phone 12031 shows a connected call from 11031"><img src="file:///C:/Users/eminb/Desktop/Telecommunicationsfinal/presentation/img/shots/call_x.png" style="width:206px" alt="Phone 21032 shows a connected call from 11032"></div><p class="shot-cap">Calls connect</p></figure>
+<figure class="shot" style="left:1192px; top:602px; width:600px"><figcaption class="shot-bar"><span class="shot-dev">YE-BR1-EB</span><span class="shot-cmd">show access-lists, simulation</span></figcaption><div class="shot-img fix" style="height:152px"><img src="file:///C:/Users/eminb/Desktop/Telecommunicationsfinal/presentation/img/shots/acl.png" style="width:600px" alt="The deny lines count matches and simulation shows the lobby voice packet denied and dropped"></div><p class="shot-cap">Lobby voice dropped</p></figure>
+<div class="foot"><p class="foot-l">Two Companies, One ISP</p><p class="foot-r"></p></div>
+<aside>Everything was tested. The branch PC got its address by DHCP, resolved the name and opened the page. The NAT table shows inside addresses behind 100.3.10.2. Both calls connect, inside and between the companies. And the deny lines count the blocked call, while simulation shows the voice dropped.</aside>
+</section>
+<section id="security" class="foot-pad">
+<h2 class="t">Security</h2>
+<div class="pts" style="width:820px; margin-top:44px">
+<div class="pt-row"><p class="pt-n">1</p><p class="pt-tx">SSH version 2 only, local admin user</p></div>
+<div class="pt-row"><p class="pt-n">2</p><p class="pt-tx">Logins only from the management VLANs</p></div>
+<div class="pt-row"><p class="pt-n">3</p><p class="pt-tx">3 failed logins: locked for 2 minutes</p></div>
+<div class="pt-row"><p class="pt-n">4</p><p class="pt-tx">Port security, unused ports shut</p></div>
+<div class="pt-row"><p class="pt-n">5</p><p class="pt-tx">Empty native VLAN, no trunk negotiation</p></div>
+<div class="pt-row"><p class="pt-n">6</p><p class="pt-tx">Spoofed addresses dropped at the ISP edge</p></div>
+</div>
+<figure class="shot" style="left:1080px; top:236px; width:712px"><figcaption class="shot-bar"><span class="shot-dev">YE-ADMIN-PC-EB</span><span class="shot-cmd">management VLAN</span></figcaption><div class="shot-img fix" style="background:#000000"><img src="file:///C:/Users/eminb/Desktop/Telecommunicationsfinal/presentation/img/shots/ssh_in.png" style="width:524px" alt="SSH from the admin PC reaches the YE-BR1-SW-EB prompt"></div><p class="shot-cap">Admin PC: SSH works</p></figure>
+<figure class="shot" style="left:1080px; top:468px; width:712px"><figcaption class="shot-bar"><span class="shot-dev">YE-HQ-PC1-EB</span><span class="shot-cmd">data VLAN</span></figcaption><div class="shot-img fix" style="background:#000000"><img src="file:///C:/Users/eminb/Desktop/Telecommunicationsfinal/presentation/img/shots/ssh_no.png" style="width:696px" alt="SSH from a data PC is refused"></div><p class="shot-cap">Data PC: refused</p></figure>
+<figure class="shot" style="left:1080px; top:748px; width:712px"><figcaption class="shot-bar"><span class="shot-dev">YE-BR1-SW-EB</span><span class="shot-cmd">login banner</span></figcaption><div class="shot-img fix" style="background:#000000"><img src="file:///C:/Users/eminb/Desktop/Telecommunicationsfinal/presentation/img/shots/banner.png" style="width:636px" alt="Login banner with the owner's name and student ID"></div><p class="shot-cap">Banner on every device</p></figure>
+<div class="foot"><p class="foot-l">Two Companies, One ISP</p><p class="foot-r"></p></div>
+<aside>Security is the same everywhere. SSH version 2 with a local user, only from the management VLANs: the admin PC gets in, an ordinary PC is refused. Three failed logins lock a router for two minutes. Unused ports are shut, the ISP link drops spoofed addresses both ways, and every device shows a banner with my name and ID.</aside>
+</section>
+<section id="close" class="foot-pad">
+<svg style="position:absolute; left:0; top:0" width="1920" height="1080" viewBox="0 0 1920 1080" aria-label="Two company rings joined through an ISP triangle">
+<g stroke="#D0D5DD" stroke-width="4" stroke-linecap="round" fill="none">
+<path d="M1330 640 L1250 730 L1330 730 Z M1330 640 L1450 640 L1570 640 L1690 640 M1450 640 L1510 560 L1570 640 M1510 560 L1510 490 M1690 640 L1690 730 L1770 730 Z"/>
+</g>
+<rect x="1497" y="464" width="26" height="26" rx="6" fill="#FFFFFF" stroke="#98A2B3" stroke-width="4"/>
+<g fill="#FFFFFF" stroke-width="4">
+<circle cx="1330" cy="640" r="14" stroke="#2F5BEA"/><circle cx="1250" cy="730" r="10" stroke="#2F5BEA"/><circle cx="1330" cy="730" r="10" stroke="#2F5BEA"/>
+<circle cx="1450" cy="640" r="12" stroke="#98A2B3"/><circle cx="1570" cy="640" r="12" stroke="#98A2B3"/><circle cx="1510" cy="560" r="12" stroke="#98A2B3"/>
+<circle cx="1690" cy="640" r="14" stroke="#079455"/><circle cx="1690" cy="730" r="10" stroke="#079455"/><circle cx="1770" cy="730" r="10" stroke="#079455"/>
+</g>
+</svg>
+<p class="end-k">Thank you</p>
+<h2 class="end-h" style="margin-top:24px">Questions<b>?</b></h2>
+<div class="foot"><p class="foot-l">Emin Bakhishli, 240104003</p><p class="foot-r"></p></div>
+<aside>So that is my network: two companies, one ISP, every service tested end to end. Thank you, I am happy to answer your questions.</aside>
+</section>
+<section id="plan" class="foot-pad">
+<h2 class="t">Plan</h2>
+<table class="plan" style="margin-top:36px">
+<tr><th>Site</th><th>Data, VLAN 10</th><th>Voice, VLAN 20</th><th>Voice, VLAN 21</th><th>Mgmt, VLAN 99</th><th>Phones</th></tr>
+<tr><td class="k">UL-HQ, Baku</td><td>10.3.10.0/24</td><td>10.3.11.0/24</td><td></td><td>10.3.19.0/24</td><td>11031, 11032</td></tr>
+<tr><td class="k">UL-BR1, Ganja</td><td>10.3.20.0/24</td><td>10.3.21.0/24</td><td></td><td>10.3.29.0/24</td><td>12031, 12032</td></tr>
+<tr class="gap"><td class="k">UL-BR2, Sumqayit</td><td>10.3.30.0/24</td><td>10.3.31.0/24</td><td></td><td>10.3.39.0/24</td><td>13031, 13032</td></tr>
+<tr><td class="k">YE-HQ, Baku</td><td>10.103.10.0/24</td><td>10.103.11.0/24</td><td>10.103.12.0/24</td><td>10.103.19.0/24</td><td>21031, 21032</td></tr>
+<tr><td class="k">YE-BR1, Lankaran</td><td>10.103.20.0/24</td><td>10.103.21.0/24</td><td>10.103.22.0/24</td><td>10.103.29.0/24</td><td>22031, 22032</td></tr>
+<tr><td class="k">YE-BR2, Shaki</td><td>10.103.30.0/24</td><td>10.103.31.0/24</td><td></td><td>10.103.39.0/24</td><td>23031, 23032</td></tr>
+</table>
+<table class="plan" style="margin-top:44px">
+<tr><th>Links</th><th></th><th>KurNet</th><th></th></tr>
+<tr><td class="k">Ulduz ring</td><td>10.3.255.0, .4, .8 /30</td><td class="k">Core triangle</td><td>100.3.0.0, .4, .8 /30</td></tr>
+<tr><td class="k">Yanar ring</td><td>10.103.255.0, .4, .8 /30</td><td class="k">Uplinks</td><td>100.3.10.0/30, 100.3.20.0/30</td></tr>
+<tr><td class="k">GRE tunnel</td><td>10.3.254.0/30</td><td class="k">Internet zone</td><td>100.3.200.0/24, DNS .53, web .80</td></tr>
+</table>
+<div class="foot"><p class="foot-l">Backup</p><p class="foot-r"></p></div>
+<aside>Backup: the full address plan. Every gateway is .1, PCs lease from .11 and phones from .31.</aside>
+</section>
+</body></html>

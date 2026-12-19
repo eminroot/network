@@ -1,0 +1,16 @@
+<section id="security" class="foot-pad">
+<h2 class="t">Security</h2>
+<div class="pts" style="width:820px; margin-top:44px">
+<div class="pt-row"><p class="pt-n">1</p><p class="pt-tx">SSH version 2 only, local admin user</p></div>
+<div class="pt-row"><p class="pt-n">2</p><p class="pt-tx">Logins only from the management VLANs</p></div>
+<div class="pt-row"><p class="pt-n">3</p><p class="pt-tx">3 failed logins: locked for 2 minutes</p></div>
+<div class="pt-row"><p class="pt-n">4</p><p class="pt-tx">Port security, unused ports shut</p></div>
+<div class="pt-row"><p class="pt-n">5</p><p class="pt-tx">Empty native VLAN, no trunk negotiation</p></div>
+<div class="pt-row"><p class="pt-n">6</p><p class="pt-tx">Spoofed addresses dropped at the ISP edge</p></div>
+</div>
+<figure class="shot" style="left:1080px; top:236px; width:712px"><figcaption class="shot-bar"><span class="shot-dev">YE-ADMIN-PC-EB</span><span class="shot-cmd">management VLAN</span></figcaption><div class="shot-img fix" style="background:#000000"><img src="img/shots/ssh_in.png" style="width:524px" alt="SSH from the admin PC reaches the YE-BR1-SW-EB prompt"></div><p class="shot-cap">Admin PC: SSH works</p></figure>
+<figure class="shot" style="left:1080px; top:468px; width:712px"><figcaption class="shot-bar"><span class="shot-dev">YE-HQ-PC1-EB</span><span class="shot-cmd">data VLAN</span></figcaption><div class="shot-img fix" style="background:#000000"><img src="img/shots/ssh_no.png" style="width:696px" alt="SSH from a data PC is refused"></div><p class="shot-cap">Data PC: refused</p></figure>
+<figure class="shot" style="left:1080px; top:748px; width:712px"><figcaption class="shot-bar"><span class="shot-dev">YE-BR1-SW-EB</span><span class="shot-cmd">login banner</span></figcaption><div class="shot-img fix" style="background:#000000"><img src="img/shots/banner.png" style="width:636px" alt="Login banner with the owner's name and student ID"></div><p class="shot-cap">Banner on every device</p></figure>
+<div class="foot"><p class="foot-l">Two Companies, One ISP</p><p class="foot-r"></p></div>
+<aside>Security is the same everywhere. SSH version 2 with a local user, only from the management VLANs: the admin PC gets in, an ordinary PC is refused. Three failed logins lock a router for two minutes. Unused ports are shut, the ISP link drops spoofed addresses both ways, and every device shows a banner with my name and ID.</aside>
+</section>

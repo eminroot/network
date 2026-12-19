@@ -1,0 +1,185 @@
+/* Two Companies, One ISP: the deck's shared style.
+   Base, type, footer, tiles, chips, dots and frames are the Guarai deck's own values (Team 5, white version);
+   the network map classes at the bottom are new for this deck. */
+:root {
+  --bg: #FCFCFD;
+  --ink: #101828;
+  --body: #475467;
+  --muted: #667085;
+  --line: #E4E7EC;
+  --blue: #2F5BEA;
+  --orange: #F97316;
+  --orangeD: #C2410C;
+  --navy: #1F2A44;
+  --green: #079455;
+  --greenD: #067647;
+}
+
+body { font-family: 'Open Sans', Arial, sans-serif; font-size: 28px; line-height: 1.35; color: #101828; }
+
+section { padding: 112px 128px 128px; background: #FCFCFD; color: #101828; box-sizing: border-box; counter-increment: page; }
+section.foot-pad { padding: 104px 128px 160px; }
+section.dense { padding: 40px; }
+
+/* titles: plain names, medium weight */
+.t { font-family: 'Open Sans', Arial, sans-serif; font-size: 54px; font-weight: 500; line-height: 1.15; letter-spacing: -0.5px; color: #101828; }
+.sub { font-size: 30px; line-height: 1.35; color: #475467; }
+.blue { color: #2F5BEA; }
+.x { color: #2F5BEA; }
+
+/* footer band */
+.foot { position: absolute; left: 128px; bottom: 56px; width: 1664px; display: flex; justify-content: space-between; }
+.foot-l { font-size: 24px; color: #98A2B3; }
+.foot-r { font-size: 24px; color: #98A2B3; }
+.foot-r::after { content: counter(page); }
+
+/* ---------- cover ---------- */
+.cv-wrap { width: 1000px; display: flex; flex-direction: column; gap: 24px; }
+.cv-course { font-size: 28px; color: #2F5BEA; font-weight: 600; }
+.hero { font-family: 'Open Sans', Arial, sans-serif; font-size: 124px; font-weight: 700; line-height: 1.02; letter-spacing: -3.5px; color: #101828; }
+.hero b { color: #2F5BEA; font-weight: 700; }
+.cv-sub { font-size: 40px; font-weight: 400; line-height: 1.3; color: #344054; }
+.cv-by { font-size: 28px; line-height: 1.5; color: #475467; }
+.cv-lab { position: absolute; font-size: 24px; color: #475467; white-space: nowrap; text-align: center; }
+
+/* ---------- number tiles ---------- */
+.tc { padding: 30px 0 40px 0; border-top: 4px solid #2F5BEA; display: flex; flex-direction: column; gap: 12px; }
+.tc-h { font-size: 32px; font-weight: 600; line-height: 1.2; color: #101828; }
+.tc-n { font-size: 64px; font-weight: 600; line-height: 1.05; letter-spacing: -1px; color: #101828; white-space: nowrap; }
+.tc-p { font-size: 28px; line-height: 1.3; color: #475467; }
+.g { padding: 26px 0 30px 0; border-top: 2px solid #E4E7EC; display: flex; flex-direction: column; gap: 6px; }
+.g-n { font-size: 96px; font-weight: 600; line-height: 1.05; letter-spacing: -2px; color: #2F5BEA; }
+.g-l { font-size: 30px; line-height: 1.3; color: #344054; }
+.row-k { font-size: 26px; font-weight: 600; color: #2F5BEA; margin-bottom: 14px; }
+
+/* addressing: the site octets and the phone number */
+.oct { display: grid; grid-template-columns: 150px 170px 170px 170px; align-items: baseline; }
+.oct-h { font-size: 26px; font-weight: 600; color: #667085; padding-bottom: 10px; border-bottom: 2px solid #E4E7EC; }
+.oct-r { font-size: 28px; font-weight: 600; color: #667085; padding: 16px 0; border-bottom: 1px solid #E4E7EC; }
+.oct-v { font-size: 44px; font-weight: 500; color: #101828; padding: 8px 0; border-bottom: 1px solid #E4E7EC; }
+.ext { display: flex; gap: 40px; align-items: flex-start; }
+.ext-g { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.ext-d { font-size: 120px; font-weight: 600; line-height: 1; letter-spacing: -2px; color: #101828; }
+.ext-l { font-size: 26px; color: #667085; }
+.ext-e { font-size: 28px; line-height: 1.35; color: #475467; margin-top: 36px; }
+
+/* switching: one tile per VLAN */
+.vl { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0 40px; }
+.vl .g-n { font-size: 80px; }
+.vl .g-l { font-size: 28px; }
+.vl-off .g-n { color: #98A2B3; }
+
+/* numbered short lines (security) */
+.pts { display: flex; flex-direction: column; }
+.pt-row { display: flex; gap: 22px; align-items: baseline; border-top: 1px solid #E4E7EC; padding: 20px 0; }
+.pt-n { font-size: 26px; font-weight: 600; color: #2F5BEA; width: 40px; flex-shrink: 0; }
+.pt-tx { font-size: 32px; line-height: 1.3; color: #101828; }
+
+/* ---------- proof frames: a cut of the real Packet Tracer window ---------- */
+.shot { position: absolute; margin: 0; display: flex; flex-direction: column; }
+.shot-bar { height: 40px; display: flex; align-items: center; gap: 12px; padding: 0 16px; background: #F2F4F7; border: 1px solid #E4E7EC; border-bottom: 0; border-radius: 14px 14px 0 0; box-sizing: border-box; }
+.shot-dev { font-size: 19px; font-weight: 600; color: #344054; white-space: nowrap; }
+.shot-cmd { font-size: 18px; color: #667085; white-space: nowrap; }
+.shot-img { position: relative; border: 1px solid #E4E7EC; border-radius: 0 0 14px 14px; overflow: hidden; box-shadow: 0 18px 40px rgba(16, 24, 40, .10); background: #FFFFFF; }
+.shot-img img { display: block; width: 100%; height: auto; }
+.shot-img.fix { display: flex; align-items: flex-start; padding: 8px; }
+.shot-img.fix img { width: auto; max-width: 100%; flex: none; }
+.shot-img.mid { display: flex; align-items: center; justify-content: center; gap: 24px; }
+.shot-img.mid img { width: auto; flex: none; border-radius: 6px; }
+.shot-cap { margin-top: 16px; font-size: 26px; font-weight: 600; color: #101828; }
+.hl { position: absolute; box-sizing: border-box; border: 3px solid #2F5BEA; border-radius: 6px; background: rgba(47, 91, 234, .07); }
+.hl-o { border-color: #F97316; background: rgba(249, 115, 22, .08); }
+.topo { position: absolute; border: 1px solid #E4E7EC; border-radius: 14px; box-shadow: 0 18px 40px rgba(16, 24, 40, .10); }
+
+/* ---------- diagram slides ---------- */
+.dg-t { position: absolute; left: 40px; top: 28px; width: 1000px; font-size: 54px; line-height: 1.15; font-weight: 500; letter-spacing: -0.5px; color: #101828; }
+.dg-k { position: absolute; font-size: 24px; line-height: 1.35; color: #475467; text-align: right; }
+
+/* the test of the moment: chip at the bottom left, its result at the bottom right */
+.chip { position: absolute; box-sizing: border-box; font-size: 26px; line-height: 1.3; color: #FFFFFF; background: #2F5BEA; border-radius: 12px; padding: 10px 18px; }
+.chip.fragment { opacity: 0; transform: translateY(10px); transition: opacity 0.3s ease, transform 0.35s ease; }
+.chip.fragment.visible { opacity: 0; transform: translateY(0); }
+.chip.fragment.visible.current-fragment { opacity: 1; }
+.res { position: absolute; box-sizing: border-box; height: 56px; display: flex; align-items: center; justify-content: flex-end; font-size: 26px; font-weight: 600; white-space: nowrap; background: #FCFCFD; }
+.res.fragment { opacity: 0; transition: opacity 0.3s ease; }
+.res.fragment.visible { opacity: 0; }
+.res.fragment.visible.current-fragment { opacity: 1; transition: opacity 0.4s ease var(--delay, 3200ms); }
+
+/* a packet: a dot that runs along its offset-path */
+.pk { position: absolute; left: 0; top: 0; width: 26px; height: 26px; border-radius: 50%; background: #2F5BEA; box-shadow: 0 0 0 9px rgba(47, 91, 234, 0.2); offset-anchor: center; offset-rotate: 0deg; }
+.pk-o { background: #F97316; box-shadow: 0 0 0 9px rgba(249, 115, 22, 0.2); }
+.pk.fragment { opacity: 0; }
+.pk.fragment.visible { opacity: 0; animation: pkRun var(--dur, 3000ms) linear var(--delay, 150ms) both; }
+.pk.auto { animation: pkRun var(--dur, 3000ms) linear var(--delay, 900ms) both; }
+@keyframes pkRun { 0% { offset-distance: 0%; opacity: 0; } 4% { opacity: 1; } 95% { opacity: 1; } 100% { offset-distance: 100%; opacity: 0; } }
+
+/* something that happens on the way (PAT, GRE, a drop): shown while its test is current */
+.ov { position: absolute; box-sizing: border-box; }
+.ov.fragment { opacity: 0; }
+.ov.fragment.visible.current-fragment { opacity: 1; transition: opacity 0.35s ease var(--delay, 0ms); }
+.tag { height: 40px; display: flex; align-items: center; gap: 10px; padding: 0 16px; background: #FFFFFF; border: 2px solid #2F5BEA; border-radius: 999px; font-size: 21px; color: #101828; white-space: nowrap; box-shadow: 0 6px 16px rgba(16, 24, 40, .10); }
+.tag b { color: #2F5BEA; font-weight: 700; }
+.xm { width: 46px; height: 46px; border-radius: 50%; background: #F97316; box-shadow: 0 0 0 8px rgba(249, 115, 22, .22); }
+
+/* ---------- network map (tools/netmap.py) ---------- */
+.zone { position: absolute; box-sizing: border-box; border-radius: 24px; }
+.z-ul { background: #F2F6FF; border: 2px dashed #9DB4F5; }
+.z-ye { background: #F0FBF4; border: 2px dashed #8DDBAA; }
+.z-isp { background: #F2F4F7; }
+.z-net { background: #F2F4F7; }
+.zl { position: absolute; font-size: 26px; font-weight: 600; line-height: 1.2; white-space: nowrap; }
+.zl span { display: block; font-size: 21px; font-weight: 400; color: #475467; }
+.zl-ul { color: #2F5BEA; }
+.zl-ye { color: #067647; text-align: right; }
+.zl-isp { color: #475467; }
+.zl-net { color: #475467; font-size: 22px; }
+.rt { position: absolute; box-sizing: border-box; background: #FFFFFF; border: 2px solid #1F2A44; border-radius: 14px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 2px; text-align: center; }
+.rt-hq { background: #EAF0FF; border-color: #2F5BEA; }
+.rt-ye.rt-hq { background: #E3F8EA; border-color: #079455; }
+.rt-isp { background: #FFFFFF; border-color: #98A2B3; }
+.rt-h { font-size: 25px; font-weight: 600; line-height: 1.1; color: #101828; white-space: nowrap; }
+.rt-s { font-size: 20px; line-height: 1.15; color: #475467; white-space: nowrap; }
+.badge { position: absolute; height: 30px; padding: 0 12px; border-radius: 999px; font-size: 17px; font-weight: 700; line-height: 30px; color: #FFFFFF; background: #2F5BEA; white-space: nowrap; }
+.badge-g { background: #079455; }
+.badge-o { background: #F97316; }
+.ep { position: absolute; font-size: 21px; font-weight: 600; line-height: 1.15; color: #101828; text-align: center; white-space: nowrap; }
+.ep span { display: block; font-size: 18px; font-weight: 400; color: #667085; }
+.ml { position: absolute; font-size: 21px; font-weight: 600; color: #2F5BEA; white-space: nowrap; text-align: center; }
+
+/* ---------- close ---------- */
+.end-k { font-size: 28px; font-weight: 600; color: #2F5BEA; }
+.end-h { font-size: 170px; font-weight: 600; line-height: 1; letter-spacing: -3px; color: #101828; }
+.end-h b { color: #2F5BEA; font-weight: 600; }
+
+/* ---------- backup: the address plan ---------- */
+.plan { border-collapse: collapse; width: 100%; }
+.plan th { font-size: 22px; font-weight: 600; color: #667085; text-align: left; padding: 0 12px 10px 0; border-bottom: 2px solid #E4E7EC; }
+.plan td { font-size: 23px; color: #101828; padding: 9px 12px 9px 0; border-bottom: 1px solid #E4E7EC; white-space: nowrap; }
+.plan td.k { font-weight: 600; }
+.plan tr.gap td { border-bottom: 2px solid #D0D5DD; }
+
+/* ---------- explainers: one packet, one call (tools/explain.py) ---------- */
+/* steps that stay once shown, and a packet that waits where it arrived */
+.ov.keep.fragment.visible { opacity: 1; transition: opacity 0.35s ease var(--delay, 0ms); }
+.pk.stay.fragment.visible { animation-name: pkStay; }
+@keyframes pkStay { 0% { offset-distance: 0%; opacity: 0; } 4% { opacity: 1; } 100% { offset-distance: 100%; opacity: 1; } }
+.nd { position: absolute; font-size: 25px; font-weight: 600; line-height: 1.15; color: #101828; text-align: center; white-space: nowrap; }
+.nd span { display: block; font-size: 20px; font-weight: 400; color: #475467; }
+.hop { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
+.hop-k { font-size: 28px; font-weight: 600; line-height: 1.2; color: #2F5BEA; }
+.hop-d { font-size: 25px; line-height: 1.32; color: #475467; }
+.seg-l { position: absolute; left: 0; right: 0; top: 0; text-align: center; font-size: 26px; font-weight: 600; line-height: 1.3; white-space: nowrap; }
+.seg-b { position: absolute; left: 0; right: 0; bottom: 0; height: 16px; box-sizing: border-box; border: 3px solid currentColor; border-bottom: 0; border-radius: 6px 6px 0 0; }
+.msg svg { position: absolute; left: 0; top: 0; overflow: visible; }
+.msg-l { position: absolute; left: 50%; top: 0; transform: translateX(-50%); padding: 0 10px; background: #FCFCFD; font-size: 23px; font-weight: 600; line-height: 32px; color: #344054; white-space: nowrap; }
+.msg-v .msg-l { color: #2F5BEA; }
+.gre-h { position: absolute; font-size: 28px; font-weight: 600; line-height: 1.2; color: #067647; white-space: nowrap; }
+.gre-c { display: flex; flex-direction: column; gap: 6px; }
+.env { position: absolute; box-sizing: border-box; border-radius: 18px; padding: 16px 22px; }
+.env-o { background: #FFFFFF; border: 2px solid #98A2B3; box-shadow: 0 12px 28px rgba(16, 24, 40, .08); }
+.env-i { background: #EAF0FF; border: 2px solid #2F5BEA; border-radius: 12px; }
+.env-k { font-size: 20px; font-weight: 600; line-height: 1.35; color: #667085; }
+.env-i .env-k { color: #2F5BEA; }
+.env-v { font-size: 26px; font-weight: 600; line-height: 1.35; color: #101828; white-space: nowrap; }
+.tl-n { position: absolute; font-size: 34px; font-weight: 600; line-height: 1.15; color: #101828; text-align: center; white-space: nowrap; }
+.tl-n span { display: block; margin-top: 6px; font-size: 22px; font-weight: 400; color: #667085; }

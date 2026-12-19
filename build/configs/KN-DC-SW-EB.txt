@@ -1,0 +1,228 @@
+!
+version 15.0
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+service password-encryption
+!
+hostname KN-DC-SW-EB
+!
+enable secret test123
+!
+username admin secret test123
+!
+ip ssh version 2
+ip ssh time-out 60
+no ip domain-lookup
+ip domain-name kurnet.az
+!
+spanning-tree mode rapid-pvst
+spanning-tree extend system-id
+!
+interface FastEthernet0/1
+ description DNS server KN-DNS-EB VLAN 100
+ switchport access vlan 100
+ switchport mode access
+ switchport port-security
+ switchport port-security maximum 1
+ switchport port-security mac-address sticky
+ switchport port-security violation shutdown
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface FastEthernet0/2
+ description Web server KN-WEB-EB VLAN 100
+ switchport access vlan 100
+ switchport mode access
+ switchport port-security
+ switchport port-security maximum 1
+ switchport port-security mac-address sticky
+ switchport port-security violation shutdown
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface FastEthernet0/3
+ description NOC PC KN-NOC-PC-EB VLAN 99
+ switchport access vlan 99
+ switchport mode access
+ switchport port-security
+ switchport port-security maximum 1
+ switchport port-security mac-address sticky
+ switchport port-security violation shutdown
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+!
+interface FastEthernet0/4
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/5
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/6
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/7
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/8
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/9
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/10
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/11
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/12
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/13
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/14
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/15
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/16
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/17
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/18
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/19
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/20
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/21
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/22
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/23
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface FastEthernet0/24
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface GigabitEthernet0/1
+ description Trunk to KN-DC-EB Fa0/0
+ switchport trunk native vlan 333
+ switchport trunk allowed vlan 99,100,333
+ switchport mode trunk
+ switchport nonegotiate
+!
+interface GigabitEthernet0/2
+ description Unused, parked in VLAN 999
+ switchport access vlan 999
+ switchport mode access
+ shutdown
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+interface Vlan99
+ description Management SVI
+ ip address 100.3.99.2 255.255.255.0
+!
+ip default-gateway 100.3.99.1
+!
+access-list 10 remark SSH only from the management VLANs
+access-list 10 permit 100.3.99.0 0.0.0.255
+!
+banner motd #KN-DC-SW-EB | KurNet data centre switch (Internet zone) | Authorized access only, all activity is logged | Owner: Emin Bakhishli (240104003) | IT24.1 Final Project#
+!
+line con 0
+ exec-timeout 5 0
+ password test123
+ logging synchronous
+ login
+!
+line vty 0 4
+ exec-timeout 5 0
+ password test123
+ login local
+ transport input ssh
+ access-class 10 in
+line vty 5 15
+ exec-timeout 5 0
+ password test123
+ login local
+ transport input ssh
+ access-class 10 in
+!
+!
+end

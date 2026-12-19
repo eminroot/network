@@ -1,0 +1,16 @@
+<section id="switching" class="foot-pad">
+<h2 class="t">Switching</h2>
+<div class="vl" style="margin-top:48px">
+<div class="g"><p class="g-n">10</p><p class="g-l">Data</p></div>
+<div class="g"><p class="g-n">20</p><p class="g-l">Voice</p></div>
+<div class="g"><p class="g-n">21</p><p class="g-l">Voice, one phone</p></div>
+<div class="g"><p class="g-n">99</p><p class="g-l">Management</p></div>
+<div class="g vl-off"><p class="g-n">333</p><p class="g-l">Native, empty</p></div>
+<div class="g vl-off"><p class="g-n">999</p><p class="g-l">Unused ports</p></div>
+</div>
+<figure class="shot" style="left:128px; top:456px; width:900px"><figcaption class="shot-bar"><span class="shot-dev">YE-BR1-SW-EB</span><span class="shot-cmd">show vlan brief</span></figcaption><div class="shot-img"><img src="img/shots/vlans.png" alt="show vlan brief on YE-BR1-SW-EB: unused ports in VLAN 999"></div></figure>
+<figure class="shot" style="left:1102px; top:456px; width:690px"><figcaption class="shot-bar"><span class="shot-dev">YE-BR1-SW-EB</span><span class="shot-cmd">show interfaces trunk</span></figcaption><div class="shot-img"><img src="img/shots/trunk.png" alt="show interfaces trunk on YE-BR1-SW-EB: native VLAN 333"></div></figure>
+<figure class="shot" style="left:1102px; top:644px; width:690px"><figcaption class="shot-bar"><span class="shot-dev">YE-BR1-SW-EB</span><span class="shot-cmd">show port-security</span></figcaption><div class="shot-img"><img src="img/shots/portsec.png" alt="show port-security on YE-BR1-SW-EB"></div></figure>
+<div class="foot"><p class="foot-l">Two Companies, One ISP</p><p class="foot-r"></p></div>
+<aside>A switch learns which device is behind each port and sends frames only there. VLANs split it into separate networks: 10 for data, 20 for voice, 99 for management, and unused ports sit shut in VLAN 999. A tagged trunk carries them all to the router, with one subinterface per VLAN as the gateway. Port security allows one device per PC port.</aside>
+</section>

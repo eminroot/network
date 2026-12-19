@@ -1,0 +1,3227 @@
+<PACKETTRACER5>
+ <VERSION>5.3.0.0011</VERSION>
+ <NETWORK>
+  <DEVICES>
+   <DEVICE>
+    <ENGINE>
+     <TYPE model="PC-PT">Pc</TYPE>
+     <NAME translate="true">PC0</NAME>
+     <POWER>true</POWER>
+     <DESCRIPTION/>
+     <MODULE>
+      <TYPE>eNonRemovableModule</TYPE>
+      <MODEL/>
+      <SLOT>
+       <TYPE>ePtHostModule</TYPE>
+       <MODULE>
+        <TYPE>ePtHostModule</TYPE>
+        <MODEL>PT-HOST-NM-1CFE</MODEL>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>false</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>true</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>000C.CF0A.8003</MACADDRESS>
+         <BIA>000C.CF0A.8003</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+         <IP>192.168.1.2</IP>
+         <SUBNET>255.255.255.0</SUBNET>
+         <TIMEOUT>14400000</TIMEOUT>
+         <IPV6_ENABLED>false</IPV6_ENABLED>
+         <IPV6_ADDRESS_AUTOCONFIG>false</IPV6_ADDRESS_AUTOCONFIG>
+         <IPV6_LINK_LOCAL/>
+         <IPV6_DEFAULT_LINK_LOCAL>FE80::20C:CFFF:FE0A:8003</IPV6_DEFAULT_LINK_LOCAL>
+         <IPV6_ADDRESSES/>
+        </PORT>
+       </MODULE>
+      </SLOT>
+     </MODULE>
+     <GATEWAY>192.168.1.1</GATEWAY>
+     <DNS_CLIENT>
+      <SERVER_IP>192.168.0.2</SERVER_IP>
+      <SERVER_IPV6/>
+     </DNS_CLIENT>
+     <EMAIL_CLIENT>
+      <ENABLED>0</ENABLED>
+      <NAME/>
+      <MAIL_ID/>
+      <POP3_SERVER/>
+      <SMTP_SERVER/>
+      <USER/>
+      <PASSWORD/>
+      <NO_OF_MAILS>0</NO_OF_MAILS>
+     </EMAIL_CLIENT>
+     <WIRELESS_CLIENT>
+      <WIRELESS_COMMON>
+       <NETWORK_MODE>7</NETWORK_MODE>
+       <SSID>Default</SSID>
+       <ENCRYPT_TYPE>0</ENCRYPT_TYPE>
+       <AUTHEN_TYPE>0</AUTHEN_TYPE>
+       <RADIO_BAND>0</RADIO_BAND>
+       <WIDE_CHANNEL>0</WIDE_CHANNEL>
+       <STANDARD_CHANNEL>0</STANDARD_CHANNEL>
+      </WIRELESS_COMMON>
+      <PROFILES>
+       <WIRELESS_PROFILE>
+        <NAME>Default</NAME>
+        <SSID>Default</SSID>
+        <NETWORK_TYPE>7</NETWORK_TYPE>
+        <RADIO_BAND>0</RADIO_BAND>
+        <AUTHEN_TYPE>0</AUTHEN_TYPE>
+        <ENCRYPT_TYPE>0</ENCRYPT_TYPE>
+        <WEP_KEY/>
+        <WPA_EAP_USERID/>
+        <WPA_EAP_PASSWORD/>
+        <DHCP_ENABLED>1</DHCP_ENABLED>
+        <IP_ADDRESS/>
+        <SUBNET_MASK/>
+        <DEFAULT_GATEWAY/>
+        <DNS/>
+        <CHANNEL>1</CHANNEL>
+       </WIRELESS_PROFILE>
+      </PROFILES>
+      <CURRENT_PROFILE>
+       <WIRELESS_PROFILE>
+        <NAME>Default</NAME>
+        <SSID>Default</SSID>
+        <NETWORK_TYPE>7</NETWORK_TYPE>
+        <RADIO_BAND>0</RADIO_BAND>
+        <AUTHEN_TYPE>0</AUTHEN_TYPE>
+        <ENCRYPT_TYPE>0</ENCRYPT_TYPE>
+        <WEP_KEY/>
+        <WPA_EAP_USERID/>
+        <WPA_EAP_PASSWORD/>
+        <DHCP_ENABLED>1</DHCP_ENABLED>
+        <IP_ADDRESS/>
+        <SUBNET_MASK/>
+        <DEFAULT_GATEWAY/>
+        <DNS/>
+        <CHANNEL>1</CHANNEL>
+       </WIRELESS_PROFILE>
+      </CURRENT_PROFILE>
+     </WIRELESS_CLIENT>
+     <DHCP_CLIENT>
+      <PORT_DATA_MAP>
+       <PORT_DATA_ENTRY>
+        <PORT>FastEthernet</PORT>
+       </PORT_DATA_ENTRY>
+      </PORT_DATA_MAP>
+     </DHCP_CLIENT>
+     <GATEWAYV6/>
+     <DHCPV6_MAIN>
+      <ENABLED_PORTS/>
+     </DHCPV6_MAIN>
+     <FILE_MANAGER>
+      <FILE class="CDirectory">
+       <FILE_NUMBER>0</FILE_NUMBER>
+       <NAME/>
+       <DATE_TIME>0</DATE_TIME>
+       <PERMISSION>6</PERMISSION>
+       <FILE_CONTENT/>
+       <FILES>
+        <FILE class="CFileSystem">
+         <FILE_NUMBER>0</FILE_NUMBER>
+         <NAME>Desktop:</NAME>
+         <DATE_TIME>0</DATE_TIME>
+         <PERMISSION>6</PERMISSION>
+         <FILE_CONTENT/>
+         <FILES>
+          <FILE class="CFile">
+           <FILE_NUMBER>1</FILE_NUMBER>
+           <NAME>WRT300N-v1.03.6_fw,0.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CLinksysFirmwareUpgPage">
+            <TEXT/>
+            <Firmware_Version>v1.03.6</Firmware_Version>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>2</FILE_NUMBER>
+           <NAME>WRT300N-v1.1_1.51.2_fw,0.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CLinksysFirmwareUpgPage">
+            <TEXT/>
+            <Firmware_Version>v1.1_1.51.2</Firmware_Version>
+           </FILE_CONTENT>
+          </FILE>
+         </FILES>
+         <FILE_COUNTER>2</FILE_COUNTER>
+         <CAPACITY>100000000</CAPACITY>
+        </FILE>
+        <FILE class="CFileSystem">
+         <FILE_NUMBER>0</FILE_NUMBER>
+         <NAME>c:</NAME>
+         <DATE_TIME>0</DATE_TIME>
+         <PERMISSION>6</PERMISSION>
+         <FILE_CONTENT/>
+         <FILES>
+          <FILE class="CFile">
+           <FILE_NUMBER>1</FILE_NUMBER>
+           <NAME>sampleFile.txt</NAME>
+           <DATE_TIME>1259916808</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CTextFileContent">
+            <TEXT>This is a sample text file</TEXT>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>2</FILE_NUMBER>
+           <NAME>sampleFile2.txt</NAME>
+           <DATE_TIME>1259916808</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CTextFileContent">
+            <TEXT>This is a sampsdfsdfsdfsdfsdfsdfsdfsdfsdfsdfle text file</TEXT>
+           </FILE_CONTENT>
+          </FILE>
+         </FILES>
+         <FILE_COUNTER>2</FILE_COUNTER>
+         <CAPACITY>1000000000</CAPACITY>
+        </FILE>
+       </FILES>
+      </FILE>
+     </FILE_MANAGER>
+     <ALGORITHM_SETTINGS>
+      <USE_GLOBAL>true</USE_GLOBAL>
+      <CBAC_HALF_OPEN_SESSION_MULTIPLIER>1</CBAC_HALF_OPEN_SESSION_MULTIPLIER>
+      <TCP_MAX_CONNECTING_SESSIONS>100</TCP_MAX_CONNECTING_SESSIONS>
+      <TCP_MAX_OPENED_SESSIONS>1000</TCP_MAX_OPENED_SESSIONS>
+      <INTERFACE_QUEUE_SIZE>10</INTERFACE_QUEUE_SIZE>
+      <STORM_CONTROL_MULTIPLIER>10</STORM_CONTROL_MULTIPLIER>
+     </ALGORITHM_SETTINGS>
+     <TRAFFICGEN_USER_TRAFFIC/>
+     <TERMINAL_SETTINGS>
+      <BITS>9600</BITS>
+      <DATA_BITS>8</DATA_BITS>
+      <PARITY>2</PARITY>
+      <STOP_BITS>1</STOP_BITS>
+      <FLOW_CONTROL>0</FLOW_CONTROL>
+     </TERMINAL_SETTINGS>
+    </ENGINE>
+    <WORKSPACE>
+     <LOGICAL>
+      <X>286</X>
+      <Y>269</Y>
+      <DEVCLUSTERID>1-1</DEVCLUSTERID>
+      <CUSTOM_IMAGE_PHYSICAL/>
+      <CUSTOM_IMAGE_LOGICAL/>
+      <MEM_ADDR>153231720</MEM_ADDR>
+      <DEV_ADDR>153194504</DEV_ADDR>
+     </LOGICAL>
+     <PHYSICAL translate="true">Intercity,Home City,Corporate Office,Main Wiring Closet,Table,PC0</PHYSICAL>
+    </WORKSPACE>
+   </DEVICE>
+   <DEVICE>
+    <ENGINE>
+     <TYPE model="Server-PT">Server</TYPE>
+     <NAME translate="true">Server0</NAME>
+     <POWER>true</POWER>
+     <DESCRIPTION/>
+     <MODULE>
+      <TYPE>eNonRemovableModule</TYPE>
+      <MODEL/>
+      <SLOT>
+       <TYPE>ePtHostModule</TYPE>
+       <MODULE>
+        <TYPE>ePtHostModule</TYPE>
+        <MODEL>PT-HOST-NM-1CFE</MODEL>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>false</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>true</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0060.5C91.2777</MACADDRESS>
+         <BIA>0060.5C91.2777</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+         <IP>192.168.0.2</IP>
+         <SUBNET>255.255.255.0</SUBNET>
+         <TIMEOUT>14400000</TIMEOUT>
+         <IPV6_ENABLED>false</IPV6_ENABLED>
+         <IPV6_ADDRESS_AUTOCONFIG>false</IPV6_ADDRESS_AUTOCONFIG>
+         <IPV6_LINK_LOCAL/>
+         <IPV6_DEFAULT_LINK_LOCAL>FE80::260:5CFF:FE91:2777</IPV6_DEFAULT_LINK_LOCAL>
+         <IPV6_ADDRESSES/>
+        </PORT>
+       </MODULE>
+      </SLOT>
+     </MODULE>
+     <GATEWAY>192.168.0.1</GATEWAY>
+     <DNS_CLIENT>
+      <SERVER_IP/>
+      <SERVER_IPV6/>
+     </DNS_CLIENT>
+     <EMAIL_CLIENT>
+      <ENABLED>0</ENABLED>
+      <NAME/>
+      <MAIL_ID/>
+      <POP3_SERVER/>
+      <SMTP_SERVER/>
+      <USER/>
+      <PASSWORD/>
+      <NO_OF_MAILS>0</NO_OF_MAILS>
+     </EMAIL_CLIENT>
+     <WIRELESS_CLIENT>
+      <WIRELESS_COMMON>
+       <NETWORK_MODE>7</NETWORK_MODE>
+       <SSID>Default</SSID>
+       <ENCRYPT_TYPE>0</ENCRYPT_TYPE>
+       <AUTHEN_TYPE>0</AUTHEN_TYPE>
+       <RADIO_BAND>0</RADIO_BAND>
+       <WIDE_CHANNEL>0</WIDE_CHANNEL>
+       <STANDARD_CHANNEL>0</STANDARD_CHANNEL>
+      </WIRELESS_COMMON>
+      <PROFILES>
+       <WIRELESS_PROFILE>
+        <NAME>Default</NAME>
+        <SSID>Default</SSID>
+        <NETWORK_TYPE>7</NETWORK_TYPE>
+        <RADIO_BAND>0</RADIO_BAND>
+        <AUTHEN_TYPE>0</AUTHEN_TYPE>
+        <ENCRYPT_TYPE>0</ENCRYPT_TYPE>
+        <WEP_KEY/>
+        <WPA_EAP_USERID/>
+        <WPA_EAP_PASSWORD/>
+        <DHCP_ENABLED>1</DHCP_ENABLED>
+        <IP_ADDRESS/>
+        <SUBNET_MASK/>
+        <DEFAULT_GATEWAY/>
+        <DNS/>
+        <CHANNEL>1</CHANNEL>
+       </WIRELESS_PROFILE>
+      </PROFILES>
+      <CURRENT_PROFILE>
+       <WIRELESS_PROFILE>
+        <NAME>Default</NAME>
+        <SSID>Default</SSID>
+        <NETWORK_TYPE>7</NETWORK_TYPE>
+        <RADIO_BAND>0</RADIO_BAND>
+        <AUTHEN_TYPE>0</AUTHEN_TYPE>
+        <ENCRYPT_TYPE>0</ENCRYPT_TYPE>
+        <WEP_KEY/>
+        <WPA_EAP_USERID/>
+        <WPA_EAP_PASSWORD/>
+        <DHCP_ENABLED>1</DHCP_ENABLED>
+        <IP_ADDRESS/>
+        <SUBNET_MASK/>
+        <DEFAULT_GATEWAY/>
+        <DNS/>
+        <CHANNEL>1</CHANNEL>
+       </WIRELESS_PROFILE>
+      </CURRENT_PROFILE>
+     </WIRELESS_CLIENT>
+     <DHCP_CLIENT>
+      <PORT_DATA_MAP/>
+     </DHCP_CLIENT>
+     <GATEWAYV6/>
+     <DHCPV6_MAIN>
+      <ENABLED_PORTS/>
+     </DHCPV6_MAIN>
+     <FILE_MANAGER>
+      <FILE class="CDirectory">
+       <FILE_NUMBER>0</FILE_NUMBER>
+       <NAME/>
+       <DATE_TIME>0</DATE_TIME>
+       <PERMISSION>6</PERMISSION>
+       <FILE_CONTENT/>
+       <FILES>
+        <FILE class="CFileSystem">
+         <FILE_NUMBER>0</FILE_NUMBER>
+         <NAME>Desktop:</NAME>
+         <DATE_TIME>0</DATE_TIME>
+         <PERMISSION>6</PERMISSION>
+         <FILE_CONTENT/>
+         <FILES>
+          <FILE class="CFile">
+           <FILE_NUMBER>1</FILE_NUMBER>
+           <NAME>WRT300N-v1.03.6_fw,0.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CLinksysFirmwareUpgPage">
+            <TEXT/>
+            <Firmware_Version>v1.03.6</Firmware_Version>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>2</FILE_NUMBER>
+           <NAME>WRT300N-v1.1_1.51.2_fw,0.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CLinksysFirmwareUpgPage">
+            <TEXT/>
+            <Firmware_Version>v1.1_1.51.2</Firmware_Version>
+           </FILE_CONTENT>
+          </FILE>
+         </FILES>
+         <FILE_COUNTER>2</FILE_COUNTER>
+         <CAPACITY>100000000</CAPACITY>
+        </FILE>
+        <FILE class="CFileSystem">
+         <FILE_NUMBER>0</FILE_NUMBER>
+         <NAME>c:</NAME>
+         <DATE_TIME>0</DATE_TIME>
+         <PERMISSION>6</PERMISSION>
+         <FILE_CONTENT/>
+         <FILES>
+          <FILE class="CFile">
+           <FILE_NUMBER>1</FILE_NUMBER>
+           <NAME>sampleFile.txt</NAME>
+           <DATE_TIME>1259916815</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CTextFileContent">
+            <TEXT>This is a sample text file</TEXT>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>2</FILE_NUMBER>
+           <NAME>sampleFile2.txt</NAME>
+           <DATE_TIME>1259916815</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CTextFileContent">
+            <TEXT>This is a sampsdfsdfsdfsdfsdfsdfsdfsdfsdfsdfle text file</TEXT>
+           </FILE_CONTENT>
+          </FILE>
+         </FILES>
+         <FILE_COUNTER>2</FILE_COUNTER>
+         <CAPACITY>1000000000</CAPACITY>
+        </FILE>
+        <FILE class="CFileSystem">
+         <FILE_NUMBER>0</FILE_NUMBER>
+         <NAME>ftp:</NAME>
+         <DATE_TIME>0</DATE_TIME>
+         <PERMISSION>6</PERMISSION>
+         <FILE_CONTENT/>
+         <FILES>
+          <FILE class="CFile">
+           <FILE_NUMBER>17</FILE_NUMBER>
+           <NAME>Switch-confg</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CConfigFileContent">
+            <CONFIG>
+             <LINE>!</LINE>
+             <LINE>version 12.1</LINE>
+             <LINE>no service timestamps log datetime msec</LINE>
+             <LINE>no service timestamps debug datetime msec</LINE>
+             <LINE>no service password-encryption</LINE>
+             <LINE>!</LINE>
+             <LINE>hostname Switch</LINE>
+             <LINE>!</LINE>
+             <LINE>ip ftp username cisco</LINE>
+             <LINE>ip ftp password cisco</LINE>
+             <LINE>!</LINE>
+             <LINE>!</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/1</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/2</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/3</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/4</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/5</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/6</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/7</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/8</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/9</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/10</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/11</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/12</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/13</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/14</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/15</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/16</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/17</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/18</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/19</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/20</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/21</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/22</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/23</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/24</LINE>
+             <LINE>!</LINE>
+             <LINE>interface Vlan1</LINE>
+             <LINE> ip address dhcp</LINE>
+             <LINE>!</LINE>
+             <LINE>!</LINE>
+             <LINE>line con 0</LINE>
+             <LINE>!</LINE>
+             <LINE>line vty 0 4</LINE>
+             <LINE> login</LINE>
+             <LINE>line vty 5 15</LINE>
+             <LINE> login</LINE>
+             <LINE>!</LINE>
+             <LINE>!</LINE>
+             <LINE>end</LINE>
+            </CONFIG>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>6</FILE_NUMBER>
+           <NAME>c1841-advipservicesk9-mz.124-15.T1.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>1841_advip_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>4</FILE_NUMBER>
+           <NAME>c1841-ipbase-mz.123-14.T7.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>1841_12.3</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>5</FILE_NUMBER>
+           <NAME>c1841-ipbasek9-mz.124-12.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>1841_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>3</FILE_NUMBER>
+           <NAME>c2600-advipservicesk9-mz.124-15.T1.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2600_advip_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>1</FILE_NUMBER>
+           <NAME>c2600-i-mz.122-28.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2600_12.2</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>2</FILE_NUMBER>
+           <NAME>c2600-ipbasek9-mz.124-8.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2600_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>9</FILE_NUMBER>
+           <NAME>c2800nm-advipservicesk9-mz.124-15.T1.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2800_advip_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>7</FILE_NUMBER>
+           <NAME>c2800nm-ipbase-mz.123-14.T7.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2800_12.3</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>8</FILE_NUMBER>
+           <NAME>c2800nm-ipbasek9-mz.124-8.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2800_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>11</FILE_NUMBER>
+           <NAME>c2950-i6q4l2-mz.121-22.EA4.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Switch</DEVICE_TYPE>
+            <SET_NAME>2950_12.1_EA4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>12</FILE_NUMBER>
+           <NAME>c2950-i6q4l2-mz.121-22.EA8.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Switch</DEVICE_TYPE>
+            <SET_NAME>2950_12.1_EA8</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>13</FILE_NUMBER>
+           <NAME>c2960-lanbase-mz.122-25.FX.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Switch</DEVICE_TYPE>
+            <SET_NAME>2960_12.2_FX</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>14</FILE_NUMBER>
+           <NAME>c2960-lanbase-mz.122-25.SEE1.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Switch</DEVICE_TYPE>
+            <SET_NAME>2960_12.2_SEE1</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>16</FILE_NUMBER>
+           <NAME>c3560-advipservicesk9-mz.122-37.SE1.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>MultiLayerSwitch</DEVICE_TYPE>
+            <SET_NAME>3560_advip_12.2</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>10</FILE_NUMBER>
+           <NAME>pt1000-i-mz.122-28.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>pt_12.2</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>15</FILE_NUMBER>
+           <NAME>pt3000-i6q4l2-mz.121-22.EA4.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Switch</DEVICE_TYPE>
+            <SET_NAME>pt_12.1_EA4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+         </FILES>
+         <FILE_COUNTER>17</FILE_COUNTER>
+         <CAPACITY>1000000000</CAPACITY>
+        </FILE>
+        <FILE class="CFileSystem">
+         <FILE_NUMBER>0</FILE_NUMBER>
+         <NAME>http:</NAME>
+         <DATE_TIME>0</DATE_TIME>
+         <PERMISSION>6</PERMISSION>
+         <FILE_CONTENT/>
+         <FILES>
+          <FILE class="CFile">
+           <FILE_NUMBER>4</FILE_NUMBER>
+           <NAME>copyrights.html</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CHttpPage">
+            <TEXT>&lt;html>
+&lt;pre>
+Cisco Packet Tracer Academy License Agreement
+
+You must agree to the following terms and conditions User Agreement that define proper use of this software. 
+
+The Academy acknowledges and agrees that Cisco Packet Tracer is provided by Cisco to the Academy and the Academy will not, or allow anyone else to, distribute the software to any third party not associated with the Networking Academy Program, including, without limitation, any competitors of Cisco.  Academies may distribute one copy of Cisco Packet Tracer to each Academy student, provided, however, the Academy uses reasonable efforts not to distribute to any student whom the Academy has a reason to know or the student has disclosed to Academy that the student cannot adhere to the terms and conditions set forth herein. Academy distribution of Cisco Packet Tracer to students shall include all copyright, trademarks, or other proprietary notices and be limited to either: a) posting on Academy's Local Area Network Server with password-protected access, or b) posting to a password-protected Academy FTP site. 
+
+I.    PROPRIETARY RIGHTS AND LICENSING
+
+Cisco hereby grants Academy a nonexclusive, nontransferable license to use Cisco Packet Tracer solely for providing instructional practice to students in accordance with the terms and conditions set forth herein. The Academy shall not make any copies or duplicates of Cisco Packet Tracer except to distribute directly to Academy students. The Academy may not sublicense to any person its rights to distribute Cisco Packet Tracer but may allow students to use Cisco Packet Tracer. 
+Cisco retains all title to, and, except as expressly licensed herein, all rights to Cisco Packet Tracer, all copies thereof and all related documentation and materials, and all of Cisco's Marks or any other designations. Any invoices of Cisco purporting to cover such items do not convey title to, or patent rights, copyrights, or any other proprietary interest in, such items to the Academy. 
+Academy agrees, except as otherwise expressly authorized hereunder, not to (i) make any copies, duplicates or derivative works of Cisco Packet Tracer for profit (ii) remove, conceal, alter, or cover any product identification or notices of any proprietary or copyright restrictions from Cisco Packet Tracer. 
+II.                GUIDELINES FOR AVOIDING INFRINGEMENT
+
+Activities to AvoidThe following list describes a few of the specific scenarios to help avoid infringing any Cisco copyright or trademark rights:
+
+Ø      Do not copy, reproduce, download, sell, or distribute, directly or indirectly, any Cisco copyrighted materials including Cisco Packet Tracer to a third party. 
+
+Ø      Do not post Cisco Packet Tracer on publicly accessible web sites, ftp sites or online message boards. 
+
+ 
+
+Cisco Packet Tracer End User License Agreement
+
+IMPORTANT: PLEASE READ THIS SOFTWARE LICENSE AGREEMENT CAREFULLY. DOWNLOADING, INSTALLING OR USING THE Cisco Packet Tracer SOFTWARE CONSTITUTES ACCEPTANCE OF THIS AGREEMENT.
+
+CISCO IS WILLING TO LICENSE THE SOFTWARE TO YOU ONLY UPON THE CONDITION THAT YOU ACCEPT ALL OF THE TERMS CONTAINED IN THIS LICENSE AGREEMENT. BY DOWNLOADING OR INSTALLING THE SOFTWARE, OR USING THE EQUIPMENT THAT CONTAINS THIS SOFTWARE, YOU ARE BINDING YOURSELF AND THE BUSINESS OR EDUCATIONAL ENTITY THAT YOU REPRESENT (COLLECTIVELY, User) TO THIS AGREEMENT. IF YOU DO NOT AGREE TO ALL OF THE TERMS OF THIS AGREEMENT, THEN CISCO IS UNWILLING TO LICENSE THE SOFTWARE TO YOU AND YOU ARE NOT AUTHORIZED TO DOWNLOAD, INSTALL OR USE THE SOFTWARE. 
+
+The following terms of this Software License Agreement (Agreement) govern Users access and use of the Software, except to the extent there is a separate signed agreement between User and Cisco governing Users use of the Software. To the extent of a conflict between the provisions of the foregoing documents, the order of precedence shall be (1) the signed agreement and (2) this Software License Agreement.
+
+License. Conditioned upon compliance with the terms and conditions of this Agreement, Cisco Systems, Inc. (Cisco) grants to User a royalty-free, nonexclusive, and nontransferable license to use the Software and Documentation solely to create configuration simulations for classroom use in teaching students participating in the Cisco Networking Academy program. Documentation means written information (whether contained in user or technical manuals, training materials, specifications or otherwise) specifically pertaining to the Software and made available by Cisco with the Software in any manner (including on CD-Rom, or on-line). 
+
+General Limitations. This is a license, not a transfer of title, to the Software and Documentation, and Cisco retains ownership of all copies of the Software and Documentation. User acknowledges that the Software and Documentation contain trade secrets of Cisco, its suppliers or licensors, including but not limited to the specific internal design and structure of individual programs and associated interface information. Accordingly, except as otherwise expressly provided under this Agreement, User shall have no right, and User specifically agrees not to:
+
+(i) transfer, assign or sublicense its license rights to any other person or entity, or use the Software on unauthorized or secondhand Cisco equipment, and User acknowledges that any attempted transfer, assignment, sublicense or use shall be void;
+
+(ii) make error corrections to or otherwise modify or adapt the Software or create derivative works based upon the Software, or permit third parties to do the same;
+
+(iii) reverse engineer or decompile, decrypt, disassemble or otherwise reduce the Software to human-readable form, except to the extent otherwise expressly permitted under applicable law notwithstanding this restriction;
+
+(iv) use or permit the Software to be used to perform services for third parties, whether on a service bureau or time sharing basis or otherwise, without the express written authorization of Cisco; or
+
+(vi) disclose, provide, or otherwise make available trade secrets contained within the Software and Documentation in any form to any third party without the prior written consent of Cisco. User shall implement reasonable security measures to protect such trade secrets.
+
+To the extent required by law, and at User's written request, Cisco shall provide User with the interface information needed to achieve interoperability between the Software and another independently created program, on payment of Cisco's applicable fee, if any. User shall observe strict obligations of confidentiality with respect to such information and shall use such information in compliance with any applicable terms and conditions upon which Cisco makes such information available. 
+
+Software, Upgrades and Additional Copies. For purposes of this Agreement, Software shall include (and the terms and conditions of this Agreement shall apply to) computer programs, as provided to User by Cisco or an authorized Cisco representative, and any upgrades, updates, bug fixes or modified versions thereto (collectively, Upgrades) or backup copies of the Software licensed or provided to User by Cisco or an authorized Cisco reseller. NOTWITHSTANDING ANY OTHER PROVISION OF THIS AGREEMENT: (1) User HAS NO LICENSE OR RIGHT TO USE ANY ADDITIONAL COPIES OR UPGRADES UNLESS User, AT THE TIME OF ACQUIRING SUCH COPY OR UPGRADE, ALREADY HOLDS A VALID LICENSE TO THE ORIGINAL SOFTWARE; AND (2) THE MAKING AND USE OF ADDITIONAL COPIES IS LIMITED TO NECESSARY BACKUP PURPOSES ONLY. 
+
+Proprietary Notices. User agrees to maintain and reproduce all copyright and other proprietary notices on all copies, in any form, of the Software in the same form and manner that such copyright and other proprietary notices are included on the Software. Except as expressly authorized in this Agreement, User shall not make any copies or duplicates of any Software without the prior written permission of Cisco.
+
+Term and Termination. This Agreement and the license granted herein shall remain effective until terminated. User may terminate this Agreement and the license at any time by destroying all copies of Software and any Documentation. User's rights under this Agreement will terminate immediately without notice from Cisco if User fails to comply with any provision of this Agreement. Upon termination, User shall destroy all copies of Software and Documentation in its possession or control. All confidentiality obligations of User and all limitations of liability and disclaimers and restrictions of warranty shall survive termination of this Agreement. In addition, the provisions of the sections titled U.S. Government End User Purchasers and General Terms Applicable to the Limited Warranty Statement and Software License shall survive termination of this Agreement. 
+
+Export. Software and Documentation, including technical data, may be subject to U.S. export control laws, including the U.S. Export Administration Act and its associated regulations, and may be subject to export or import regulations in other countries. User agrees to comply strictly with all such regulations and acknowledges that it has the responsibility to obtain licenses to export, re-export, or import Software and Documentation.
+
+U.S. Government End User Purchasers. The Software and Documentation qualify as commercial items, as that term is defined at Federal Acquisition Regulation (FAR) (48 C.F.R.) 2.101, consisting of commercial computer software and commercial computer software documentation as such terms are used in FAR 12.212. Consistent with FAR 12.212 and DoD FAR Supp. 227.7202-1 through 227.7202-4, and notwithstanding any other FAR or other contractual clause to the contrary in any agreement into which this Software License Agreement may be incorporated, User may provide to Government end user or, if this Agreement is direct, Government end user will acquire, the Software and Documentation with only those rights set forth in this Software License Agreement. Use of either the Software or Documentation or both constitutes agreement by the Government that the Software and Documentation are commercial computer software and commercial computer software documentation, and constitutes acceptance of the rights and restrictions herein. 
+
+No Warranty
+THE SOFTWARE FURNISHED UNDER THIS AGREEMENT IS PROVIDED ON AN AS IS BASIS, WITHOUT ANY WARRANTIES OR REPRESENTATIONS EXPRESS, IMPLIED OR STATUTORY; INCLUDING, WITHOUT LIMITATION, WARRANTIES OF QUALITY, PERFORMANCE, NONINFRINGEMENT, MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE. NOR ARE THERE ANY WARRANTIES CREATED BY A COURSE OF DEALING, COURSE OF PERFORMANCE OR TRADE USAGE. DEVELOPER DOES NOT WARRANT THAT THE SOFTWARE WILL MEET USER'S NEEDS OR BE FREE FROM ERRORS, OR THAT THE OPERATION OF THE SOFTWARE WILL BE UNINTERRUPTED. THE FOREGOING EXCLUSIONS AND DISCLAIMERS ARE AN ESSENTIAL PART OF THIS AGREEMENT AND FORMED THE BASIS FOR DETERMINING THE FEES CHARGED FOR THE SOFTWARE. 
+
+General Terms Applicable to the No Warranty Statement and Software License
+
+Disclaimer of Liabilities. REGARDLESS WHETHER ANY REMEDY SET FORTH HEREIN FAILS OF ITS ESSENTIAL PURPOSE OR OTHERWISE, IN NO EVENT WILL CISCO OR ITS SUPPLIERS BE LIABLE FOR ANY LOST REVENUE, PROFIT, OR LOST OR DAMAGED DATA, BUSINESS INTERRUPTION, LOSS OF CAPITAL, OR FOR SPECIAL, INDIRECT, CONSEQUENTIAL, INCIDENTAL, OR PUNITIVE DAMAGES HOWEVER CAUSED AND REGARDLESS OF THE THEORY OF LIABILITY OR WHETHER ARISING OUT OF THE USE OF OR INABILITY TO USE SOFTWARE OR OTHERWISE AND EVEN IF CISCO OR ITS SUPPLIERS OR LICENSORS HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. In no event shall Cisco's or its suppliers' or licensors' liability to User, whether in contract, tort (including negligence), breach of warranty, or otherwise, exceed the price paid by User for the Software that gave rise to the claim or if the Software is part of another Product, the price paid for such other Product. BECAUSE SOME STATES OR JURISDICTIONS DO NOT ALLOW LIMITATION OR EXCLUSION OF CONSEQUENTIAL OR INCIDENTAL DAMAGES, THE ABOVE LIMITATION MAY NOT APPLY TO YOU.
+
+User agrees that the limitations of liability and disclaimers set forth herein will apply regardless of whether User has accepted the Software or any other product or service delivered by Cisco. User acknowledges and agrees that Cisco has set its prices and entered into this Agreement in reliance upon the disclaimers of warranty and the limitations of liability set forth herein, that the same reflect an allocation of risk between the parties (including the risk that a contract remedy may fail of its essential purpose and cause consequential loss), and that the same form an essential basis of the bargain between the parties. 
+
+The Warranty and the Software License shall be governed by and construed in accordance with the laws of the State of California, without reference to or application of choice of law rules or principles. The United Nations Convention on the International Sale of Goods shall not apply. If any portion hereof is found to be void or unenforceable, the remaining provisions of the Agreement shall remain in full force and effect. Except as expressly provided herein, this Agreement constitutes the entire agreement between the parties with respect to the license of the Software and Documentation and supersedes any conflicting or additional terms contained in any purchase order or elsewhere, all of which terms are excluded. This Agreement has been written in the English language, and the parties agree that the English version will govern. User waives any rights User may have under the law of User's country or province to have this Agreement written in any language other than English. 
+
+ 
+
+Cisco, Cisco Systems, and the Cisco Systems logo are registered trademarks of Cisco Systems, Inc. in the U.S. and certain other countries.  All other trademarks mentioned in this document are the property of their respective owners. 
+&lt;/html></TEXT>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>3</FILE_NUMBER>
+           <NAME>helloworld.html</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CHttpPage">
+            <TEXT>&lt;html>
+Hello, world!
+&lt;br>&lt;a href='index.html'>Back&lt;/a>
+&lt;/html></TEXT>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>2</FILE_NUMBER>
+           <NAME>image.html</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CHttpPage">
+            <TEXT>&lt;html>
+&lt;body>
+&lt;center>&lt;font size='+2' color='blue'>Image of Packet Tracer&lt;/font>&lt;/center>
+&lt;p>This is an image of Packet Tracer&lt;/p>
+&lt;p>&lt;a href='image.jpg'>&lt;img src="/image.jpg"/>&lt;/a>&lt;/p>
+&lt;br>&lt;a href='index.html'>Back&lt;/a>
+&lt;/body>
+&lt;/html></TEXT>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>1</FILE_NUMBER>
+           <NAME>index.html</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CHttpPage">
+            <TEXT>&lt;html>
+&lt;center>&lt;font size='+2' color='blue'>Cisco Packet Tracer&lt;/font>&lt;/center>
+&lt;hr>Welcome to Cisco Packet Tracer, the best thing since..... Packet Tracer 4.x.
+&lt;p>Quick Links:
+&lt;br>&lt;a href='helloworld.html'>A small page&lt;/a>
+&lt;br>&lt;a href='copyrights.html'>Copyrights&lt;/a>
+&lt;br>&lt;a href='image.html'>Image page&lt;/a>
+&lt;br>&lt;a href='image.jpg'>Image&lt;/a>
+&lt;/html></TEXT>
+           </FILE_CONTENT>
+          </FILE>
+         </FILES>
+         <FILE_COUNTER>4</FILE_COUNTER>
+         <CAPACITY>100000000</CAPACITY>
+        </FILE>
+        <FILE class="CFileSystem">
+         <FILE_NUMBER>0</FILE_NUMBER>
+         <NAME>tftp:</NAME>
+         <DATE_TIME>0</DATE_TIME>
+         <PERMISSION>6</PERMISSION>
+         <FILE_CONTENT/>
+         <FILES>
+          <FILE class="CFile">
+           <FILE_NUMBER>6</FILE_NUMBER>
+           <NAME>c1841-advipservicesk9-mz.124-15.T1.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>1841_advip_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>4</FILE_NUMBER>
+           <NAME>c1841-ipbase-mz.123-14.T7.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>1841_12.3</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>5</FILE_NUMBER>
+           <NAME>c1841-ipbasek9-mz.124-12.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>1841_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>3</FILE_NUMBER>
+           <NAME>c2600-advipservicesk9-mz.124-15.T1.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2600_advip_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>1</FILE_NUMBER>
+           <NAME>c2600-i-mz.122-28.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2600_12.2</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>2</FILE_NUMBER>
+           <NAME>c2600-ipbasek9-mz.124-8.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2600_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>9</FILE_NUMBER>
+           <NAME>c2800nm-advipservicesk9-mz.124-15.T1.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2800_advip_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>7</FILE_NUMBER>
+           <NAME>c2800nm-ipbase-mz.123-14.T7.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2800_12.3</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>8</FILE_NUMBER>
+           <NAME>c2800nm-ipbasek9-mz.124-8.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2800_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>11</FILE_NUMBER>
+           <NAME>c2950-i6q4l2-mz.121-22.EA4.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Switch</DEVICE_TYPE>
+            <SET_NAME>2950_12.1_EA4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>12</FILE_NUMBER>
+           <NAME>c2950-i6q4l2-mz.121-22.EA8.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Switch</DEVICE_TYPE>
+            <SET_NAME>2950_12.1_EA8</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>13</FILE_NUMBER>
+           <NAME>c2960-lanbase-mz.122-25.FX.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Switch</DEVICE_TYPE>
+            <SET_NAME>2960_12.2_FX</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>14</FILE_NUMBER>
+           <NAME>c2960-lanbase-mz.122-25.SEE1.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Switch</DEVICE_TYPE>
+            <SET_NAME>2960_12.2_SEE1</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>16</FILE_NUMBER>
+           <NAME>c3560-advipservicesk9-mz.122-37.SE1.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>MultiLayerSwitch</DEVICE_TYPE>
+            <SET_NAME>3560_advip_12.2</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>10</FILE_NUMBER>
+           <NAME>pt1000-i-mz.122-28.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>pt_12.2</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>15</FILE_NUMBER>
+           <NAME>pt3000-i6q4l2-mz.121-22.EA4.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Switch</DEVICE_TYPE>
+            <SET_NAME>pt_12.1_EA4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+         </FILES>
+         <FILE_COUNTER>16</FILE_COUNTER>
+         <CAPACITY>1000000000</CAPACITY>
+        </FILE>
+       </FILES>
+      </FILE>
+     </FILE_MANAGER>
+     <ALGORITHM_SETTINGS>
+      <USE_GLOBAL>true</USE_GLOBAL>
+      <CBAC_HALF_OPEN_SESSION_MULTIPLIER>1</CBAC_HALF_OPEN_SESSION_MULTIPLIER>
+      <TCP_MAX_CONNECTING_SESSIONS>100</TCP_MAX_CONNECTING_SESSIONS>
+      <TCP_MAX_OPENED_SESSIONS>1000</TCP_MAX_OPENED_SESSIONS>
+      <INTERFACE_QUEUE_SIZE>10</INTERFACE_QUEUE_SIZE>
+      <STORM_CONTROL_MULTIPLIER>10</STORM_CONTROL_MULTIPLIER>
+     </ALGORITHM_SETTINGS>
+     <TRAFFICGEN_USER_TRAFFIC/>
+     <TERMINAL_SETTINGS>
+      <BITS>9600</BITS>
+      <DATA_BITS>8</DATA_BITS>
+      <PARITY>2</PARITY>
+      <STOP_BITS>1</STOP_BITS>
+      <FLOW_CONTROL>0</FLOW_CONTROL>
+     </TERMINAL_SETTINGS>
+     <FILE_MANAGER>
+      <FILE class="CDirectory">
+       <FILE_NUMBER>0</FILE_NUMBER>
+       <NAME/>
+       <DATE_TIME>0</DATE_TIME>
+       <PERMISSION>6</PERMISSION>
+       <FILE_CONTENT/>
+       <FILES>
+        <FILE class="CFileSystem">
+         <FILE_NUMBER>0</FILE_NUMBER>
+         <NAME>Desktop:</NAME>
+         <DATE_TIME>0</DATE_TIME>
+         <PERMISSION>6</PERMISSION>
+         <FILE_CONTENT/>
+         <FILES>
+          <FILE class="CFile">
+           <FILE_NUMBER>1</FILE_NUMBER>
+           <NAME>WRT300N-v1.03.6_fw,0.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CLinksysFirmwareUpgPage">
+            <TEXT/>
+            <Firmware_Version>v1.03.6</Firmware_Version>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>2</FILE_NUMBER>
+           <NAME>WRT300N-v1.1_1.51.2_fw,0.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CLinksysFirmwareUpgPage">
+            <TEXT/>
+            <Firmware_Version>v1.1_1.51.2</Firmware_Version>
+           </FILE_CONTENT>
+          </FILE>
+         </FILES>
+         <FILE_COUNTER>2</FILE_COUNTER>
+         <CAPACITY>100000000</CAPACITY>
+        </FILE>
+        <FILE class="CFileSystem">
+         <FILE_NUMBER>0</FILE_NUMBER>
+         <NAME>c:</NAME>
+         <DATE_TIME>0</DATE_TIME>
+         <PERMISSION>6</PERMISSION>
+         <FILE_CONTENT/>
+         <FILES>
+          <FILE class="CFile">
+           <FILE_NUMBER>1</FILE_NUMBER>
+           <NAME>sampleFile.txt</NAME>
+           <DATE_TIME>1259916815</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CTextFileContent">
+            <TEXT>This is a sample text file</TEXT>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>2</FILE_NUMBER>
+           <NAME>sampleFile2.txt</NAME>
+           <DATE_TIME>1259916815</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CTextFileContent">
+            <TEXT>This is a sampsdfsdfsdfsdfsdfsdfsdfsdfsdfsdfle text file</TEXT>
+           </FILE_CONTENT>
+          </FILE>
+         </FILES>
+         <FILE_COUNTER>2</FILE_COUNTER>
+         <CAPACITY>1000000000</CAPACITY>
+        </FILE>
+        <FILE class="CFileSystem">
+         <FILE_NUMBER>0</FILE_NUMBER>
+         <NAME>ftp:</NAME>
+         <DATE_TIME>0</DATE_TIME>
+         <PERMISSION>6</PERMISSION>
+         <FILE_CONTENT/>
+         <FILES>
+          <FILE class="CFile">
+           <FILE_NUMBER>17</FILE_NUMBER>
+           <NAME>Switch-confg</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CConfigFileContent">
+            <CONFIG>
+             <LINE>!</LINE>
+             <LINE>version 12.1</LINE>
+             <LINE>no service timestamps log datetime msec</LINE>
+             <LINE>no service timestamps debug datetime msec</LINE>
+             <LINE>no service password-encryption</LINE>
+             <LINE>!</LINE>
+             <LINE>hostname Switch</LINE>
+             <LINE>!</LINE>
+             <LINE>ip ftp username cisco</LINE>
+             <LINE>ip ftp password cisco</LINE>
+             <LINE>!</LINE>
+             <LINE>!</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/1</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/2</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/3</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/4</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/5</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/6</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/7</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/8</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/9</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/10</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/11</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/12</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/13</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/14</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/15</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/16</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/17</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/18</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/19</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/20</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/21</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/22</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/23</LINE>
+             <LINE>!</LINE>
+             <LINE>interface FastEthernet0/24</LINE>
+             <LINE>!</LINE>
+             <LINE>interface Vlan1</LINE>
+             <LINE> ip address dhcp</LINE>
+             <LINE>!</LINE>
+             <LINE>!</LINE>
+             <LINE>line con 0</LINE>
+             <LINE>!</LINE>
+             <LINE>line vty 0 4</LINE>
+             <LINE> login</LINE>
+             <LINE>line vty 5 15</LINE>
+             <LINE> login</LINE>
+             <LINE>!</LINE>
+             <LINE>!</LINE>
+             <LINE>end</LINE>
+            </CONFIG>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>6</FILE_NUMBER>
+           <NAME>c1841-advipservicesk9-mz.124-15.T1.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>1841_advip_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>4</FILE_NUMBER>
+           <NAME>c1841-ipbase-mz.123-14.T7.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>1841_12.3</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>5</FILE_NUMBER>
+           <NAME>c1841-ipbasek9-mz.124-12.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>1841_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>3</FILE_NUMBER>
+           <NAME>c2600-advipservicesk9-mz.124-15.T1.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2600_advip_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>1</FILE_NUMBER>
+           <NAME>c2600-i-mz.122-28.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2600_12.2</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>2</FILE_NUMBER>
+           <NAME>c2600-ipbasek9-mz.124-8.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2600_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>9</FILE_NUMBER>
+           <NAME>c2800nm-advipservicesk9-mz.124-15.T1.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2800_advip_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>7</FILE_NUMBER>
+           <NAME>c2800nm-ipbase-mz.123-14.T7.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2800_12.3</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>8</FILE_NUMBER>
+           <NAME>c2800nm-ipbasek9-mz.124-8.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2800_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>11</FILE_NUMBER>
+           <NAME>c2950-i6q4l2-mz.121-22.EA4.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Switch</DEVICE_TYPE>
+            <SET_NAME>2950_12.1_EA4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>12</FILE_NUMBER>
+           <NAME>c2950-i6q4l2-mz.121-22.EA8.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Switch</DEVICE_TYPE>
+            <SET_NAME>2950_12.1_EA8</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>13</FILE_NUMBER>
+           <NAME>c2960-lanbase-mz.122-25.FX.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Switch</DEVICE_TYPE>
+            <SET_NAME>2960_12.2_FX</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>14</FILE_NUMBER>
+           <NAME>c2960-lanbase-mz.122-25.SEE1.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Switch</DEVICE_TYPE>
+            <SET_NAME>2960_12.2_SEE1</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>16</FILE_NUMBER>
+           <NAME>c3560-advipservicesk9-mz.122-37.SE1.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>MultiLayerSwitch</DEVICE_TYPE>
+            <SET_NAME>3560_advip_12.2</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>10</FILE_NUMBER>
+           <NAME>pt1000-i-mz.122-28.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>pt_12.2</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>15</FILE_NUMBER>
+           <NAME>pt3000-i6q4l2-mz.121-22.EA4.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Switch</DEVICE_TYPE>
+            <SET_NAME>pt_12.1_EA4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+         </FILES>
+         <FILE_COUNTER>17</FILE_COUNTER>
+         <CAPACITY>1000000000</CAPACITY>
+        </FILE>
+        <FILE class="CFileSystem">
+         <FILE_NUMBER>0</FILE_NUMBER>
+         <NAME>http:</NAME>
+         <DATE_TIME>0</DATE_TIME>
+         <PERMISSION>6</PERMISSION>
+         <FILE_CONTENT/>
+         <FILES>
+          <FILE class="CFile">
+           <FILE_NUMBER>4</FILE_NUMBER>
+           <NAME>copyrights.html</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CHttpPage">
+            <TEXT>&lt;html>
+&lt;pre>
+Cisco Packet Tracer Academy License Agreement
+
+You must agree to the following terms and conditions User Agreement that define proper use of this software. 
+
+The Academy acknowledges and agrees that Cisco Packet Tracer is provided by Cisco to the Academy and the Academy will not, or allow anyone else to, distribute the software to any third party not associated with the Networking Academy Program, including, without limitation, any competitors of Cisco.  Academies may distribute one copy of Cisco Packet Tracer to each Academy student, provided, however, the Academy uses reasonable efforts not to distribute to any student whom the Academy has a reason to know or the student has disclosed to Academy that the student cannot adhere to the terms and conditions set forth herein. Academy distribution of Cisco Packet Tracer to students shall include all copyright, trademarks, or other proprietary notices and be limited to either: a) posting on Academy's Local Area Network Server with password-protected access, or b) posting to a password-protected Academy FTP site. 
+
+I.    PROPRIETARY RIGHTS AND LICENSING
+
+Cisco hereby grants Academy a nonexclusive, nontransferable license to use Cisco Packet Tracer solely for providing instructional practice to students in accordance with the terms and conditions set forth herein. The Academy shall not make any copies or duplicates of Cisco Packet Tracer except to distribute directly to Academy students. The Academy may not sublicense to any person its rights to distribute Cisco Packet Tracer but may allow students to use Cisco Packet Tracer. 
+Cisco retains all title to, and, except as expressly licensed herein, all rights to Cisco Packet Tracer, all copies thereof and all related documentation and materials, and all of Cisco's Marks or any other designations. Any invoices of Cisco purporting to cover such items do not convey title to, or patent rights, copyrights, or any other proprietary interest in, such items to the Academy. 
+Academy agrees, except as otherwise expressly authorized hereunder, not to (i) make any copies, duplicates or derivative works of Cisco Packet Tracer for profit (ii) remove, conceal, alter, or cover any product identification or notices of any proprietary or copyright restrictions from Cisco Packet Tracer. 
+II.                GUIDELINES FOR AVOIDING INFRINGEMENT
+
+Activities to AvoidThe following list describes a few of the specific scenarios to help avoid infringing any Cisco copyright or trademark rights:
+
+Ø      Do not copy, reproduce, download, sell, or distribute, directly or indirectly, any Cisco copyrighted materials including Cisco Packet Tracer to a third party. 
+
+Ø      Do not post Cisco Packet Tracer on publicly accessible web sites, ftp sites or online message boards. 
+
+ 
+
+Cisco Packet Tracer End User License Agreement
+
+IMPORTANT: PLEASE READ THIS SOFTWARE LICENSE AGREEMENT CAREFULLY. DOWNLOADING, INSTALLING OR USING THE Cisco Packet Tracer SOFTWARE CONSTITUTES ACCEPTANCE OF THIS AGREEMENT.
+
+CISCO IS WILLING TO LICENSE THE SOFTWARE TO YOU ONLY UPON THE CONDITION THAT YOU ACCEPT ALL OF THE TERMS CONTAINED IN THIS LICENSE AGREEMENT. BY DOWNLOADING OR INSTALLING THE SOFTWARE, OR USING THE EQUIPMENT THAT CONTAINS THIS SOFTWARE, YOU ARE BINDING YOURSELF AND THE BUSINESS OR EDUCATIONAL ENTITY THAT YOU REPRESENT (COLLECTIVELY, User) TO THIS AGREEMENT. IF YOU DO NOT AGREE TO ALL OF THE TERMS OF THIS AGREEMENT, THEN CISCO IS UNWILLING TO LICENSE THE SOFTWARE TO YOU AND YOU ARE NOT AUTHORIZED TO DOWNLOAD, INSTALL OR USE THE SOFTWARE. 
+
+The following terms of this Software License Agreement (Agreement) govern Users access and use of the Software, except to the extent there is a separate signed agreement between User and Cisco governing Users use of the Software. To the extent of a conflict between the provisions of the foregoing documents, the order of precedence shall be (1) the signed agreement and (2) this Software License Agreement.
+
+License. Conditioned upon compliance with the terms and conditions of this Agreement, Cisco Systems, Inc. (Cisco) grants to User a royalty-free, nonexclusive, and nontransferable license to use the Software and Documentation solely to create configuration simulations for classroom use in teaching students participating in the Cisco Networking Academy program. Documentation means written information (whether contained in user or technical manuals, training materials, specifications or otherwise) specifically pertaining to the Software and made available by Cisco with the Software in any manner (including on CD-Rom, or on-line). 
+
+General Limitations. This is a license, not a transfer of title, to the Software and Documentation, and Cisco retains ownership of all copies of the Software and Documentation. User acknowledges that the Software and Documentation contain trade secrets of Cisco, its suppliers or licensors, including but not limited to the specific internal design and structure of individual programs and associated interface information. Accordingly, except as otherwise expressly provided under this Agreement, User shall have no right, and User specifically agrees not to:
+
+(i) transfer, assign or sublicense its license rights to any other person or entity, or use the Software on unauthorized or secondhand Cisco equipment, and User acknowledges that any attempted transfer, assignment, sublicense or use shall be void;
+
+(ii) make error corrections to or otherwise modify or adapt the Software or create derivative works based upon the Software, or permit third parties to do the same;
+
+(iii) reverse engineer or decompile, decrypt, disassemble or otherwise reduce the Software to human-readable form, except to the extent otherwise expressly permitted under applicable law notwithstanding this restriction;
+
+(iv) use or permit the Software to be used to perform services for third parties, whether on a service bureau or time sharing basis or otherwise, without the express written authorization of Cisco; or
+
+(vi) disclose, provide, or otherwise make available trade secrets contained within the Software and Documentation in any form to any third party without the prior written consent of Cisco. User shall implement reasonable security measures to protect such trade secrets.
+
+To the extent required by law, and at User's written request, Cisco shall provide User with the interface information needed to achieve interoperability between the Software and another independently created program, on payment of Cisco's applicable fee, if any. User shall observe strict obligations of confidentiality with respect to such information and shall use such information in compliance with any applicable terms and conditions upon which Cisco makes such information available. 
+
+Software, Upgrades and Additional Copies. For purposes of this Agreement, Software shall include (and the terms and conditions of this Agreement shall apply to) computer programs, as provided to User by Cisco or an authorized Cisco representative, and any upgrades, updates, bug fixes or modified versions thereto (collectively, Upgrades) or backup copies of the Software licensed or provided to User by Cisco or an authorized Cisco reseller. NOTWITHSTANDING ANY OTHER PROVISION OF THIS AGREEMENT: (1) User HAS NO LICENSE OR RIGHT TO USE ANY ADDITIONAL COPIES OR UPGRADES UNLESS User, AT THE TIME OF ACQUIRING SUCH COPY OR UPGRADE, ALREADY HOLDS A VALID LICENSE TO THE ORIGINAL SOFTWARE; AND (2) THE MAKING AND USE OF ADDITIONAL COPIES IS LIMITED TO NECESSARY BACKUP PURPOSES ONLY. 
+
+Proprietary Notices. User agrees to maintain and reproduce all copyright and other proprietary notices on all copies, in any form, of the Software in the same form and manner that such copyright and other proprietary notices are included on the Software. Except as expressly authorized in this Agreement, User shall not make any copies or duplicates of any Software without the prior written permission of Cisco.
+
+Term and Termination. This Agreement and the license granted herein shall remain effective until terminated. User may terminate this Agreement and the license at any time by destroying all copies of Software and any Documentation. User's rights under this Agreement will terminate immediately without notice from Cisco if User fails to comply with any provision of this Agreement. Upon termination, User shall destroy all copies of Software and Documentation in its possession or control. All confidentiality obligations of User and all limitations of liability and disclaimers and restrictions of warranty shall survive termination of this Agreement. In addition, the provisions of the sections titled U.S. Government End User Purchasers and General Terms Applicable to the Limited Warranty Statement and Software License shall survive termination of this Agreement. 
+
+Export. Software and Documentation, including technical data, may be subject to U.S. export control laws, including the U.S. Export Administration Act and its associated regulations, and may be subject to export or import regulations in other countries. User agrees to comply strictly with all such regulations and acknowledges that it has the responsibility to obtain licenses to export, re-export, or import Software and Documentation.
+
+U.S. Government End User Purchasers. The Software and Documentation qualify as commercial items, as that term is defined at Federal Acquisition Regulation (FAR) (48 C.F.R.) 2.101, consisting of commercial computer software and commercial computer software documentation as such terms are used in FAR 12.212. Consistent with FAR 12.212 and DoD FAR Supp. 227.7202-1 through 227.7202-4, and notwithstanding any other FAR or other contractual clause to the contrary in any agreement into which this Software License Agreement may be incorporated, User may provide to Government end user or, if this Agreement is direct, Government end user will acquire, the Software and Documentation with only those rights set forth in this Software License Agreement. Use of either the Software or Documentation or both constitutes agreement by the Government that the Software and Documentation are commercial computer software and commercial computer software documentation, and constitutes acceptance of the rights and restrictions herein. 
+
+No Warranty
+THE SOFTWARE FURNISHED UNDER THIS AGREEMENT IS PROVIDED ON AN AS IS BASIS, WITHOUT ANY WARRANTIES OR REPRESENTATIONS EXPRESS, IMPLIED OR STATUTORY; INCLUDING, WITHOUT LIMITATION, WARRANTIES OF QUALITY, PERFORMANCE, NONINFRINGEMENT, MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE. NOR ARE THERE ANY WARRANTIES CREATED BY A COURSE OF DEALING, COURSE OF PERFORMANCE OR TRADE USAGE. DEVELOPER DOES NOT WARRANT THAT THE SOFTWARE WILL MEET USER'S NEEDS OR BE FREE FROM ERRORS, OR THAT THE OPERATION OF THE SOFTWARE WILL BE UNINTERRUPTED. THE FOREGOING EXCLUSIONS AND DISCLAIMERS ARE AN ESSENTIAL PART OF THIS AGREEMENT AND FORMED THE BASIS FOR DETERMINING THE FEES CHARGED FOR THE SOFTWARE. 
+
+General Terms Applicable to the No Warranty Statement and Software License
+
+Disclaimer of Liabilities. REGARDLESS WHETHER ANY REMEDY SET FORTH HEREIN FAILS OF ITS ESSENTIAL PURPOSE OR OTHERWISE, IN NO EVENT WILL CISCO OR ITS SUPPLIERS BE LIABLE FOR ANY LOST REVENUE, PROFIT, OR LOST OR DAMAGED DATA, BUSINESS INTERRUPTION, LOSS OF CAPITAL, OR FOR SPECIAL, INDIRECT, CONSEQUENTIAL, INCIDENTAL, OR PUNITIVE DAMAGES HOWEVER CAUSED AND REGARDLESS OF THE THEORY OF LIABILITY OR WHETHER ARISING OUT OF THE USE OF OR INABILITY TO USE SOFTWARE OR OTHERWISE AND EVEN IF CISCO OR ITS SUPPLIERS OR LICENSORS HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. In no event shall Cisco's or its suppliers' or licensors' liability to User, whether in contract, tort (including negligence), breach of warranty, or otherwise, exceed the price paid by User for the Software that gave rise to the claim or if the Software is part of another Product, the price paid for such other Product. BECAUSE SOME STATES OR JURISDICTIONS DO NOT ALLOW LIMITATION OR EXCLUSION OF CONSEQUENTIAL OR INCIDENTAL DAMAGES, THE ABOVE LIMITATION MAY NOT APPLY TO YOU.
+
+User agrees that the limitations of liability and disclaimers set forth herein will apply regardless of whether User has accepted the Software or any other product or service delivered by Cisco. User acknowledges and agrees that Cisco has set its prices and entered into this Agreement in reliance upon the disclaimers of warranty and the limitations of liability set forth herein, that the same reflect an allocation of risk between the parties (including the risk that a contract remedy may fail of its essential purpose and cause consequential loss), and that the same form an essential basis of the bargain between the parties. 
+
+The Warranty and the Software License shall be governed by and construed in accordance with the laws of the State of California, without reference to or application of choice of law rules or principles. The United Nations Convention on the International Sale of Goods shall not apply. If any portion hereof is found to be void or unenforceable, the remaining provisions of the Agreement shall remain in full force and effect. Except as expressly provided herein, this Agreement constitutes the entire agreement between the parties with respect to the license of the Software and Documentation and supersedes any conflicting or additional terms contained in any purchase order or elsewhere, all of which terms are excluded. This Agreement has been written in the English language, and the parties agree that the English version will govern. User waives any rights User may have under the law of User's country or province to have this Agreement written in any language other than English. 
+
+ 
+
+Cisco, Cisco Systems, and the Cisco Systems logo are registered trademarks of Cisco Systems, Inc. in the U.S. and certain other countries.  All other trademarks mentioned in this document are the property of their respective owners. 
+&lt;/html></TEXT>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>3</FILE_NUMBER>
+           <NAME>helloworld.html</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CHttpPage">
+            <TEXT>&lt;html>
+Hello, world!
+&lt;br>&lt;a href='index.html'>Back&lt;/a>
+&lt;/html></TEXT>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>2</FILE_NUMBER>
+           <NAME>image.html</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CHttpPage">
+            <TEXT>&lt;html>
+&lt;body>
+&lt;center>&lt;font size='+2' color='blue'>Image of Packet Tracer&lt;/font>&lt;/center>
+&lt;p>This is an image of Packet Tracer&lt;/p>
+&lt;p>&lt;a href='image.jpg'>&lt;img src="/image.jpg"/>&lt;/a>&lt;/p>
+&lt;br>&lt;a href='index.html'>Back&lt;/a>
+&lt;/body>
+&lt;/html></TEXT>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>1</FILE_NUMBER>
+           <NAME>index.html</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CHttpPage">
+            <TEXT>&lt;html>
+&lt;center>&lt;font size='+2' color='blue'>Cisco Packet Tracer&lt;/font>&lt;/center>
+&lt;hr>Welcome to Cisco Packet Tracer, the best thing since..... Packet Tracer 4.x.
+&lt;p>Quick Links:
+&lt;br>&lt;a href='helloworld.html'>A small page&lt;/a>
+&lt;br>&lt;a href='copyrights.html'>Copyrights&lt;/a>
+&lt;br>&lt;a href='image.html'>Image page&lt;/a>
+&lt;br>&lt;a href='image.jpg'>Image&lt;/a>
+&lt;/html></TEXT>
+           </FILE_CONTENT>
+          </FILE>
+         </FILES>
+         <FILE_COUNTER>4</FILE_COUNTER>
+         <CAPACITY>100000000</CAPACITY>
+        </FILE>
+        <FILE class="CFileSystem">
+         <FILE_NUMBER>0</FILE_NUMBER>
+         <NAME>tftp:</NAME>
+         <DATE_TIME>0</DATE_TIME>
+         <PERMISSION>6</PERMISSION>
+         <FILE_CONTENT/>
+         <FILES>
+          <FILE class="CFile">
+           <FILE_NUMBER>6</FILE_NUMBER>
+           <NAME>c1841-advipservicesk9-mz.124-15.T1.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>1841_advip_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>4</FILE_NUMBER>
+           <NAME>c1841-ipbase-mz.123-14.T7.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>1841_12.3</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>5</FILE_NUMBER>
+           <NAME>c1841-ipbasek9-mz.124-12.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>1841_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>3</FILE_NUMBER>
+           <NAME>c2600-advipservicesk9-mz.124-15.T1.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2600_advip_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>1</FILE_NUMBER>
+           <NAME>c2600-i-mz.122-28.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2600_12.2</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>2</FILE_NUMBER>
+           <NAME>c2600-ipbasek9-mz.124-8.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2600_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>9</FILE_NUMBER>
+           <NAME>c2800nm-advipservicesk9-mz.124-15.T1.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2800_advip_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>7</FILE_NUMBER>
+           <NAME>c2800nm-ipbase-mz.123-14.T7.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2800_12.3</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>8</FILE_NUMBER>
+           <NAME>c2800nm-ipbasek9-mz.124-8.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>2800_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>11</FILE_NUMBER>
+           <NAME>c2950-i6q4l2-mz.121-22.EA4.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Switch</DEVICE_TYPE>
+            <SET_NAME>2950_12.1_EA4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>12</FILE_NUMBER>
+           <NAME>c2950-i6q4l2-mz.121-22.EA8.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Switch</DEVICE_TYPE>
+            <SET_NAME>2950_12.1_EA8</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>13</FILE_NUMBER>
+           <NAME>c2960-lanbase-mz.122-25.FX.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Switch</DEVICE_TYPE>
+            <SET_NAME>2960_12.2_FX</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>14</FILE_NUMBER>
+           <NAME>c2960-lanbase-mz.122-25.SEE1.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Switch</DEVICE_TYPE>
+            <SET_NAME>2960_12.2_SEE1</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>16</FILE_NUMBER>
+           <NAME>c3560-advipservicesk9-mz.122-37.SE1.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>MultiLayerSwitch</DEVICE_TYPE>
+            <SET_NAME>3560_advip_12.2</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>10</FILE_NUMBER>
+           <NAME>pt1000-i-mz.122-28.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>pt_12.2</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>15</FILE_NUMBER>
+           <NAME>pt3000-i6q4l2-mz.121-22.EA4.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Switch</DEVICE_TYPE>
+            <SET_NAME>pt_12.1_EA4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+         </FILES>
+         <FILE_COUNTER>16</FILE_COUNTER>
+         <CAPACITY>1000000000</CAPACITY>
+        </FILE>
+       </FILES>
+      </FILE>
+     </FILE_MANAGER>
+     <HTTP_SERVER>
+      <ENABLED>1</ENABLED>
+      <USERNAME/>
+      <PASSWORD/>
+     </HTTP_SERVER>
+     <HTTPS_SERVER>
+      <HTTPSENABLED>1</HTTPSENABLED>
+     </HTTPS_SERVER>
+     <DNS_SERVER>
+      <ENABLED>1</ENABLED>
+      <NAMESERVER-DATABASE>
+       <RESOURCE-RECORD>
+        <TYPE>A-REC</TYPE>
+        <NAME>www.ftpserver.com</NAME>
+        <TTL>86400</TTL>
+        <IPADDRESS>192.168.0.2</IPADDRESS>
+       </RESOURCE-RECORD>
+      </NAMESERVER-DATABASE>
+     </DNS_SERVER>
+     <DHCP_SERVER>
+      <ENABLED>1</ENABLED>
+      <POOLS>
+       <POOL>
+        <NAME>serverPool</NAME>
+        <NETWORK>192.168.0.0</NETWORK>
+        <MASK>255.255.255.0</MASK>
+        <DEFAULT_ROUTER>0.0.0.0</DEFAULT_ROUTER>
+        <START_IP>192.168.0.0</START_IP>
+        <END_IP>255.255.255.255</END_IP>
+        <DNS_SERVER>0.0.0.0</DNS_SERVER>
+        <MAX_USERS>1062731776</MAX_USERS>
+       </POOL>
+       <POOL>
+        <NAME>ftpPool</NAME>
+        <NETWORK>192.168.1.0</NETWORK>
+        <MASK>255.255.255.0</MASK>
+        <DEFAULT_ROUTER>192.168.0.1</DEFAULT_ROUTER>
+        <START_IP>192.168.1.2</START_IP>
+        <END_IP>192.168.1.255</END_IP>
+        <DNS_SERVER>192.168.0.2</DNS_SERVER>
+        <MAX_USERS>254</MAX_USERS>
+       </POOL>
+      </POOLS>
+     </DHCP_SERVER>
+     <TFTP_SERVER>
+      <ENABLED>1</ENABLED>
+     </TFTP_SERVER>
+     <FTP_SERVER>
+      <ENABLED>1</ENABLED>
+      <USER_ACCOUNT_MNGR>
+       <ACCOUNT>
+        <USERNAME>cisco</USERNAME>
+        <PASSWORD>cisco</PASSWORD>
+        <PERMISSIONS>RWDNL</PERMISSIONS>
+       </ACCOUNT>
+      </USER_ACCOUNT_MNGR>
+     </FTP_SERVER>
+     <NTP_SERVER>
+      <ENABLED>1</ENABLED>
+      <ENABLED_SERVER_AUTHENTICATE>0</ENABLED_SERVER_AUTHENTICATE>
+      <KEY>0</KEY>
+      <MD5PASSWORD/>
+     </NTP_SERVER>
+     <SYSLOG_SERVER>
+      <ENABLED>1</ENABLED>
+     </SYSLOG_SERVER>
+     <ACS_SERVER>
+      <ENABLED>1</ENABLED>
+      <USERS/>
+      <ACS_CLIENTS/>
+      <RADIUS_SETTINGS>
+       <AUTH_PORT>1645</AUTH_PORT>
+      </RADIUS_SETTINGS>
+     </ACS_SERVER>
+     <EMAIL_SERVER>
+      <SMTP_ENABLED>1</SMTP_ENABLED>
+      <SMTP_DOMAIN/>
+      <POP3_ENABLED>1</POP3_ENABLED>
+      <FORWARD_MAIL>0</FORWARD_MAIL>
+      <NO_OF_USERS>0</NO_OF_USERS>
+     </EMAIL_SERVER>
+    </ENGINE>
+    <WORKSPACE>
+     <LOGICAL>
+      <X>1027</X>
+      <Y>171</Y>
+      <DEVCLUSTERID>1-1</DEVCLUSTERID>
+      <CUSTOM_IMAGE_PHYSICAL/>
+      <CUSTOM_IMAGE_LOGICAL/>
+      <MEM_ADDR>253043296</MEM_ADDR>
+      <DEV_ADDR>153103064</DEV_ADDR>
+     </LOGICAL>
+     <PHYSICAL translate="true">Intercity,Home City,Corporate Office,Main Wiring Closet,Rack,Server0</PHYSICAL>
+    </WORKSPACE>
+   </DEVICE>
+   <DEVICE>
+    <ENGINE>
+     <TYPE model="1841">Router</TYPE>
+     <NAME translate="true">Router0</NAME>
+     <POWER>true</POWER>
+     <DESCRIPTION/>
+     <MODULE>
+      <TYPE>eNonRemovableModule</TYPE>
+      <MODEL/>
+      <SLOT>
+       <TYPE>eNonRemovableModule</TYPE>
+       <MODULE>
+        <TYPE>eNonRemovableModule</TYPE>
+        <MODEL/>
+        <SLOT>
+         <TYPE>eInterfaceCard</TYPE>
+        </SLOT>
+        <SLOT>
+         <TYPE>eInterfaceCard</TYPE>
+        </SLOT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>false</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>true</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0050.0F01.B101</MACADDRESS>
+         <BIA>0050.0F01.B101</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+         <IP>192.168.1.1</IP>
+         <SUBNET>255.255.255.0</SUBNET>
+         <TIMEOUT>14400000</TIMEOUT>
+         <IPV6_ENABLED>false</IPV6_ENABLED>
+         <IPV6_ADDRESS_AUTOCONFIG>false</IPV6_ADDRESS_AUTOCONFIG>
+         <IPV6_LINK_LOCAL/>
+         <IPV6_DEFAULT_LINK_LOCAL>FE80::250:FFF:FE01:B101</IPV6_DEFAULT_LINK_LOCAL>
+         <IPV6_ADDRESSES/>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>false</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>true</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0050.0F01.B102</MACADDRESS>
+         <BIA>0050.0F01.B102</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+         <IP>192.168.0.1</IP>
+         <SUBNET>255.255.255.0</SUBNET>
+         <TIMEOUT>14400000</TIMEOUT>
+         <IPV6_ENABLED>false</IPV6_ENABLED>
+         <IPV6_ADDRESS_AUTOCONFIG>false</IPV6_ADDRESS_AUTOCONFIG>
+         <IPV6_LINK_LOCAL/>
+         <IPV6_DEFAULT_LINK_LOCAL>FE80::250:FFF:FE01:B102</IPV6_DEFAULT_LINK_LOCAL>
+         <IPV6_ADDRESSES/>
+        </PORT>
+       </MODULE>
+      </SLOT>
+     </MODULE>
+     <RUNNINGCONFIG>
+      <LINE>!</LINE>
+      <LINE>version 12.4</LINE>
+      <LINE>no service timestamps log datetime msec</LINE>
+      <LINE>no service timestamps debug datetime msec</LINE>
+      <LINE>no service password-encryption</LINE>
+      <LINE>!</LINE>
+      <LINE>hostname Router</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>ip ftp username cisco</LINE>
+      <LINE>ip ftp password cisco</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/0</LINE>
+      <LINE> ip address 192.168.1.1 255.255.255.0</LINE>
+      <LINE> duplex auto</LINE>
+      <LINE> speed auto</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/1</LINE>
+      <LINE> ip address 192.168.0.1 255.255.255.0</LINE>
+      <LINE> duplex auto</LINE>
+      <LINE> speed auto</LINE>
+      <LINE>!</LINE>
+      <LINE>interface Vlan1</LINE>
+      <LINE> no ip address</LINE>
+      <LINE> shutdown</LINE>
+      <LINE>!</LINE>
+      <LINE>ip classless</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>ip dhcp pool ftppool</LINE>
+      <LINE> network 192.168.1.0 255.255.255.0</LINE>
+      <LINE> default-router 192.168.1.1</LINE>
+      <LINE> dns-server 192.168.0.2</LINE>
+      <LINE>ip dhcp pool ftpserver</LINE>
+      <LINE> network 192.168.0.0 255.255.255.0</LINE>
+      <LINE> default-router 192.168.0.1</LINE>
+      <LINE> dns-server 192.168.0.2</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>line con 0</LINE>
+      <LINE>line vty 0 4</LINE>
+      <LINE> login</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>end</LINE>
+     </RUNNINGCONFIG>
+     <STARTUPCONFIG/>
+     <CURRENT_COMMAND_SET>1841_advip_12.4</CURRENT_COMMAND_SET>
+     <FILE_MANAGER>
+      <FILE class="CDirectory">
+       <FILE_NUMBER>0</FILE_NUMBER>
+       <NAME/>
+       <DATE_TIME>0</DATE_TIME>
+       <PERMISSION>6</PERMISSION>
+       <FILE_CONTENT/>
+       <FILES>
+        <FILE class="CFileSystem">
+         <FILE_NUMBER>0</FILE_NUMBER>
+         <NAME>flash:</NAME>
+         <DATE_TIME>0</DATE_TIME>
+         <PERMISSION>6</PERMISSION>
+         <FILE_CONTENT/>
+         <FILES>
+          <FILE class="CFile">
+           <FILE_NUMBER>3</FILE_NUMBER>
+           <NAME>c1841-advipservicesk9-mz.124-15.T1.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Router</DEVICE_TYPE>
+            <SET_NAME>1841_advip_12.4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>2</FILE_NUMBER>
+           <NAME>sigdef-category.xml</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIpsCategoryFileContent">
+            <SIG_CAT/>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>1</FILE_NUMBER>
+           <NAME>sigdef-default.xml</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIpsDatFileContent">
+            <ICMP_SIGNATURE>
+             <SIGNATURE>
+              <SIG_ID>2004</SIG_ID>
+              <SUB_ID>0</SUB_ID>
+              <RETIRED>0</RETIRED>
+              <ENABLED>0</ENABLED>
+              <EVENT_ACTION>0</EVENT_ACTION>
+             </SIGNATURE>
+            </ICMP_SIGNATURE>
+           </FILE_CONTENT>
+          </FILE>
+         </FILES>
+         <FILE_COUNTER>3</FILE_COUNTER>
+         <CAPACITY>64016384</CAPACITY>
+        </FILE>
+       </FILES>
+      </FILE>
+     </FILE_MANAGER>
+     <BOOT_SYSTEMS/>
+     <CONFIG_REGISTER>8450</CONFIG_REGISTER>
+     <NEXT_CONFIG_REGISTER>8450</NEXT_CONFIG_REGISTER>
+     <CURRENT_BOOT_FILE>flash:/c1841-advipservicesk9-mz.124-15.T1.bin</CURRENT_BOOT_FILE>
+     <BUILD_IN_ADDR>000A.F374.9D19</BUILD_IN_ADDR>
+     <SECURITY>
+      <KEY_NAME/>
+      <TEMP_KEY_NAME/>
+      <RSA_KEY/>
+      <TEMP_RSA_KEY/>
+      <TIME_DATE/>
+      <ENABLED>0</ENABLED>
+     </SECURITY>
+     <ALGORITHM_SETTINGS>
+      <USE_GLOBAL>true</USE_GLOBAL>
+      <CBAC_HALF_OPEN_SESSION_MULTIPLIER>1</CBAC_HALF_OPEN_SESSION_MULTIPLIER>
+      <TCP_MAX_CONNECTING_SESSIONS>100</TCP_MAX_CONNECTING_SESSIONS>
+      <TCP_MAX_OPENED_SESSIONS>1000</TCP_MAX_OPENED_SESSIONS>
+      <INTERFACE_QUEUE_SIZE>10</INTERFACE_QUEUE_SIZE>
+      <STORM_CONTROL_MULTIPLIER>10</STORM_CONTROL_MULTIPLIER>
+     </ALGORITHM_SETTINGS>
+     <VLANS>
+      <VLAN number="1" name="default"/>
+      <VLAN number="1002" name="fddi-default"/>
+      <VLAN number="1003" name="token-ring-default"/>
+      <VLAN number="1004" name="fddinet-default"/>
+      <VLAN number="1005" name="trnet-default"/>
+     </VLANS>
+     <VTP>
+      <DOMAIN_NAME/>
+      <MODE>0</MODE>
+      <VERSION>1</VERSION>
+      <PASSWORD/>
+      <CONFIG_REVISION>0</CONFIG_REVISION>
+      <UPDATER_IP>0.0.0.0</UPDATER_IP>
+      <UPDATE_TIMESTAMP>0-0-00 00:00:00</UPDATE_TIMESTAMP>
+     </VTP>
+     <SIG_IPSPROCESS>
+      <SIGNATURE>
+       <SIG_ID>2004</SIG_ID>
+       <SUB_ID>0</SUB_ID>
+       <RETIRED>0</RETIRED>
+       <ENABLED>0</ENABLED>
+       <EVENT_ACTION>0</EVENT_ACTION>
+      </SIGNATURE>
+     </SIG_IPSPROCESS>
+     <SECURITY>
+      <KEY_NAME/>
+      <TEMP_KEY_NAME/>
+      <RSA_KEY/>
+      <TEMP_RSA_KEY/>
+      <TIME_DATE/>
+      <ENABLED>0</ENABLED>
+     </SECURITY>
+    </ENGINE>
+    <WORKSPACE>
+     <LOGICAL>
+      <X>656</X>
+      <Y>172</Y>
+      <DEVCLUSTERID>1-1</DEVCLUSTERID>
+      <CUSTOM_IMAGE_PHYSICAL/>
+      <CUSTOM_IMAGE_LOGICAL/>
+      <MEM_ADDR>253256952</MEM_ADDR>
+      <DEV_ADDR>253127920</DEV_ADDR>
+     </LOGICAL>
+     <PHYSICAL translate="true">Intercity,Home City,Corporate Office,Main Wiring Closet,Rack,Router0</PHYSICAL>
+    </WORKSPACE>
+   </DEVICE>
+   <DEVICE>
+    <ENGINE>
+     <TYPE model="2950-24">Switch</TYPE>
+     <NAME translate="true">Switch0</NAME>
+     <POWER>true</POWER>
+     <DESCRIPTION/>
+     <MODULE>
+      <TYPE>eNonRemovableModule</TYPE>
+      <MODEL/>
+      <SLOT>
+       <TYPE>eNonRemovableModule</TYPE>
+       <MODULE>
+        <TYPE>eNonRemovableModule</TYPE>
+        <MODEL/>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>true</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B701</MACADDRESS>
+         <BIA>0040.0BCB.B701</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>true</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B702</MACADDRESS>
+         <BIA>0040.0BCB.B702</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>true</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B703</MACADDRESS>
+         <BIA>0040.0BCB.B703</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>false</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B704</MACADDRESS>
+         <BIA>0040.0BCB.B704</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>false</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B705</MACADDRESS>
+         <BIA>0040.0BCB.B705</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>false</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B706</MACADDRESS>
+         <BIA>0040.0BCB.B706</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>false</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B707</MACADDRESS>
+         <BIA>0040.0BCB.B707</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>false</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B708</MACADDRESS>
+         <BIA>0040.0BCB.B708</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>false</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B709</MACADDRESS>
+         <BIA>0040.0BCB.B709</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>false</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B70A</MACADDRESS>
+         <BIA>0040.0BCB.B70A</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>false</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B70B</MACADDRESS>
+         <BIA>0040.0BCB.B70B</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>false</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B70C</MACADDRESS>
+         <BIA>0040.0BCB.B70C</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>false</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B70D</MACADDRESS>
+         <BIA>0040.0BCB.B70D</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>false</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B70E</MACADDRESS>
+         <BIA>0040.0BCB.B70E</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>false</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B70F</MACADDRESS>
+         <BIA>0040.0BCB.B70F</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>false</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B710</MACADDRESS>
+         <BIA>0040.0BCB.B710</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>false</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B711</MACADDRESS>
+         <BIA>0040.0BCB.B711</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>false</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B712</MACADDRESS>
+         <BIA>0040.0BCB.B712</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>false</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B713</MACADDRESS>
+         <BIA>0040.0BCB.B713</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>false</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B714</MACADDRESS>
+         <BIA>0040.0BCB.B714</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>false</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B715</MACADDRESS>
+         <BIA>0040.0BCB.B715</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>false</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B716</MACADDRESS>
+         <BIA>0040.0BCB.B716</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>false</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B717</MACADDRESS>
+         <BIA>0040.0BCB.B717</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>true</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>false</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0040.0BCB.B718</MACADDRESS>
+         <BIA>0040.0BCB.B718</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+        </PORT>
+       </MODULE>
+      </SLOT>
+     </MODULE>
+     <RUNNINGCONFIG>
+      <LINE>!</LINE>
+      <LINE>version 12.1</LINE>
+      <LINE>no service timestamps log datetime msec</LINE>
+      <LINE>no service timestamps debug datetime msec</LINE>
+      <LINE>no service password-encryption</LINE>
+      <LINE>!</LINE>
+      <LINE>hostname Switch</LINE>
+      <LINE>!</LINE>
+      <LINE>ip ftp username cisco</LINE>
+      <LINE>ip ftp password cisco</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/1</LINE>
+      <LINE> spanning-tree portfast</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/2</LINE>
+      <LINE> spanning-tree portfast</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/3</LINE>
+      <LINE> spanning-tree portfast</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/4</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/5</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/6</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/7</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/8</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/9</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/10</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/11</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/12</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/13</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/14</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/15</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/16</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/17</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/18</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/19</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/20</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/21</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/22</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/23</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/24</LINE>
+      <LINE>!</LINE>
+      <LINE>interface Vlan1</LINE>
+      <LINE> ip address dhcp</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>line con 0</LINE>
+      <LINE>!</LINE>
+      <LINE>line vty 0 4</LINE>
+      <LINE> login</LINE>
+      <LINE>line vty 5 15</LINE>
+      <LINE> login</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>end</LINE>
+     </RUNNINGCONFIG>
+     <STARTUPCONFIG>
+      <LINE>!</LINE>
+      <LINE>version 12.1</LINE>
+      <LINE>no service timestamps log datetime msec</LINE>
+      <LINE>no service timestamps debug datetime msec</LINE>
+      <LINE>no service password-encryption</LINE>
+      <LINE>!</LINE>
+      <LINE>hostname Switch</LINE>
+      <LINE>!</LINE>
+      <LINE>ip ftp username cisco</LINE>
+      <LINE>ip ftp password cisco</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/1</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/2</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/3</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/4</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/5</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/6</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/7</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/8</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/9</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/10</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/11</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/12</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/13</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/14</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/15</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/16</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/17</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/18</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/19</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/20</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/21</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/22</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/23</LINE>
+      <LINE>!</LINE>
+      <LINE>interface FastEthernet0/24</LINE>
+      <LINE>!</LINE>
+      <LINE>interface Vlan1</LINE>
+      <LINE> ip address dhcp</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>line con 0</LINE>
+      <LINE>!</LINE>
+      <LINE>line vty 0 4</LINE>
+      <LINE> login</LINE>
+      <LINE>line vty 5 15</LINE>
+      <LINE> login</LINE>
+      <LINE>!</LINE>
+      <LINE>!</LINE>
+      <LINE>end</LINE>
+     </STARTUPCONFIG>
+     <CURRENT_COMMAND_SET>2950_12.1_EA4</CURRENT_COMMAND_SET>
+     <FILE_MANAGER>
+      <FILE class="CDirectory">
+       <FILE_NUMBER>0</FILE_NUMBER>
+       <NAME/>
+       <DATE_TIME>0</DATE_TIME>
+       <PERMISSION>6</PERMISSION>
+       <FILE_CONTENT/>
+       <FILES>
+        <FILE class="CFileSystem">
+         <FILE_NUMBER>0</FILE_NUMBER>
+         <NAME>flash:</NAME>
+         <DATE_TIME>0</DATE_TIME>
+         <PERMISSION>6</PERMISSION>
+         <FILE_CONTENT/>
+         <FILES>
+          <FILE class="CFile">
+           <FILE_NUMBER>1</FILE_NUMBER>
+           <NAME>c2950-i6q4l2-mz.121-22.EA4.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CIosFileContent">
+            <DEVICE_TYPE>Switch</DEVICE_TYPE>
+            <SET_NAME>2950_12.1_EA4</SET_NAME>
+           </FILE_CONTENT>
+          </FILE>
+         </FILES>
+         <FILE_COUNTER>1</FILE_COUNTER>
+         <CAPACITY>64016384</CAPACITY>
+        </FILE>
+       </FILES>
+      </FILE>
+     </FILE_MANAGER>
+     <BOOT_SYSTEMS/>
+     <CONFIG_REGISTER>15</CONFIG_REGISTER>
+     <NEXT_CONFIG_REGISTER>15</NEXT_CONFIG_REGISTER>
+     <CURRENT_BOOT_FILE>flash:/c2950-i6q4l2-mz.121-22.EA4.bin</CURRENT_BOOT_FILE>
+     <BUILD_IN_ADDR>000A.4103.B2EA</BUILD_IN_ADDR>
+     <ALGORITHM_SETTINGS>
+      <USE_GLOBAL>true</USE_GLOBAL>
+      <CBAC_HALF_OPEN_SESSION_MULTIPLIER>1</CBAC_HALF_OPEN_SESSION_MULTIPLIER>
+      <TCP_MAX_CONNECTING_SESSIONS>100</TCP_MAX_CONNECTING_SESSIONS>
+      <TCP_MAX_OPENED_SESSIONS>1000</TCP_MAX_OPENED_SESSIONS>
+      <INTERFACE_QUEUE_SIZE>10</INTERFACE_QUEUE_SIZE>
+      <STORM_CONTROL_MULTIPLIER>10</STORM_CONTROL_MULTIPLIER>
+     </ALGORITHM_SETTINGS>
+     <VLANS>
+      <VLAN number="1" name="default"/>
+      <VLAN number="1002" name="fddi-default"/>
+      <VLAN number="1003" name="token-ring-default"/>
+      <VLAN number="1004" name="fddinet-default"/>
+      <VLAN number="1005" name="trnet-default"/>
+     </VLANS>
+     <VTP>
+      <DOMAIN_NAME/>
+      <MODE>0</MODE>
+      <VERSION>1</VERSION>
+      <PASSWORD/>
+      <CONFIG_REVISION>0</CONFIG_REVISION>
+      <UPDATER_IP>0.0.0.0</UPDATER_IP>
+      <UPDATE_TIMESTAMP>0-0-00 00:00:00</UPDATE_TIMESTAMP>
+     </VTP>
+    </ENGINE>
+    <WORKSPACE>
+     <LOGICAL>
+      <X>453</X>
+      <Y>172</Y>
+      <DEVCLUSTERID>1-1</DEVCLUSTERID>
+      <CUSTOM_IMAGE_PHYSICAL/>
+      <CUSTOM_IMAGE_LOGICAL/>
+      <MEM_ADDR>253498992</MEM_ADDR>
+      <DEV_ADDR>253324496</DEV_ADDR>
+     </LOGICAL>
+     <PHYSICAL translate="true">Intercity,Home City,Corporate Office,Main Wiring Closet,Rack,Switch0</PHYSICAL>
+    </WORKSPACE>
+   </DEVICE>
+   <DEVICE>
+    <ENGINE>
+     <TYPE model="PC-PT">Pc</TYPE>
+     <NAME translate="true">PC1</NAME>
+     <POWER>true</POWER>
+     <DESCRIPTION/>
+     <MODULE>
+      <TYPE>eNonRemovableModule</TYPE>
+      <MODEL/>
+      <SLOT>
+       <TYPE>ePtHostModule</TYPE>
+       <MODULE>
+        <TYPE>ePtHostModule</TYPE>
+        <MODEL>PT-HOST-NM-1CFE</MODEL>
+        <PORT>
+         <TYPE>eCopperFastEthernet</TYPE>
+         <POWER>true</POWER>
+         <PINS>false</PINS>
+         <BANDWIDTH>100000</BANDWIDTH>
+         <FULLDUPLEX>true</FULLDUPLEX>
+         <AUTONEGOTIATEBANDWIDTH>true</AUTONEGOTIATEBANDWIDTH>
+         <AUTONEGOTIATEDUPLEX>true</AUTONEGOTIATEDUPLEX>
+         <MACADDRESS>0090.2BD8.C9DB</MACADDRESS>
+         <BIA>0090.2BD8.C9DB</BIA>
+         <CLOCKRATE>0</CLOCKRATE>
+         <DESCRIPTION/>
+         <CHANNEL>3452816845</CHANNEL>
+         <IP>192.168.1.3</IP>
+         <SUBNET>255.255.255.0</SUBNET>
+         <TIMEOUT>14400000</TIMEOUT>
+         <IPV6_ENABLED>false</IPV6_ENABLED>
+         <IPV6_ADDRESS_AUTOCONFIG>false</IPV6_ADDRESS_AUTOCONFIG>
+         <IPV6_LINK_LOCAL/>
+         <IPV6_DEFAULT_LINK_LOCAL>FE80::290:2BFF:FED8:C9DB</IPV6_DEFAULT_LINK_LOCAL>
+         <IPV6_ADDRESSES/>
+        </PORT>
+       </MODULE>
+      </SLOT>
+     </MODULE>
+     <GATEWAY>192.168.1.1</GATEWAY>
+     <DNS_CLIENT>
+      <SERVER_IP>192.168.0.2</SERVER_IP>
+      <SERVER_IPV6/>
+     </DNS_CLIENT>
+     <EMAIL_CLIENT>
+      <ENABLED>0</ENABLED>
+      <NAME/>
+      <MAIL_ID/>
+      <POP3_SERVER/>
+      <SMTP_SERVER/>
+      <USER/>
+      <PASSWORD/>
+      <NO_OF_MAILS>0</NO_OF_MAILS>
+     </EMAIL_CLIENT>
+     <WIRELESS_CLIENT>
+      <WIRELESS_COMMON>
+       <NETWORK_MODE>7</NETWORK_MODE>
+       <SSID>Default</SSID>
+       <ENCRYPT_TYPE>0</ENCRYPT_TYPE>
+       <AUTHEN_TYPE>0</AUTHEN_TYPE>
+       <RADIO_BAND>0</RADIO_BAND>
+       <WIDE_CHANNEL>0</WIDE_CHANNEL>
+       <STANDARD_CHANNEL>0</STANDARD_CHANNEL>
+      </WIRELESS_COMMON>
+      <PROFILES>
+       <WIRELESS_PROFILE>
+        <NAME>Default</NAME>
+        <SSID>Default</SSID>
+        <NETWORK_TYPE>7</NETWORK_TYPE>
+        <RADIO_BAND>0</RADIO_BAND>
+        <AUTHEN_TYPE>0</AUTHEN_TYPE>
+        <ENCRYPT_TYPE>0</ENCRYPT_TYPE>
+        <WEP_KEY/>
+        <WPA_EAP_USERID/>
+        <WPA_EAP_PASSWORD/>
+        <DHCP_ENABLED>1</DHCP_ENABLED>
+        <IP_ADDRESS/>
+        <SUBNET_MASK/>
+        <DEFAULT_GATEWAY/>
+        <DNS/>
+        <CHANNEL>1</CHANNEL>
+       </WIRELESS_PROFILE>
+      </PROFILES>
+      <CURRENT_PROFILE>
+       <WIRELESS_PROFILE>
+        <NAME>Default</NAME>
+        <SSID>Default</SSID>
+        <NETWORK_TYPE>7</NETWORK_TYPE>
+        <RADIO_BAND>0</RADIO_BAND>
+        <AUTHEN_TYPE>0</AUTHEN_TYPE>
+        <ENCRYPT_TYPE>0</ENCRYPT_TYPE>
+        <WEP_KEY/>
+        <WPA_EAP_USERID/>
+        <WPA_EAP_PASSWORD/>
+        <DHCP_ENABLED>1</DHCP_ENABLED>
+        <IP_ADDRESS/>
+        <SUBNET_MASK/>
+        <DEFAULT_GATEWAY/>
+        <DNS/>
+        <CHANNEL>1</CHANNEL>
+       </WIRELESS_PROFILE>
+      </CURRENT_PROFILE>
+     </WIRELESS_CLIENT>
+     <DHCP_CLIENT>
+      <PORT_DATA_MAP>
+       <PORT_DATA_ENTRY>
+        <PORT>FastEthernet</PORT>
+       </PORT_DATA_ENTRY>
+      </PORT_DATA_MAP>
+     </DHCP_CLIENT>
+     <GATEWAYV6/>
+     <DHCPV6_MAIN>
+      <ENABLED_PORTS/>
+     </DHCPV6_MAIN>
+     <FILE_MANAGER>
+      <FILE class="CDirectory">
+       <FILE_NUMBER>0</FILE_NUMBER>
+       <NAME/>
+       <DATE_TIME>0</DATE_TIME>
+       <PERMISSION>6</PERMISSION>
+       <FILE_CONTENT/>
+       <FILES>
+        <FILE class="CFileSystem">
+         <FILE_NUMBER>0</FILE_NUMBER>
+         <NAME>Desktop:</NAME>
+         <DATE_TIME>0</DATE_TIME>
+         <PERMISSION>6</PERMISSION>
+         <FILE_CONTENT/>
+         <FILES>
+          <FILE class="CFile">
+           <FILE_NUMBER>1</FILE_NUMBER>
+           <NAME>WRT300N-v1.03.6_fw,0.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CLinksysFirmwareUpgPage">
+            <TEXT/>
+            <Firmware_Version>v1.03.6</Firmware_Version>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>2</FILE_NUMBER>
+           <NAME>WRT300N-v1.1_1.51.2_fw,0.bin</NAME>
+           <DATE_TIME>0</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CLinksysFirmwareUpgPage">
+            <TEXT/>
+            <Firmware_Version>v1.1_1.51.2</Firmware_Version>
+           </FILE_CONTENT>
+          </FILE>
+         </FILES>
+         <FILE_COUNTER>2</FILE_COUNTER>
+         <CAPACITY>100000000</CAPACITY>
+        </FILE>
+        <FILE class="CFileSystem">
+         <FILE_NUMBER>0</FILE_NUMBER>
+         <NAME>c:</NAME>
+         <DATE_TIME>0</DATE_TIME>
+         <PERMISSION>6</PERMISSION>
+         <FILE_CONTENT/>
+         <FILES>
+          <FILE class="CFile">
+           <FILE_NUMBER>1</FILE_NUMBER>
+           <NAME>sampleFile.txt</NAME>
+           <DATE_TIME>1259916835</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CTextFileContent">
+            <TEXT>This is a sample text file</TEXT>
+           </FILE_CONTENT>
+          </FILE>
+          <FILE class="CFile">
+           <FILE_NUMBER>2</FILE_NUMBER>
+           <NAME>sampleFile2.txt</NAME>
+           <DATE_TIME>1259916835</DATE_TIME>
+           <PERMISSION>6</PERMISSION>
+           <FILE_CONTENT class="CTextFileContent">
+            <TEXT>This is a sampsdfsdfsdfsdfsdfsdfsdfsdfsdfsdfle text file</TEXT>
+           </FILE_CONTENT>
+          </FILE>
+         </FILES>
+         <FILE_COUNTER>2</FILE_COUNTER>
+         <CAPACITY>1000000000</CAPACITY>
+        </FILE>
+       </FILES>
+      </FILE>
+     </FILE_MANAGER>
+     <ALGORITHM_SETTINGS>
+      <USE_GLOBAL>true</USE_GLOBAL>
+      <CBAC_HALF_OPEN_SESSION_MULTIPLIER>1</CBAC_HALF_OPEN_SESSION_MULTIPLIER>
+      <TCP_MAX_CONNECTING_SESSIONS>100</TCP_MAX_CONNECTING_SESSIONS>
+      <TCP_MAX_OPENED_SESSIONS>1000</TCP_MAX_OPENED_SESSIONS>
+      <INTERFACE_QUEUE_SIZE>10</INTERFACE_QUEUE_SIZE>
+      <STORM_CONTROL_MULTIPLIER>10</STORM_CONTROL_MULTIPLIER>
+     </ALGORITHM_SETTINGS>
+     <TRAFFICGEN_USER_TRAFFIC/>
+     <TERMINAL_SETTINGS>
+      <BITS>9600</BITS>
+      <DATA_BITS>8</DATA_BITS>
+      <PARITY>2</PARITY>
+      <STOP_BITS>1</STOP_BITS>
+      <FLOW_CONTROL>0</FLOW_CONTROL>
+     </TERMINAL_SETTINGS>
+    </ENGINE>
+    <WORKSPACE>
+     <LOGICAL>
+      <X>283</X>
+      <Y>76</Y>
+      <DEVCLUSTERID>1-1</DEVCLUSTERID>
+      <CUSTOM_IMAGE_PHYSICAL/>
+      <CUSTOM_IMAGE_LOGICAL/>
+      <MEM_ADDR>253642520</MEM_ADDR>
+      <DEV_ADDR>253591032</DEV_ADDR>
+     </LOGICAL>
+     <PHYSICAL translate="true">Intercity,Home City,Corporate Office,Main Wiring Closet,Table,PC1</PHYSICAL>
+    </WORKSPACE>
+   </DEVICE>
+  </DEVICES>
+  <LINKS>
+   <LINK>
+    <TYPE>eCopper</TYPE>
+    <CABLE>
+     <LENGTH>0</LENGTH>
+     <FROM>4</FROM>
+     <PORT>FastEthernet</PORT>
+     <TO>3</TO>
+     <PORT>FastEthernet0/1</PORT>
+     <FROM_DEVICE_MEM_ADDR>253591032</FROM_DEVICE_MEM_ADDR>
+     <TO_DEVICE_MEM_ADDR>253324496</TO_DEVICE_MEM_ADDR>
+     <FROM_PORT_MEM_ADDR>253639212</FROM_PORT_MEM_ADDR>
+     <TO_PORT_MEM_ADDR>253398360</TO_PORT_MEM_ADDR>
+     <TYPE>eStraightThrough</TYPE>
+    </CABLE>
+   </LINK>
+   <LINK>
+    <TYPE>eCopper</TYPE>
+    <CABLE>
+     <LENGTH>0</LENGTH>
+     <FROM>0</FROM>
+     <PORT>FastEthernet</PORT>
+     <TO>3</TO>
+     <PORT>FastEthernet0/2</PORT>
+     <FROM_DEVICE_MEM_ADDR>153194504</FROM_DEVICE_MEM_ADDR>
+     <TO_DEVICE_MEM_ADDR>253324496</TO_DEVICE_MEM_ADDR>
+     <FROM_PORT_MEM_ADDR>153227652</FROM_PORT_MEM_ADDR>
+     <TO_PORT_MEM_ADDR>253400080</TO_PORT_MEM_ADDR>
+     <TYPE>eStraightThrough</TYPE>
+    </CABLE>
+   </LINK>
+   <LINK>
+    <TYPE>eCopper</TYPE>
+    <CABLE>
+     <LENGTH>0</LENGTH>
+     <FROM>3</FROM>
+     <PORT>FastEthernet0/3</PORT>
+     <TO>2</TO>
+     <PORT>FastEthernet0/0</PORT>
+     <FROM_DEVICE_MEM_ADDR>253324496</FROM_DEVICE_MEM_ADDR>
+     <TO_DEVICE_MEM_ADDR>253127920</TO_DEVICE_MEM_ADDR>
+     <FROM_PORT_MEM_ADDR>253401808</FROM_PORT_MEM_ADDR>
+     <TO_PORT_MEM_ADDR>253240940</TO_PORT_MEM_ADDR>
+     <TYPE>eStraightThrough</TYPE>
+    </CABLE>
+   </LINK>
+   <LINK>
+    <TYPE>eCopper</TYPE>
+    <CABLE>
+     <LENGTH>0</LENGTH>
+     <FROM>2</FROM>
+     <PORT>FastEthernet0/1</PORT>
+     <TO>1</TO>
+     <PORT>FastEthernet</PORT>
+     <FROM_DEVICE_MEM_ADDR>253127920</FROM_DEVICE_MEM_ADDR>
+     <TO_DEVICE_MEM_ADDR>153103064</TO_DEVICE_MEM_ADDR>
+     <FROM_PORT_MEM_ADDR>253244092</FROM_PORT_MEM_ADDR>
+     <TO_PORT_MEM_ADDR>253066396</TO_PORT_MEM_ADDR>
+     <TYPE>eCrossOver</TYPE>
+    </CABLE>
+   </LINK>
+  </LINKS>
+  <DESCRIPTION translate="true"/>
+ </NETWORK>
+ <SCENARIOSET>
+  <SCENARIO>
+   <NAME translate="true">Scenario 0</NAME>
+   <DESCRIPTION translate="true"/>
+  </SCENARIO>
+ </SCENARIOSET>
+ <OPTIONS>
+  <LANGUAGE>default.ptl</LANGUAGE>
+  <ANIMATION>true</ANIMATION>
+  <SOUND>false</SOUND>
+  <DOCK>true</DOCK>
+  <LOGGING>true</LOGGING>
+  <PASS/>
+  <CONFIGPATH>./</CONFIGPATH>
+  <MODELSHOWN>false</MODELSHOWN>
+  <LINKLIGHTSSHOWN>true</LINKLIGHTSSHOWN>
+  <PORTSHOWN>false</PORTSHOWN>
+  <BACKGROUNDS/>
+  <HIDEPHYSICAL>false</HIDEPHYSICAL>
+  <HIDECONFIG>false</HIDECONFIG>
+  <HIDECLI>false</HIDECLI>
+  <HIDEDESKTOP>false</HIDEDESKTOP>
+  <HIDEGUI>false</HIDEGUI>
+  <HIDEDEVICELABEL>false</HIDEDEVICELABEL>
+  <ACCESSIBLE>false</ACCESSIBLE>
+  <FONT>
+   <CLIFONT family="Courier New" pointsize="8 "/>
+   <HEADERFONT family="Verdana" pointsize="8 "/>
+   <WORKSPACEFONT family="Verdana" pointsize="8 "/>
+   <ACTIVITYFONT family="Verdana" pointsize="8 "/>
+   <FILEMENUFONT family="Tahoma" pointsize="8 "/>
+   <TABSWITCH family="Verdana" pointsize="10 "/>
+   <TOOLTIP family="Courier New" pointsize="8 "/>
+   <BUTTONLABELS family="Verdana" pointsize="8 "/>
+  </FONT>
+  <BUFFER_FULL_ACTION>0</BUFFER_FULL_ACTION>
+  <MULTIUSER>
+   <NAME/>
+   <ALLOWREMOTESAVING>true</ALLOWREMOTESAVING>
+   <ALWAYSLISTENATSTARTUP>false</ALWAYSLISTENATSTARTUP>
+   <SHOW_CONNECTED_PORT_NAMES>true</SHOW_CONNECTED_PORT_NAMES>
+   <MU_PEERS>
+    <PEER>localhost:38000</PEER>
+   </MU_PEERS>
+   <REMOTE_SAVING_DEPTH>-842150451</REMOTE_SAVING_DEPTH>
+   <MU_PASSWORD/>
+   <MU_ACCEPT_MODE>2</MU_ACCEPT_MODE>
+   <MU_NEW_RNET_ACCEPT_MODE>2</MU_NEW_RNET_ACCEPT_MODE>
+   <MU_ALLOW_PTMP_BROADCAST>false</MU_ALLOW_PTMP_BROADCAST>
+  </MULTIUSER>
+  <IPC_MANAGER>
+   <METAFILE_PATH>../extensions/betafeedback/betafeedback.pta</METAFILE_PATH>
+   <METAFILE_PATH>../extensions/IpcTest/IpcTest.pta</METAFILE_PATH>
+   <METAFILE_PATH>../extensions/ptaplayer/ptaplayer.pta</METAFILE_PATH>
+   <METAFILE_PATH>../extensions/upnp/upnp.pta</METAFILE_PATH>
+   <DISABLED_CEPS/>
+  </IPC_MANAGER>
+  <IPC_ALLOWREMOTEAPPS>false</IPC_ALLOWREMOTEAPPS>
+  <RECENT_FILES>
+   <FILE>D:\ADI\FreshCheckout\PT\SAVES\5.3\ftp\FTP.pkt</FILE>
+   <FILE>C:\Users\athif.aziz\Desktop\FTP.pkt</FILE>
+   <FILE>C:\Users\athif.aziz\Downloads\D4_3_1_4_3.pka</FILE>
+  </RECENT_FILES>
+  <PORTNOTSHOWNONMOUSEOVER>false</PORTNOTSHOWNONMOUSEOVER>
+  <INTERFACE_LOCK>false,false,false,false,false</INTERFACE_LOCK>
+  <ALGORITHM_SETTINGS>
+   <USE_GLOBAL>false</USE_GLOBAL>
+   <CBAC_HALF_OPEN_SESSION_MULTIPLIER>1</CBAC_HALF_OPEN_SESSION_MULTIPLIER>
+   <TCP_MAX_CONNECTING_SESSIONS>100</TCP_MAX_CONNECTING_SESSIONS>
+   <TCP_MAX_OPENED_SESSIONS>1000</TCP_MAX_OPENED_SESSIONS>
+   <INTERFACE_QUEUE_SIZE>10</INTERFACE_QUEUE_SIZE>
+   <STORM_CONTROL_MULTIPLIER>10</STORM_CONTROL_MULTIPLIER>
+  </ALGORITHM_SETTINGS>
+  <HIDEQOSSTAMP>false</HIDEQOSSTAMP>
+  <IPCLISTENSTARTUP>true</IPCLISTENSTARTUP>
+  <ENABLE_CABLE_LENGTH_EFFECTS>false</ENABLE_CABLE_LENGTH_EFFECTS>
+ </OPTIONS>
+ <PHYSICALWORKSPACE>
+  <HOMERACK translate="true">Intercity,Home City,Corporate Office,Main Wiring Closet</HOMERACK>
+  <NODE>
+   <X>0</X>
+   <Y>0</Y>
+   <TYPE>0</TYPE>
+   <NAME translate="true">Intercity</NAME>
+   <SX>8.98473</SX>
+   <SY>8.98473</SY>
+   <W>20000</W>
+   <H>12416.9</H>
+   <PATH>../art/Background/gGeoViewInterCity.png</PATH>
+   <CHILDREN>
+    <NODE>
+     <X>200</X>
+     <Y>200</Y>
+     <TYPE>1</TYPE>
+     <NAME translate="true">Home City</NAME>
+     <SX>1.18694</SX>
+     <SY>1.18694</SY>
+     <W>2000</W>
+     <H>1237.98</H>
+     <PATH>../art/Background/gGeoViewCity.png</PATH>
+     <CHILDREN>
+      <NODE>
+       <X>100</X>
+       <Y>100</Y>
+       <TYPE>2</TYPE>
+       <NAME translate="true">Corporate Office</NAME>
+       <SX>0.058072</SX>
+       <SY>0.058072</SY>
+       <W>200</W>
+       <H>125.261</H>
+       <PATH>../art/Background/gGeoViewBuilding.png</PATH>
+       <CHILDREN>
+        <NODE>
+         <X>50</X>
+         <Y>50</Y>
+         <TYPE>3</TYPE>
+         <NAME translate="true">Main Wiring Closet</NAME>
+         <SX>1</SX>
+         <SY>1</SY>
+         <W>20</W>
+         <H>20</H>
+         <PATH/>
+         <CHILDREN>
+          <NODE>
+           <X>0</X>
+           <Y>0</Y>
+           <TYPE>5</TYPE>
+           <NAME translate="true">Table</NAME>
+           <SX>1</SX>
+           <SY>1</SY>
+           <W>0</W>
+           <H>0</H>
+           <PATH/>
+           <CHILDREN>
+            <NODE>
+             <X>0</X>
+             <Y>0</Y>
+             <TYPE>6</TYPE>
+             <NAME translate="true">PC0</NAME>
+             <SX>1</SX>
+             <SY>1</SY>
+             <W>0</W>
+             <H>0</H>
+             <PATH/>
+             <CHILDREN/>
+             <MANUAL_SCALING>false</MANUAL_SCALING>
+             <SCALED_PIXMAP_WIDTH>-842150451</SCALED_PIXMAP_WIDTH>
+             <SCALED_PIXMAP_HEIGHT>-842150451</SCALED_PIXMAP_HEIGHT>
+             <INIT_WIDTH>0</INIT_WIDTH>
+             <INIT_HEIGHT>0</INIT_HEIGHT>
+             <INIT_SX>1</INIT_SX>
+             <INIT_SY>1</INIT_SY>
+            </NODE>
+            <NODE>
+             <X>0</X>
+             <Y>0</Y>
+             <TYPE>6</TYPE>
+             <NAME translate="true">PC1</NAME>
+             <SX>1</SX>
+             <SY>1</SY>
+             <W>0</W>
+             <H>0</H>
+             <PATH/>
+             <CHILDREN/>
+             <MANUAL_SCALING>false</MANUAL_SCALING>
+             <SCALED_PIXMAP_WIDTH>-842150451</SCALED_PIXMAP_WIDTH>
+             <SCALED_PIXMAP_HEIGHT>-842150451</SCALED_PIXMAP_HEIGHT>
+             <INIT_WIDTH>0</INIT_WIDTH>
+             <INIT_HEIGHT>0</INIT_HEIGHT>
+             <INIT_SX>1</INIT_SX>
+             <INIT_SY>1</INIT_SY>
+            </NODE>
+           </CHILDREN>
+           <MANUAL_SCALING>false</MANUAL_SCALING>
+           <SCALED_PIXMAP_WIDTH>-842150451</SCALED_PIXMAP_WIDTH>
+           <SCALED_PIXMAP_HEIGHT>-842150451</SCALED_PIXMAP_HEIGHT>
+           <INIT_WIDTH>0</INIT_WIDTH>
+           <INIT_HEIGHT>0</INIT_HEIGHT>
+           <INIT_SX>1</INIT_SX>
+           <INIT_SY>1</INIT_SY>
+          </NODE>
+          <NODE>
+           <X>0</X>
+           <Y>0</Y>
+           <TYPE>4</TYPE>
+           <NAME translate="true">Rack</NAME>
+           <SX>1</SX>
+           <SY>1</SY>
+           <W>0</W>
+           <H>0</H>
+           <PATH/>
+           <CHILDREN>
+            <NODE>
+             <X>5</X>
+             <Y>0</Y>
+             <TYPE>6</TYPE>
+             <NAME translate="true">Server0</NAME>
+             <SX>1</SX>
+             <SY>1</SY>
+             <W>0</W>
+             <H>0</H>
+             <PATH/>
+             <CHILDREN/>
+             <MANUAL_SCALING>false</MANUAL_SCALING>
+             <SCALED_PIXMAP_WIDTH>-842150451</SCALED_PIXMAP_WIDTH>
+             <SCALED_PIXMAP_HEIGHT>-842150451</SCALED_PIXMAP_HEIGHT>
+             <INIT_WIDTH>0</INIT_WIDTH>
+             <INIT_HEIGHT>0</INIT_HEIGHT>
+             <INIT_SX>1</INIT_SX>
+             <INIT_SY>1</INIT_SY>
+            </NODE>
+            <NODE>
+             <X>25</X>
+             <Y>0</Y>
+             <TYPE>6</TYPE>
+             <NAME translate="true">Router0</NAME>
+             <SX>1</SX>
+             <SY>1</SY>
+             <W>0</W>
+             <H>0</H>
+             <PATH/>
+             <CHILDREN/>
+             <MANUAL_SCALING>false</MANUAL_SCALING>
+             <SCALED_PIXMAP_WIDTH>-842150451</SCALED_PIXMAP_WIDTH>
+             <SCALED_PIXMAP_HEIGHT>-842150451</SCALED_PIXMAP_HEIGHT>
+             <INIT_WIDTH>0</INIT_WIDTH>
+             <INIT_HEIGHT>0</INIT_HEIGHT>
+             <INIT_SX>1</INIT_SX>
+             <INIT_SY>1</INIT_SY>
+            </NODE>
+            <NODE>
+             <X>33</X>
+             <Y>0</Y>
+             <TYPE>6</TYPE>
+             <NAME translate="true">Switch0</NAME>
+             <SX>1</SX>
+             <SY>1</SY>
+             <W>0</W>
+             <H>0</H>
+             <PATH/>
+             <CHILDREN/>
+             <MANUAL_SCALING>false</MANUAL_SCALING>
+             <SCALED_PIXMAP_WIDTH>-842150451</SCALED_PIXMAP_WIDTH>
+             <SCALED_PIXMAP_HEIGHT>-842150451</SCALED_PIXMAP_HEIGHT>
+             <INIT_WIDTH>0</INIT_WIDTH>
+             <INIT_HEIGHT>0</INIT_HEIGHT>
+             <INIT_SX>1</INIT_SX>
+             <INIT_SY>1</INIT_SY>
+            </NODE>
+           </CHILDREN>
+           <MANUAL_SCALING>false</MANUAL_SCALING>
+           <SCALED_PIXMAP_WIDTH>-842150451</SCALED_PIXMAP_WIDTH>
+           <SCALED_PIXMAP_HEIGHT>-842150451</SCALED_PIXMAP_HEIGHT>
+           <INIT_WIDTH>0</INIT_WIDTH>
+           <INIT_HEIGHT>0</INIT_HEIGHT>
+           <INIT_SX>1</INIT_SX>
+           <INIT_SY>1</INIT_SY>
+          </NODE>
+         </CHILDREN>
+         <MANUAL_SCALING>false</MANUAL_SCALING>
+         <SCALED_PIXMAP_WIDTH>-842150451</SCALED_PIXMAP_WIDTH>
+         <SCALED_PIXMAP_HEIGHT>-842150451</SCALED_PIXMAP_HEIGHT>
+         <INIT_WIDTH>20</INIT_WIDTH>
+         <INIT_HEIGHT>20</INIT_HEIGHT>
+         <INIT_SX>1</INIT_SX>
+         <INIT_SY>1</INIT_SY>
+        </NODE>
+       </CHILDREN>
+       <MANUAL_SCALING>false</MANUAL_SCALING>
+       <SCALED_PIXMAP_WIDTH>-842150451</SCALED_PIXMAP_WIDTH>
+       <SCALED_PIXMAP_HEIGHT>-842150451</SCALED_PIXMAP_HEIGHT>
+       <INIT_WIDTH>200</INIT_WIDTH>
+       <INIT_HEIGHT>200</INIT_HEIGHT>
+       <INIT_SX>0.058072</INIT_SX>
+       <INIT_SY>0.0927214</INIT_SY>
+      </NODE>
+     </CHILDREN>
+     <MANUAL_SCALING>false</MANUAL_SCALING>
+     <SCALED_PIXMAP_WIDTH>-842150451</SCALED_PIXMAP_WIDTH>
+     <SCALED_PIXMAP_HEIGHT>-842150451</SCALED_PIXMAP_HEIGHT>
+     <INIT_WIDTH>2000</INIT_WIDTH>
+     <INIT_HEIGHT>2000</INIT_HEIGHT>
+     <INIT_SX>1.18694</INIT_SX>
+     <INIT_SY>1.91755</INIT_SY>
+    </NODE>
+   </CHILDREN>
+   <MANUAL_SCALING>false</MANUAL_SCALING>
+   <SCALED_PIXMAP_WIDTH>-842150451</SCALED_PIXMAP_WIDTH>
+   <SCALED_PIXMAP_HEIGHT>-842150451</SCALED_PIXMAP_HEIGHT>
+   <INIT_WIDTH>20000</INIT_WIDTH>
+   <INIT_HEIGHT>20000</INIT_HEIGHT>
+   <INIT_SX>8.98473</INIT_SX>
+   <INIT_SY>14.4718</INIT_SY>
+  </NODE>
+  <BGPATH/>
+  <NOTES>
+   <NOTE>
+    <X>402</X>
+    <Y>10</Y>
+    <Z>40007</Z>
+    <TEXT translate="true">Router0 and Switch0 have an FTP client that can be used to read and write configuration
+files as well as IOS images.
+
+Test FTP Writing
+1. From Router0/Switch0, issue the command copy run ftp.
+2. Enter the IP address of Server0 (www.ftpserver.com).
+3. Enter a filename for the configuration or accept the default.
+4. View the FTP configuration page on Server0 to verify that the file was written.</TEXT>
+    <NOTECLUSTERID>1-1</NOTECLUSTERID>
+   </NOTE>
+   <NOTE>
+    <X>50</X>
+    <Y>323</Y>
+    <Z>40008</Z>
+    <TEXT translate="true">PC0 has an FTP client which is used to read, write, delete and rename files present in the FTP server.
+
+Test FTP Write
+1. From PC0, open the Desktop command prompt and type the command "ftp www.ftpserver.com".
+2. Enter the username and password as cisco (defaults), on success it will enter into the "ftp" prompt.
+3. Type the command "put sampleFile.txt".
+4. From Server0, open the FTP configuration page and view the file "sampleFile.txt" uploaded.
+
+Test FTP Read and Directory listing
+1. In the ftp prompt, type "get &amp;lt;remote filename&amp;gt;", make sure &amp;lt;remote filename&amp;gt; exists on the FTP server
+2. Type "quit" command to exit from from the ftp prompt.
+3. Type "dir" to view the file &amp;lt;remote filename&amp;gt; that was downloaded.
+
+Test FTP Remote Directory listing
+    In the ftp prompt, type "dir" to view the files in remote FTP server directory.
+
+Test FTP Rename
+1. In the ftp prompt, type "rename &amp;lt;old remote filename&amp;gt; &amp;lt;new remote filename&amp;gt;".
+2. If renamed succesfully then type "dir" to view the change.
+
+Test FTP Delete
+1. In the ftp prompt, type "delete &amp;lt;filename&amp;gt;" to delete a file from the remote FTP server.
+2. If deleted succesfully then type "dir" to view the change.
+
+Test FTP Quit
+    In the ftp prompt, type "quit" to exit from the ftp prompt and return to the previous prompt.</TEXT>
+    <NOTECLUSTERID>1-1</NOTECLUSTERID>
+   </NOTE>
+   <NOTE>
+    <X>863</X>
+    <Y>252</Y>
+    <Z>40004</Z>
+    <TEXT translate="true">Server0 hosts an FTP server that can be used to 
+read and write configuration files as well as IOS images. 
+
+Additionally the FTP serveralso supports file operations 
+such rename, delete and listing directory.</TEXT>
+    <NOTECLUSTERID>1-1</NOTECLUSTERID>
+   </NOTE>
+  </NOTES>
+ </PHYSICALWORKSPACE>
+ <FILTERS STP="yes" DTP="yes" RADIUS="yes" SYSLOG="yes" TFTP="yes" VTP="yes" POP3="no" FTP="no" EIGRP="yes" RIP="yes" CDP="yes" LACP="yes" TCP="yes" DHCP="yes" TACACS="yes" IPSec="yes" ICMPv6="yes" ARP="yes" ISAKMP="yes" UDP="yes" PAgP="yes" SNMP="yes" SMTP="no" DNS="yes" SSH="yes" NTP="yes" HTTPS="yes" Telnet="yes" HTTP="yes" OSPF="yes" ICMP="yes">
+  <ACL_FILTERS>
+   <ACL_FILTER>
+    <NAME>ACL Filter</NAME>
+    <STATEMENTS/>
+    <ENABLED>yes</ENABLED>
+   </ACL_FILTER>
+  </ACL_FILTERS>
+ </FILTERS>
+ <CLUSTERS>
+  <ROOTCLUSTER>
+   <NAME translate="true">Root</NAME>
+   <CLUSTERID>1-1</CLUSTERID>
+  </ROOTCLUSTER>
+ </CLUSTERS>
+ <LINES/>
+ <RECTANGLES/>
+ <ELLIPSES/>
+ <USER_PROFILE>
+  <NAME>Guest</NAME>
+  <EMAIL/>
+  <ADDITIONAL_INFO/>
+ </USER_PROFILE>
+ <MULTIUSER>
+  <REMOTE_NETWORKS/>
+  <PORT_VISIBILITY/>
+ </MULTIUSER>
+ <GEOVIEW_GRAPHICSITEMS>
+  <ParentPhyObject>
+   <Path>Intercity</Path>
+   <GeoConnectionItems/>
+   <BreakPointItems/>
+   <GroupPointItems/>
+   <EllipticalShapes/>
+   <RectangularShapes/>
+   <LineShapes/>
+   <NoteEdits/>
+  </ParentPhyObject>
+ </GEOVIEW_GRAPHICSITEMS>
+ <CEPS/>
+</PACKETTRACER5>

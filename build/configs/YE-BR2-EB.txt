@@ -1,0 +1,135 @@
+!
+version 15.1
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+service password-encryption
+security passwords min-length 6
+!
+hostname YE-BR2-EB
+!
+login block-for 120 attempts 3 within 60
+login on-failure log
+login on-success log
+!
+enable secret test123
+!
+ip dhcp excluded-address 10.103.30.1 10.103.30.10
+ip dhcp excluded-address 10.103.31.1 10.103.31.30
+!
+ip dhcp pool YE-BR2-DATA
+ network 10.103.30.0 255.255.255.0
+ default-router 10.103.30.1
+ dns-server 100.3.200.53
+ domain-name yanarenergy.az
+!
+ip dhcp pool YE-BR2-VOICE
+ network 10.103.31.0 255.255.255.0
+ default-router 10.103.31.1
+ option 150 ip 10.103.11.1
+!
+!
+no ip cef
+no ipv6 cef
+!
+username admin secret test123
+!
+ip ssh version 2
+ip ssh time-out 60
+no ip domain-lookup
+ip domain-name yanarenergy.az
+!
+license udi pid CISCO2811/K9 sn FTX1013PD9E-
+!
+spanning-tree mode pvst
+!
+interface FastEthernet0/0
+ description Trunk to YE-BR2-SW-EB Gi0/1
+ no ip address
+ duplex auto
+ speed auto
+!
+interface FastEthernet0/0.10
+ description BR2 Data VLAN 10
+ encapsulation dot1Q 10
+ ip address 10.103.30.1 255.255.255.0
+!
+interface FastEthernet0/0.20
+ description BR2 Voice VLAN 20
+ encapsulation dot1Q 20
+ ip address 10.103.31.1 255.255.255.0
+!
+interface FastEthernet0/0.99
+ description BR2 Management VLAN 99
+ encapsulation dot1Q 99
+ ip address 10.103.39.1 255.255.255.0
+!
+interface FastEthernet0/0.333
+ description Native VLAN 333, no hosts
+ encapsulation dot1Q 333 native
+!
+interface FastEthernet0/1
+ description Unused
+ no ip address
+ duplex auto
+ speed auto
+ shutdown
+!
+interface Serial0/3/0
+ description WAN to YE-HQ-EB S0/3/1
+ ip address 10.103.255.9 255.255.255.252
+ ip ospf authentication message-digest
+ ip ospf message-digest-key 1 md5 test123
+ clock rate 2000000
+!
+interface Serial0/3/1
+ description WAN to YE-BR1-EB S0/3/0
+ ip address 10.103.255.6 255.255.255.252
+ ip ospf authentication message-digest
+ ip ospf message-digest-key 1 md5 test123
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+router ospf 20
+ router-id 3.2.3.1
+ log-adjacency-changes
+ passive-interface FastEthernet0/0.10
+ passive-interface FastEthernet0/0.20
+ passive-interface FastEthernet0/0.99
+ network 10.103.30.0 0.0.0.255 area 0
+ network 10.103.31.0 0.0.0.255 area 0
+ network 10.103.39.0 0.0.0.255 area 0
+ network 10.103.255.8 0.0.0.3 area 0
+ network 10.103.255.4 0.0.0.3 area 0
+!
+ip classless
+!
+ip flow-export version 9
+!
+access-list 10 remark SSH only from the management VLANs
+access-list 10 permit 10.103.19.0 0.0.0.255
+access-list 10 permit 10.103.29.0 0.0.0.255
+access-list 10 permit 10.103.39.0 0.0.0.255
+!
+banner motd #YE-BR2-EB | Yanar Energy branch Shaki | Authorized access only, all activity is logged | Owner: Emin Bakhishli (240104003) | IT24.1 Final Project#
+!
+line con 0
+ exec-timeout 5 0
+ password test123
+ logging synchronous
+ login
+!
+line aux 0
+ exec-timeout 5 0
+ login local
+!
+line vty 0 4
+ exec-timeout 5 0
+ password test123
+ login local
+ transport input ssh
+ access-class 10 in
+!
+!
+end

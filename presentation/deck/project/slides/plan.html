@@ -1,0 +1,20 @@
+<section id="plan" class="foot-pad">
+<h2 class="t">Plan</h2>
+<table class="plan" style="margin-top:36px">
+<tr><th>Site</th><th>Data, VLAN 10</th><th>Voice, VLAN 20</th><th>Voice, VLAN 21</th><th>Mgmt, VLAN 99</th><th>Phones</th></tr>
+<tr><td class="k">UL-HQ, Baku</td><td>10.3.10.0/24</td><td>10.3.11.0/24</td><td></td><td>10.3.19.0/24</td><td>11031, 11032</td></tr>
+<tr><td class="k">UL-BR1, Ganja</td><td>10.3.20.0/24</td><td>10.3.21.0/24</td><td></td><td>10.3.29.0/24</td><td>12031, 12032</td></tr>
+<tr class="gap"><td class="k">UL-BR2, Sumqayit</td><td>10.3.30.0/24</td><td>10.3.31.0/24</td><td></td><td>10.3.39.0/24</td><td>13031, 13032</td></tr>
+<tr><td class="k">YE-HQ, Baku</td><td>10.103.10.0/24</td><td>10.103.11.0/24</td><td>10.103.12.0/24</td><td>10.103.19.0/24</td><td>21031, 21032</td></tr>
+<tr><td class="k">YE-BR1, Lankaran</td><td>10.103.20.0/24</td><td>10.103.21.0/24</td><td>10.103.22.0/24</td><td>10.103.29.0/24</td><td>22031, 22032</td></tr>
+<tr><td class="k">YE-BR2, Shaki</td><td>10.103.30.0/24</td><td>10.103.31.0/24</td><td></td><td>10.103.39.0/24</td><td>23031, 23032</td></tr>
+</table>
+<table class="plan" style="margin-top:44px">
+<tr><th>Links</th><th></th><th>KurNet</th><th></th></tr>
+<tr><td class="k">Ulduz ring</td><td>10.3.255.0, .4, .8 /30</td><td class="k">Core triangle</td><td>100.3.0.0, .4, .8 /30</td></tr>
+<tr><td class="k">Yanar ring</td><td>10.103.255.0, .4, .8 /30</td><td class="k">Uplinks</td><td>100.3.10.0/30, 100.3.20.0/30</td></tr>
+<tr><td class="k">GRE tunnel</td><td>10.3.254.0/30</td><td class="k">Internet zone</td><td>100.3.200.0/24, DNS .53, web .80</td></tr>
+</table>
+<div class="foot"><p class="foot-l">Backup</p><p class="foot-r"></p></div>
+<aside>Backup: the full address plan. Every gateway is .1, PCs lease from .11 and phones from .31.</aside>
+</section>

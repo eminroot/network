@@ -1,0 +1,278 @@
+======================================================================
+UL-HQ-EB: mine 183 lines, PT running 184 lines, startup 183
+  -- in my config but NOT in PT running config:
+      ip dhcp pool UL-HQ-DATA >> address 10.3.10.11 hardware-address 0010.113F.3E4D
+      ip dhcp pool UL-HQ-DATA >> address 10.3.10.12 hardware-address 00D0.9719.B3F9
+      ip dhcp pool UL-HQ-VOICE >> address 10.3.11.31 hardware-address 0001.C701.1616
+      ip dhcp pool UL-HQ-VOICE >> address 10.3.11.32 hardware-address 00E0.8F9E.CFB7
+      ip ssh authentication-retries 3
+      interface Tunnel0 >> description GRE to YE-HQ-EB for inter-company calls
+      line aux 0 >> no exec
+  ++ in PT running config but not in mine:
+      interface Tunnel0 >> mtu 1476
+      interface FastEthernet0/0.333 >> no ip address
+      ip access-list extended sl_def_acl
+      ip access-list extended sl_def_acl >> deny tcp any any eq telnet
+      ip access-list extended sl_def_acl >> deny tcp any any eq www
+      ip access-list extended sl_def_acl >> deny tcp any any eq 22
+      ip access-list extended sl_def_acl >> permit tcp any any eq 22
+      line aux 0 >> exec-timeout 0 0
+======================================================================
+UL-HQ-SW-EB: mine 206 lines, PT running 197 lines, startup 206
+  -- in my config but NOT in PT running config:
+      security passwords min-length 6
+      login block-for 120 attempts 3 within 60
+      login on-failure log
+      login on-success log
+      ip ssh authentication-retries 3
+      interface FastEthernet0/1 >> switchport port-security maximum 1
+      interface FastEthernet0/1 >> switchport port-security violation shutdown
+      interface FastEthernet0/2 >> switchport port-security maximum 1
+      interface FastEthernet0/2 >> switchport port-security violation shutdown
+      interface FastEthernet0/3 >> switchport port-security violation shutdown
+      interface FastEthernet0/4 >> switchport port-security violation shutdown
+      interface FastEthernet0/5 >> switchport port-security maximum 1
+      interface FastEthernet0/5 >> switchport port-security violation shutdown
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/1 >> switchport port-security mac-address sticky 0010.113F.3E4D
+      interface FastEthernet0/2 >> switchport port-security mac-address sticky 00D0.9719.B3F9
+      interface FastEthernet0/3 >> switchport port-security mac-address sticky 0001.C701.1616
+      interface FastEthernet0/4 >> switchport port-security mac-address sticky 00E0.8F9E.CFB7
+======================================================================
+UL-BR1-EB: mine 107 lines, PT running 108 lines, startup 107
+  -- in my config but NOT in PT running config:
+      ip dhcp pool UL-BR1-DATA >> address 10.3.20.11 hardware-address 0001.42D5.A86F
+      ip dhcp pool UL-BR1-DATA >> address 10.3.20.12 hardware-address 0090.2B64.28EC
+      ip dhcp pool UL-BR1-VOICE >> address 10.3.21.31 hardware-address 0030.F27B.CAC2
+      ip dhcp pool UL-BR1-VOICE >> address 10.3.21.32 hardware-address 0060.2F6F.653C
+      ip ssh authentication-retries 3
+      line aux 0 >> no exec
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/0.333 >> no ip address
+      ip access-list extended sl_def_acl
+      ip access-list extended sl_def_acl >> deny tcp any any eq telnet
+      ip access-list extended sl_def_acl >> deny tcp any any eq www
+      ip access-list extended sl_def_acl >> deny tcp any any eq 22
+      ip access-list extended sl_def_acl >> permit tcp any any eq 22
+      line aux 0 >> exec-timeout 0 0
+======================================================================
+UL-BR1-SW-EB: mine 201 lines, PT running 194 lines, startup 201
+  -- in my config but NOT in PT running config:
+      security passwords min-length 6
+      login block-for 120 attempts 3 within 60
+      login on-failure log
+      login on-success log
+      ip ssh authentication-retries 3
+      interface FastEthernet0/1 >> switchport port-security maximum 1
+      interface FastEthernet0/1 >> switchport port-security violation shutdown
+      interface FastEthernet0/2 >> switchport port-security maximum 1
+      interface FastEthernet0/2 >> switchport port-security violation shutdown
+      interface FastEthernet0/3 >> switchport port-security violation shutdown
+      interface FastEthernet0/4 >> switchport port-security violation shutdown
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/1 >> switchport port-security mac-address sticky 0001.42D5.A86F
+      interface FastEthernet0/2 >> switchport port-security mac-address sticky 0090.2B64.28EC
+      interface FastEthernet0/3 >> switchport port-security mac-address sticky 0030.F27B.CAC2
+      interface FastEthernet0/4 >> switchport port-security mac-address sticky 0060.2F6F.653C
+======================================================================
+UL-BR2-EB: mine 107 lines, PT running 108 lines, startup 107
+  -- in my config but NOT in PT running config:
+      ip dhcp pool UL-BR2-DATA >> address 10.3.30.11 hardware-address 0060.2F83.26C7
+      ip dhcp pool UL-BR2-DATA >> address 10.3.30.12 hardware-address 0001.C730.C7B2
+      ip dhcp pool UL-BR2-VOICE >> address 10.3.31.31 hardware-address 0003.E41D.6DFA
+      ip dhcp pool UL-BR2-VOICE >> address 10.3.31.32 hardware-address 0060.2F21.0AAB
+      ip ssh authentication-retries 3
+      line aux 0 >> no exec
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/0.333 >> no ip address
+      ip access-list extended sl_def_acl
+      ip access-list extended sl_def_acl >> deny tcp any any eq telnet
+      ip access-list extended sl_def_acl >> deny tcp any any eq www
+      ip access-list extended sl_def_acl >> deny tcp any any eq 22
+      ip access-list extended sl_def_acl >> permit tcp any any eq 22
+      line aux 0 >> exec-timeout 0 0
+======================================================================
+UL-BR2-SW-EB: mine 201 lines, PT running 194 lines, startup 201
+  -- in my config but NOT in PT running config:
+      security passwords min-length 6
+      login block-for 120 attempts 3 within 60
+      login on-failure log
+      login on-success log
+      ip ssh authentication-retries 3
+      interface FastEthernet0/1 >> switchport port-security maximum 1
+      interface FastEthernet0/1 >> switchport port-security violation shutdown
+      interface FastEthernet0/2 >> switchport port-security maximum 1
+      interface FastEthernet0/2 >> switchport port-security violation shutdown
+      interface FastEthernet0/3 >> switchport port-security violation shutdown
+      interface FastEthernet0/4 >> switchport port-security violation shutdown
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/1 >> switchport port-security mac-address sticky 0060.2F83.26C7
+      interface FastEthernet0/2 >> switchport port-security mac-address sticky 0001.C730.C7B2
+      interface FastEthernet0/3 >> switchport port-security mac-address sticky 0003.E41D.6DFA
+      interface FastEthernet0/4 >> switchport port-security mac-address sticky 0060.2F21.0AAB
+======================================================================
+YE-HQ-EB: mine 183 lines, PT running 184 lines, startup 183
+  -- in my config but NOT in PT running config:
+      ip dhcp pool YE-HQ-DATA >> address 10.103.10.11 hardware-address 00D0.588D.2987
+      ip dhcp pool YE-HQ-DATA >> address 10.103.10.12 hardware-address 0060.3E9D.60AF
+      ip dhcp pool YE-HQ-VOICE >> address 10.103.11.31 hardware-address 0007.ECF2.D998
+      ip dhcp pool YE-HQ-VOICE >> address 10.103.11.32 hardware-address 00E0.A30C.80AF
+      ip ssh authentication-retries 3
+      interface Tunnel0 >> description GRE to UL-HQ-EB for inter-company calls
+      line aux 0 >> no exec
+  ++ in PT running config but not in mine:
+      interface Tunnel0 >> mtu 1476
+      interface FastEthernet0/0.333 >> no ip address
+      ip access-list extended sl_def_acl
+      ip access-list extended sl_def_acl >> deny tcp any any eq telnet
+      ip access-list extended sl_def_acl >> deny tcp any any eq www
+      ip access-list extended sl_def_acl >> deny tcp any any eq 22
+      ip access-list extended sl_def_acl >> permit tcp any any eq 22
+      line aux 0 >> exec-timeout 0 0
+======================================================================
+YE-HQ-SW-EB: mine 206 lines, PT running 197 lines, startup 206
+  -- in my config but NOT in PT running config:
+      security passwords min-length 6
+      login block-for 120 attempts 3 within 60
+      login on-failure log
+      login on-success log
+      ip ssh authentication-retries 3
+      interface FastEthernet0/1 >> switchport port-security maximum 1
+      interface FastEthernet0/1 >> switchport port-security violation shutdown
+      interface FastEthernet0/2 >> switchport port-security maximum 1
+      interface FastEthernet0/2 >> switchport port-security violation shutdown
+      interface FastEthernet0/3 >> switchport port-security violation shutdown
+      interface FastEthernet0/4 >> switchport port-security violation shutdown
+      interface FastEthernet0/5 >> switchport port-security maximum 1
+      interface FastEthernet0/5 >> switchport port-security violation shutdown
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/1 >> switchport port-security mac-address sticky 00D0.588D.2987
+      interface FastEthernet0/2 >> switchport port-security mac-address sticky 0060.3E9D.60AF
+      interface FastEthernet0/3 >> switchport port-security mac-address sticky 0007.ECF2.D998
+      interface FastEthernet0/4 >> switchport port-security mac-address sticky 00E0.A30C.80AF
+======================================================================
+YE-BR1-EB: mine 114 lines, PT running 115 lines, startup 114
+  -- in my config but NOT in PT running config:
+      ip dhcp pool YE-BR1-DATA >> address 10.103.20.11 hardware-address 0060.471E.DFA9
+      ip dhcp pool YE-BR1-DATA >> address 10.103.20.12 hardware-address 0001.9636.1EB0
+      ip dhcp pool YE-BR1-VOICE >> address 10.103.21.31 hardware-address 0060.5CC6.D13E
+      ip dhcp pool YE-BR1-VOICE >> address 10.103.21.32 hardware-address 000C.8541.EAE8
+      ip ssh authentication-retries 3
+      line aux 0 >> no exec
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/0.333 >> no ip address
+      ip access-list extended sl_def_acl
+      ip access-list extended sl_def_acl >> deny tcp any any eq telnet
+      ip access-list extended sl_def_acl >> deny tcp any any eq www
+      ip access-list extended sl_def_acl >> deny tcp any any eq 22
+      ip access-list extended sl_def_acl >> permit tcp any any eq 22
+      line aux 0 >> exec-timeout 0 0
+======================================================================
+YE-BR1-SW-EB: mine 201 lines, PT running 194 lines, startup 201
+  -- in my config but NOT in PT running config:
+      security passwords min-length 6
+      login block-for 120 attempts 3 within 60
+      login on-failure log
+      login on-success log
+      ip ssh authentication-retries 3
+      interface FastEthernet0/1 >> switchport port-security maximum 1
+      interface FastEthernet0/1 >> switchport port-security violation shutdown
+      interface FastEthernet0/2 >> switchport port-security maximum 1
+      interface FastEthernet0/2 >> switchport port-security violation shutdown
+      interface FastEthernet0/3 >> switchport port-security violation shutdown
+      interface FastEthernet0/4 >> switchport port-security violation shutdown
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/1 >> switchport port-security mac-address sticky 0060.471E.DFA9
+      interface FastEthernet0/2 >> switchport port-security mac-address sticky 0001.9636.1EB0
+      interface FastEthernet0/3 >> switchport port-security mac-address sticky 0060.5CC6.D13E
+      interface FastEthernet0/4 >> switchport port-security mac-address sticky 000C.8541.EAE8
+======================================================================
+YE-BR2-EB: mine 107 lines, PT running 108 lines, startup 107
+  -- in my config but NOT in PT running config:
+      ip dhcp pool YE-BR2-DATA >> address 10.103.30.11 hardware-address 0002.1753.0FEC
+      ip dhcp pool YE-BR2-DATA >> address 10.103.30.12 hardware-address 00D0.D3C0.7DEC
+      ip dhcp pool YE-BR2-VOICE >> address 10.103.31.31 hardware-address 0060.4791.2B3D
+      ip dhcp pool YE-BR2-VOICE >> address 10.103.31.32 hardware-address 0060.4705.24AA
+      ip ssh authentication-retries 3
+      line aux 0 >> no exec
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/0.333 >> no ip address
+      ip access-list extended sl_def_acl
+      ip access-list extended sl_def_acl >> deny tcp any any eq telnet
+      ip access-list extended sl_def_acl >> deny tcp any any eq www
+      ip access-list extended sl_def_acl >> deny tcp any any eq 22
+      ip access-list extended sl_def_acl >> permit tcp any any eq 22
+      line aux 0 >> exec-timeout 0 0
+======================================================================
+YE-BR2-SW-EB: mine 201 lines, PT running 194 lines, startup 201
+  -- in my config but NOT in PT running config:
+      security passwords min-length 6
+      login block-for 120 attempts 3 within 60
+      login on-failure log
+      login on-success log
+      ip ssh authentication-retries 3
+      interface FastEthernet0/1 >> switchport port-security maximum 1
+      interface FastEthernet0/1 >> switchport port-security violation shutdown
+      interface FastEthernet0/2 >> switchport port-security maximum 1
+      interface FastEthernet0/2 >> switchport port-security violation shutdown
+      interface FastEthernet0/3 >> switchport port-security violation shutdown
+      interface FastEthernet0/4 >> switchport port-security violation shutdown
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/1 >> switchport port-security mac-address sticky 0002.1753.0FEC
+      interface FastEthernet0/2 >> switchport port-security mac-address sticky 00D0.D3C0.7DEC
+      interface FastEthernet0/3 >> switchport port-security mac-address sticky 0060.4791.2B3D
+      interface FastEthernet0/4 >> switchport port-security mac-address sticky 0060.4705.24AA
+======================================================================
+KN-WEST-EB: mine 77 lines, PT running 81 lines, startup 77
+  -- in my config but NOT in PT running config:
+      ip ssh authentication-retries 3
+      line aux 0 >> no exec
+  ++ in PT running config but not in mine:
+      ip access-list extended sl_def_acl
+      ip access-list extended sl_def_acl >> deny tcp any any eq telnet
+      ip access-list extended sl_def_acl >> deny tcp any any eq www
+      ip access-list extended sl_def_acl >> deny tcp any any eq 22
+      ip access-list extended sl_def_acl >> permit tcp any any eq 22
+      line aux 0 >> exec-timeout 0 0
+======================================================================
+KN-EAST-EB: mine 77 lines, PT running 81 lines, startup 77
+  -- in my config but NOT in PT running config:
+      ip ssh authentication-retries 3
+      line aux 0 >> no exec
+  ++ in PT running config but not in mine:
+      ip access-list extended sl_def_acl
+      ip access-list extended sl_def_acl >> deny tcp any any eq telnet
+      ip access-list extended sl_def_acl >> deny tcp any any eq www
+      ip access-list extended sl_def_acl >> deny tcp any any eq 22
+      ip access-list extended sl_def_acl >> permit tcp any any eq 22
+      line aux 0 >> exec-timeout 0 0
+======================================================================
+KN-DC-EB: mine 94 lines, PT running 99 lines, startup 94
+  -- in my config but NOT in PT running config:
+      ip ssh authentication-retries 3
+      line aux 0 >> no exec
+  ++ in PT running config but not in mine:
+      interface FastEthernet0/0.333 >> no ip address
+      ip access-list extended sl_def_acl
+      ip access-list extended sl_def_acl >> deny tcp any any eq telnet
+      ip access-list extended sl_def_acl >> deny tcp any any eq www
+      ip access-list extended sl_def_acl >> deny tcp any any eq 22
+      ip access-list extended sl_def_acl >> permit tcp any any eq 22
+      line aux 0 >> exec-timeout 0 0
+======================================================================
+KN-DC-SW-EB: mine 192 lines, PT running 181 lines, startup 192
+  -- in my config but NOT in PT running config:
+      security passwords min-length 6
+      login block-for 120 attempts 3 within 60
+      login on-failure log
+      login on-success log
+      ip ssh authentication-retries 3
+      interface FastEthernet0/1 >> switchport port-security maximum 1
+      interface FastEthernet0/1 >> switchport port-security violation shutdown
+      interface FastEthernet0/2 >> switchport port-security maximum 1
+      interface FastEthernet0/2 >> switchport port-security violation shutdown
+      interface FastEthernet0/3 >> switchport port-security maximum 1
+      interface FastEthernet0/3 >> switchport port-security violation shutdown
+      interface GigabitEthernet0/1 >> switchport trunk allowed vlan 99,100,333
+  ++ in PT running config but not in mine:
+      interface GigabitEthernet0/1 >> switchport trunk allowed vlan 99-100,333
